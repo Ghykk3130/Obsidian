@@ -37,4 +37,27 @@ $$\begin{align}
 H & = E_{0}(u^{2}-v^{2})(\alpha ^{\dagger}\alpha+\beta ^{\dagger}\beta)+2E_{0}uv(\alpha \beta-\alpha ^{\dagger}\beta ^{\dagger})+2E_{1}uv(\alpha ^{\dagger}\alpha+\beta ^{\dagger}\beta)+E_{1}(u^{2}-v^{2})(\alpha ^{\dagger}\beta ^{\dagger}-\alpha \beta) \\
  & = (E_{0}(u^{2}-v^{2})+2E_{1}uv)(\alpha ^{\dagger}\alpha+\beta ^{\dagger}\beta)+(2E_{0}uv-E_{1}(u^{2}-v^{2}))(\alpha \beta-\alpha ^{\dagger}\beta ^{\dagger})
 \end{align}$$
+We enforce:
+$$\begin{align}
+ & 2E_{0}uv-E_{1}(u^{2}-v^{2})=0 \\
+\implies & E_{0}\sin 2\theta-E_{1} \cos 2\theta=0 \\
+\implies & \tan 2\theta= \frac{E_{1}}{E_{0}}
+\end{align}$$
+## (c)
+
+From $\tan 2\theta= \frac{E_{1}}{E_{0}}$ we know that:
+$$\begin{align}
+ & \sin 2\theta = \frac{{ E_{1}  }}{\sqrt{ E_{1}^{2}+E_{0}^{2} }} \\
+ & \cos 2\theta= \frac{E_{0}}{\sqrt{ E_{1}^{2}+E_{0}^{2} }}
+\end{align}$$
+Then:
+$$\begin{align}
+E_{0}(u^{2}-v^{2})+2E_{1}uv & = E_{0}\cos 2\theta+E_{1} \sin 2\theta \\
+ & = \frac{E_{0}^{2}+E_{1}^{2}}{\sqrt{ E_{0}^{2}+E_{1} ^{2}}^{}} \\
+ & = \sqrt{ E_{0}^{2}+E_{1}^{2} }
+\end{align}$$
+Then:
+$$\lambda= \sqrt{ E_{0}^{2}+E_{1}^{2} }$$
+## (d)
+
 
