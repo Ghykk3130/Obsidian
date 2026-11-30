@@ -24,15 +24,17 @@ b^{\dagger}b & = u^{2}\beta ^{\dagger}\beta+v^{2}\alpha \alpha ^{\dagger}+uv(\al
 Similarly, we can compute:
 $$\begin{align}
 a^{\dagger}b^{\dagger} & = (u\alpha ^{\dagger}-v\beta)(u\beta ^{\dagger}+v\alpha) \\
- & = u^{2}\alpha ^{\dagger}\beta ^{\dagger}-v^{2}\beta \alpha-uv(\beta \beta ^{\dagger}-\alpha ^{\dagger}\alpha)
+ & = u^{2}\alpha ^{\dagger}\beta ^{\dagger}-v^{2}\beta \alpha-uv(\beta \beta ^{\dagger}-\alpha ^{\dagger}\alpha) \\
+ & = u^{2}\alpha ^{\dagger}\beta ^{\dagger}+v^{2}\alpha \beta+uv(\alpha ^{\dagger}\alpha+\beta ^{\dagger}\beta)
 \end{align}$$
 $$\begin{align}
 ba & = (u\beta+v\alpha ^{\dagger})(u\alpha-v\beta ^{\dagger}) \\
- & = u^{2}\beta \alpha-v^{2}\alpha ^{\dagger}\beta ^{\dagger}+uv(\alpha ^{\dagger}\alpha-\beta \beta ^{\dagger})
+ & = u^{2}\beta \alpha-v^{2}\alpha ^{\dagger}\beta ^{\dagger}+uv(\alpha ^{\dagger}\alpha-\beta \beta ^{\dagger}) \\
+ & = -v^{2}\alpha ^{\dagger}\beta ^{\dagger}-u^{2}\alpha \beta+uv(\alpha ^{\dagger}\alpha+\beta ^{\dagger}\beta)
 \end{align}$$
-Then by normal ordering and discarding the constants terms, we have:
+where we adopt normal ordering and discard the constants terms. Then we have:
 $$\begin{align}
-H & = E_{0}(u^{2}-v^{2})(\alpha ^{\dagger}\alpha+\beta ^{\dagger}\beta)+E_{1}(2uv(\alpha ^{\dagger}\alpha+\beta ^{\dagger}\beta)+(u^{2}-v^{2})(\alpha ^{\dagger}\beta ^{\dagger}+\alpha \beta)) \\
- & = (E_{0}(u^{2}-v^{2})+2E_{1}uv)(\alpha ^{\dagger}\alpha+\beta ^{\dagger}\beta)+ E_{1}(u^{2}-v^{2})(\alpha ^{\dagger}\beta ^{\dagger}+\alpha \beta)
+H & = E_{0}(u^{2}-v^{2})(\alpha ^{\dagger}\alpha+\beta ^{\dagger}\beta)+2E_{0}uv(\alpha \beta-\alpha ^{\dagger}\beta ^{\dagger})+2E_{1}uv(\alpha ^{\dagger}\alpha+\beta ^{\dagger}\beta)+E_{1}(u^{2}-v^{2})(\alpha ^{\dagger}\beta ^{\dagger}-\alpha \beta) \\
+ & = (E_{0}(u^{2}-v^{2})+2E_{1}uv)(\alpha ^{\dagger}\alpha+\beta ^{\dagger}\beta)+(2E_{0}uv-E_{1}(u^{2}-v^{2}))(\alpha \beta-\alpha ^{\dagger}\beta ^{\dagger})
 \end{align}$$
 
