@@ -50,5 +50,38 @@ $$\begin{align}
 $$\begin{align}
 H & = \sum_{\mathbf{p},\sigma}\epsilon_{\mathbf{p}}c^{\dagger}_{\mathbf{p},\sigma}c_{\mathbf{p},\sigma}-\sum_{\mathbf{k}}(\Delta_{}c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow}+ \Delta ^{*} c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow})
 \end{align}$$
+现在算符被成功消减为两个。但是hamiltonian还不是对角的。为了使hamiltonian对角，引入Bogoliubov变换。
 
+考虑费米子算符$\gamma_{\mathbf{p},\sigma}$满足：
+$$\begin{align}
+ & \gamma_{\mathbf{p},\uparrow}= u^{}_{\mathbf{p}}c_{\mathbf{p},\uparrow}-v_{\mathbf{p}}c^{\dagger}_{-\mathbf{p},\downarrow} \\
+ & \gamma_{-\mathbf{p},\downarrow}=u^{}_{\mathbf{p}}c_{-\mathbf{p},\downarrow}+v_{\mathbf{p}}c^{\dagger}_{\mathbf{p},\uparrow}
+\end{align}$$
+那么：
+$$\begin{align}
+ & \{ \gamma_{\mathbf{p},\uparrow},\gamma_{\mathbf{p},\uparrow}^{\dagger} \}=1 \\
+\implies & \{ uc-vc^{\dagger},u^{*}c^{\dagger}-v^{*}c \}=1 \\
+\implies & |u_{\mathbf{p}} |^{2}+|{v}_{\mathbf{p}}|^{2}=1
+\end{align}$$
+求逆变换容易得到：
+$$\begin{align}
+ & c_{\mathbf{p},\uparrow}= u^{*}_{\mathbf{p}}\gamma_{\mathbf{p},\uparrow}+v_{\mathbf{p}}\gamma ^{\dagger}_{-\mathbf{p},\downarrow} \\
+ & c^{\dagger}_{-\mathbf{p},\downarrow}= -v^{*}_{\mathbf{p}}\gamma_{\mathbf{p},\uparrow}+u_{\mathbf{p}}\gamma ^{\dagger}_{-\mathbf{p},\downarrow}
+\end{align}$$
+那么：
+$$\begin{align}
+\sum_{\mathbf{p}}c^{\dagger}_{\mathbf{p},\uparrow}c_{\mathbf{p},\uparrow}+c^{\dagger}_{\mathbf{p},\downarrow}c_{\mathbf{p},\downarrow} & = \sum_{\mathbf{p}}(u_{\mathbf{p}}\gamma_{\mathbf{p},\uparrow}^{\dagger}+v_{\mathbf{p}}^{*}\gamma_{-\mathbf{p},\downarrow})(u_{\mathbf{p}}^{*}\gamma_{\mathbf{p},\uparrow}+v_{\mathbf{p}}\gamma ^{\dagger}_{-\mathbf{p},\downarrow})+\sum_{\mathbf{p}}(-v^{*}_{-\mathbf{p}}\gamma_{-\mathbf{p},\uparrow}+u_{-\mathbf{p}}\gamma ^{\dagger}_{\mathbf{p},\downarrow} )(-v_{-\mathbf{p}}\gamma ^{\dagger}_{-\mathbf{p},\uparrow}+u^{*}_{-\mathbf{p}}\gamma_{\mathbf{p},\downarrow}) \\
+ & = \sum_{\mathbf{p}}[(u_{\mathbf{p}}\gamma_{\mathbf{p},\uparrow}^{\dagger}+v_{\mathbf{p}}^{*}\gamma_{-\mathbf{p},\downarrow})(u_{\mathbf{p}}^{*}\gamma_{\mathbf{p},\uparrow}+v_{\mathbf{p}}\gamma ^{\dagger}_{-\mathbf{p},\downarrow})+(-v^{*}_{\mathbf{p}}\gamma_{\mathbf{p},\uparrow}+u_{\mathbf{p}}\gamma ^{\dagger}_{-\mathbf{p},\downarrow} )(-v_{\mathbf{p}}\gamma ^{\dagger}_{\mathbf{p},\uparrow}+u^{*}_{\mathbf{p}}\gamma_{-\mathbf{p},\downarrow})] \\
+ & = \sum_{\mathbf{p}}[(|u_{\mathbf{p}}|^{2}-|v_{\mathbf{p}}|^{2}) (\gamma ^{\dagger}_{\mathbf{p},\uparrow}\gamma_{\mathbf{p},\uparrow}+\gamma ^{\dagger}_{-\mathbf{p},\downarrow}\gamma_{-\mathbf{p},\downarrow})+2u_{\mathbf{p}}v_{\mathbf{p}}\gamma ^{\dagger}_{\mathbf{p},\uparrow}\gamma_{-\mathbf{p},\downarrow}-2u^{*}_{\mathbf{p}}v^{*}_{\mathbf{p}}\gamma_{\mathbf{p},\uparrow}\gamma_{-\mathbf{p},\downarrow}]
+\end{align}$$
+$$\begin{align}
+\sum_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow} & = \sum(-v^{*}_{-\mathbf{k}}\gamma_{-\mathbf{k},\uparrow}+u_{-\mathbf{k}}\gamma ^{\dagger}_{\mathbf{k},\downarrow})(-v_{\mathbf{k}}\gamma_{\mathbf{k},\downarrow}+u_{\mathbf{k}}\gamma ^{\dagger}_{-\mathbf{k},\uparrow}) \\
+ & = \sum(-v^{*}_{\mathbf{k}}\gamma_{\mathbf{k},\uparrow}+u_{\mathbf{k}}\gamma ^{\dagger}_{-\mathbf{k},\downarrow})(-v^{*}_{-\mathbf{k}}\gamma_{-\mathbf{k},\downarrow}+u_{-\mathbf{k}}\gamma ^{\dagger}_{\mathbf{k},\uparrow}) \\
+ & = \sum(-u_{\mathbf{k}}v^{*}_{-\mathbf{k}}\gamma ^{\dagger}_{-\mathbf{k},\downarrow}\gamma_{-\mathbf{k},\downarrow}+u_{-\mathbf{k}}v^{*}_{\mathbf{k}}\gamma ^{\dagger}_{\mathbf{k},\uparrow}\gamma_{\mathbf{k},\uparrow}+v^{*}_{\mathbf{k}}v^{*}_{-\mathbf{k}}\gamma_{\mathbf{k},\uparrow}\gamma_{-\mathbf{k},\downarrow}+u_{\mathbf{k}}u_{-\mathbf{k}}\gamma ^{\dagger}_{-\mathbf{k},\downarrow}\gamma ^{\dagger}_{\mathbf{k},\uparrow}) \\
+ 
+\end{align}$$
+$$\begin{align}
+\sum_{\mathbf{k}}c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow} & =\left( \sum_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow} \right)^{\dagger} \\
+ & = \sum(-u^{*}_{\mathbf{k}}v_{-\mathbf{k}}\gamma_{-\mathbf{k},\downarrow}^{\dagger}\gamma_{-\mathbf{k},\downarrow}+u^{*}_{-\mathbf{k}}v_{\mathbf{k}}\gamma_{\mathbf{k},\uparrow}\gamma_{\mathbf{k},\uparrow}+c_{\mathbf{k}}c_{-\mathbf{k}}\gamma_{-\mathbf{k},\downarrow}^{\dagger}\gamma_{\mathbf{k},\uparrow}^{\dagger}+u^{*}_{\mathbf{k}}u_{-\mathbf{k}}\gamma_{\mathbf{k},\uparrow}\gamma_{-\mathbf{k},\downarrow}) 
+\end{align}$$
 
