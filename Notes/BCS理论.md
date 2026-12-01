@@ -9,7 +9,7 @@ $$H= \sum_{\mathbf{q},s}\hbar \omega_{\mathbf{q},s}\left( a^{\dagger}_{\mathbf{q
 
 回忆起位移：
 $$x= \sqrt{ \frac{\hbar}{2M \omega_{}} }(a+a^{\dagger})$$
-# 2. 平均场解
+# 2. Bogoliubov变换
 
 考虑BCS hamiltonian：
 $$\begin{align}
@@ -57,6 +57,9 @@ $$\begin{align}
  & \gamma_{\mathbf{p},\uparrow}= u^{}_{\mathbf{p}}c_{\mathbf{p},\uparrow}-v_{\mathbf{p}}c^{\dagger}_{-\mathbf{p},\downarrow} \\
  & \gamma_{-\mathbf{p},\downarrow}=u^{}_{\mathbf{p}}c_{-\mathbf{p},\downarrow}+v_{\mathbf{p}}c^{\dagger}_{\mathbf{p},\uparrow}
 \end{align}$$
+>[!Quote]
+>可以看出，Bogoliubov费米子$\gamma_{\mathbf{p},\uparrow}^{\dagger}$是裸费电子$c^{\dagger}_{\mathbf{p},\uparrow}$与裸空穴$c_{-\mathbf{p},\downarrow}$的叠加。（消灭一个负动量，负角动量的电子等价于生成一个正动量，角动量的空穴。）
+
 那么：
 $$\begin{align}
  & \{ \gamma_{\mathbf{p},\uparrow},\gamma_{\mathbf{p},\uparrow}^{\dagger} \}=1 \\
@@ -72,16 +75,35 @@ $$\begin{align}
 $$\begin{align}
 \sum_{\mathbf{p}}c^{\dagger}_{\mathbf{p},\uparrow}c_{\mathbf{p},\uparrow}+c^{\dagger}_{\mathbf{p},\downarrow}c_{\mathbf{p},\downarrow} & = \sum_{\mathbf{p}}(u_{\mathbf{p}}\gamma_{\mathbf{p},\uparrow}^{\dagger}+v_{\mathbf{p}}^{*}\gamma_{-\mathbf{p},\downarrow})(u_{\mathbf{p}}^{*}\gamma_{\mathbf{p},\uparrow}+v_{\mathbf{p}}\gamma ^{\dagger}_{-\mathbf{p},\downarrow})+\sum_{\mathbf{p}}(-v^{*}_{-\mathbf{p}}\gamma_{-\mathbf{p},\uparrow}+u_{-\mathbf{p}}\gamma ^{\dagger}_{\mathbf{p},\downarrow} )(-v_{-\mathbf{p}}\gamma ^{\dagger}_{-\mathbf{p},\uparrow}+u^{*}_{-\mathbf{p}}\gamma_{\mathbf{p},\downarrow}) \\
  & = \sum_{\mathbf{p}}[(u_{\mathbf{p}}\gamma_{\mathbf{p},\uparrow}^{\dagger}+v_{\mathbf{p}}^{*}\gamma_{-\mathbf{p},\downarrow})(u_{\mathbf{p}}^{*}\gamma_{\mathbf{p},\uparrow}+v_{\mathbf{p}}\gamma ^{\dagger}_{-\mathbf{p},\downarrow})+(-v^{*}_{\mathbf{p}}\gamma_{\mathbf{p},\uparrow}+u_{\mathbf{p}}\gamma ^{\dagger}_{-\mathbf{p},\downarrow} )(-v_{\mathbf{p}}\gamma ^{\dagger}_{\mathbf{p},\uparrow}+u^{*}_{\mathbf{p}}\gamma_{-\mathbf{p},\downarrow})] \\
- & = \sum_{\mathbf{p}}[(|u_{\mathbf{p}}|^{2}-|v_{\mathbf{p}}|^{2}) (\gamma ^{\dagger}_{\mathbf{p},\uparrow}\gamma_{\mathbf{p},\uparrow}+\gamma ^{\dagger}_{-\mathbf{p},\downarrow}\gamma_{-\mathbf{p},\downarrow})+2u_{\mathbf{p}}v_{\mathbf{p}}\gamma ^{\dagger}_{\mathbf{p},\uparrow}\gamma_{-\mathbf{p},\downarrow}-2u^{*}_{\mathbf{p}}v^{*}_{\mathbf{p}}\gamma_{\mathbf{p},\uparrow}\gamma_{-\mathbf{p},\downarrow}]
+ & = \sum_{\mathbf{p}}[(|u_{\mathbf{p}}|^{2}-|v_{\mathbf{p}}|^{2}) (\gamma ^{\dagger}_{\mathbf{p},\uparrow}\gamma_{\mathbf{p},\uparrow}+\gamma ^{\dagger}_{-\mathbf{p},\downarrow}\gamma_{-\mathbf{p},\downarrow})+2u_{\mathbf{p}}v_{\mathbf{p}}\gamma ^{\dagger}_{\mathbf{p},\uparrow}\gamma ^{\dagger}_{-\mathbf{p},\downarrow}-2u^{*}_{\mathbf{p}}v^{*}_{\mathbf{p}}\gamma_{\mathbf{p},\uparrow}\gamma_{-\mathbf{p},\downarrow}]
 \end{align}$$
 $$\begin{align}
-\sum_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow} & = \sum(-v^{*}_{-\mathbf{k}}\gamma_{-\mathbf{k},\uparrow}+u_{-\mathbf{k}}\gamma ^{\dagger}_{\mathbf{k},\downarrow})(-v_{\mathbf{k}}\gamma_{\mathbf{k},\downarrow}+u_{\mathbf{k}}\gamma ^{\dagger}_{-\mathbf{k},\uparrow}) \\
- & = \sum(-v^{*}_{\mathbf{k}}\gamma_{\mathbf{k},\uparrow}+u_{\mathbf{k}}\gamma ^{\dagger}_{-\mathbf{k},\downarrow})(-v^{*}_{-\mathbf{k}}\gamma_{-\mathbf{k},\downarrow}+u_{-\mathbf{k}}\gamma ^{\dagger}_{\mathbf{k},\uparrow}) \\
- & = \sum(-u_{\mathbf{k}}v^{*}_{-\mathbf{k}}\gamma ^{\dagger}_{-\mathbf{k},\downarrow}\gamma_{-\mathbf{k},\downarrow}+u_{-\mathbf{k}}v^{*}_{\mathbf{k}}\gamma ^{\dagger}_{\mathbf{k},\uparrow}\gamma_{\mathbf{k},\uparrow}+v^{*}_{\mathbf{k}}v^{*}_{-\mathbf{k}}\gamma_{\mathbf{k},\uparrow}\gamma_{-\mathbf{k},\downarrow}+u_{\mathbf{k}}u_{-\mathbf{k}}\gamma ^{\dagger}_{-\mathbf{k},\downarrow}\gamma ^{\dagger}_{\mathbf{k},\uparrow}) \\
+\sum_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow} & = \sum(u_{\mathbf{p}}\gamma ^{\dagger}_{\mathbf{p},\uparrow}+v^{*}_{\mathbf{p}}\gamma_{-\mathbf{p},\downarrow})(-v^{*}_{\mathbf{p}}\gamma_{\mathbf{p},\uparrow}+u_{\mathbf{p}}\gamma ^{\dagger}_{-\mathbf{p},\downarrow}) \\
+ & = \sum(-u_{\mathbf{p}}v^{*}_{\mathbf{p}}(\gamma ^{\dagger}_{\mathbf{p},\uparrow}\gamma_{\mathbf{p},\uparrow}+\gamma ^{\dagger}_{-\mathbf{p},\downarrow}\gamma_{-\mathbf{p},\downarrow})-(v^{*}_{\mathbf{p}})^{2}\gamma_{-\mathbf{p},\downarrow}\gamma_{\mathbf{p},\uparrow}+(u_{\mathbf{p}})^{2}\gamma ^{\dagger}_{\mathbf{p},\uparrow}\gamma ^{\dagger}_{-\mathbf{p},\downarrow})
  
 \end{align}$$
 $$\begin{align}
 \sum_{\mathbf{k}}c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow} & =\left( \sum_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow} \right)^{\dagger} \\
- & = \sum(-u^{*}_{\mathbf{k}}v_{-\mathbf{k}}\gamma_{-\mathbf{k},\downarrow}^{\dagger}\gamma_{-\mathbf{k},\downarrow}+u^{*}_{-\mathbf{k}}v_{\mathbf{k}}\gamma_{\mathbf{k},\uparrow}\gamma_{\mathbf{k},\uparrow}+c_{\mathbf{k}}c_{-\mathbf{k}}\gamma_{-\mathbf{k},\downarrow}^{\dagger}\gamma_{\mathbf{k},\uparrow}^{\dagger}+u^{*}_{\mathbf{k}}u_{-\mathbf{k}}\gamma_{\mathbf{k},\uparrow}\gamma_{-\mathbf{k},\downarrow}) 
+ & = \sum(-u^{*}_{\mathbf{p}}v_{\mathbf{p}}(\gamma ^{\dagger}_{\mathbf{p},\uparrow}\gamma_{\mathbf{p},\uparrow}+\gamma ^{\dagger}_{-\mathbf{p},\downarrow}\gamma_{-\mathbf{p},\downarrow})-v_{\mathbf{p}}^{2}\gamma_{\mathbf{p},\uparrow}^{\dagger}\gamma_{-\mathbf{p},\downarrow}^{\dagger}+(u^{*}_{\mathbf{p}})^{2}\gamma ^{}_{-\mathbf{p},\downarrow}\gamma_{\mathbf{p},\uparrow})
 \end{align}$$
-
+代入hamiltonian可得：
+$$\begin{align}
+H & = \sum_{\mathbf{p}}(\epsilon_{\mathbf{p}}(|u|^{2}-|v|^{2})+\Delta uv^{*}+\Delta ^{*}u^{*}v) (\gamma ^{\dagger}_{\mathbf{p},\uparrow}\gamma_{\mathbf{p},\uparrow}+\gamma ^{\dagger}_{-\mathbf{p},\downarrow}\gamma_{-\mathbf{p},\downarrow})+ \sum_{\mathbf{p}}(2uv\epsilon_{\mathbf{p}}-\Delta u^{2}+\Delta v^{2})\gamma ^{\dagger}_{\mathbf{p},\uparrow}\gamma ^{\dagger}_{-\mathbf{p},\downarrow}+\sum_{\mathbf{p}}(-2u^{*}v^{*}\epsilon_{\mathbf{p}}-\Delta ^{*}(v^{*})^{2}+\Delta ^{*}(u^{*})^{2})\gamma ^{\dagger}_{\mathbf{p},\uparrow}\gamma_{-\mathbf{p},\downarrow}
+\end{align}$$
+令$u_{\mathbf{p}}=\cos \theta_{\mathbf{p}},\ v_{\mathbf{p}}=\sin \theta_{\mathbf{p}}$。为了使得非对角项为零，不妨令：
+$$\begin{align}
+ & 2uv\epsilon_{\mathbf{p}}-\Delta u^{2}+\Delta v^{2}=0 \\
+\implies & \epsilon_{\mathbf{p}}\sin 2\theta -\Delta \cos 2\theta=0 \\
+\implies & \tan 2\theta= \frac{\Delta}{\epsilon_{\mathbf{p}}}
+\end{align}$$
+那么hamiltonian变成Bogoliubov准粒子的自由hamiltonian。假设$\Delta\in \mathbb{R}$。于是本征能谱为：
+$$\begin{align}
+E_{\mathbf{p}} & = \epsilon_{\mathbf{p}}(|u|^{2}-|v|^{2})+\Delta uv^{*}+\Delta ^{*}u^{*}v \\
+ & = \epsilon_{\mathbf{p}}\cos 2\theta + \Delta \sin 2 \theta \\
+ 
+\end{align}$$
+有$\tan 2\theta= \frac{\Delta}{\epsilon_{\mathbf{p}}}$可以得到两支解$\sin 2\theta= \frac{\Delta}{\sqrt{ \epsilon_{\mathbf{p}}^{2}+\Delta^{2} }},\ \cos 2\theta= \frac{\epsilon_{\mathbf{p}}}{\sqrt{ \epsilon_{\mathbf{p}}^{2}+\Delta^{2} }}$或者$\sin 2\theta= -\frac{\Delta}{\sqrt{ \epsilon_{\mathbf{p}}^{2}+\Delta^{2} }},\ \cos 2\theta= -\frac{\epsilon_{\mathbf{p}}}{\sqrt{ \epsilon_{\mathbf{p}}^{2}+\Delta^{2} }}$。于是：
+$$\begin{align}
+E_{\mathbf{p}} & = \pm \sqrt{ \epsilon_{\mathbf{p}}^{2}+\Delta^{2} }
+\end{align}$$
+超导能隙为$2\Delta$。
