@@ -60,4 +60,16 @@ Then:
 $$\lambda= \sqrt{ E_{0}^{2}+E_{1}^{2} }$$
 ## (d)
 
+We have:
+$$\begin{align}
+H-\mu N & = \sum_{\mathbf{k}}(\xi_{\mathbf{k}}(c^{\dagger}_{\mathbf{k},\uparrow}c_{\mathbf{k},\uparrow}+c^{\dagger}_{-\mathbf{k},\downarrow}c_{-\mathbf{k},\downarrow}))+\sum_{\mathbf{k}}(c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow}\Delta+\Delta ^{*}c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow}),\ \xi_{\mathbf{k}}=\epsilon_{\mathbf{k}}-\mu \\
+ & = \sum_{\mathbf{k}}\psi_{\mathbf{k}}^{\dagger} \begin{pmatrix}
+\xi_{\mathbf{k}} & 0 & 0 & \Delta \\
+0 & 0 & 0 & 0 \\
+0 & 0 & \xi_{\mathbf{k}} & 0 \\
+\Delta ^{*} & 0 & 0 & 0
+\end{pmatrix}\psi_{\mathbf{k}},\ \psi_{\mathbf{k}}=\begin{pmatrix} c_{\mathbf{k},\uparrow} & c^{\dagger}_{\mathbf{k},\uparrow} & c_{-\mathbf{k},\downarrow} & c^{\dagger}_{-\mathbf{k},\downarrow} 
+\end{pmatrix}^{T}
+\end{align}$$
+
 
