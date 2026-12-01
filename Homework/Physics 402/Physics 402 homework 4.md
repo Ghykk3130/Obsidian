@@ -33,4 +33,42 @@ Then the $d_{\text{min}}= \frac{\lambda_{0}}{2n_{2}}$, which is two times larger
 # Question 2
 ## (a)
 
-
+Say the field is propagating along z. Suppress the time-dependence $e^{i\omega t}$, we have:
+$$E=E_{1}e^{ikz}+E_{2}e^{-ikz}$$
+where the field $E$ is in the x direction. By $\nabla \times \mathbf{E}=- \frac{\partial \mathbf{B}}{\partial t}=- \mu \frac{\partial \mathbf{H}}{\partial t}$, we have:
+$$\begin{align}
+\mathbf{k}\times \mathbf{E}=- \mu \omega \mathbf{H}
+\end{align}$$
+Then the $\mathbf{H}$ field is in the $y$ direction. And the magnitude factor is just $-\frac{k}{\mu \omega}=- \frac{1}{\mu v}=- \sqrt{ \frac{\epsilon}{\mu} }=C$. Then:
+$$\begin{align}
+H= -CE_{1}e^{ikz}+CE_{2}e^{-ikz}
+\end{align}$$
+Then by inserting $z=0\text{ and }d$, we have:
+$$\begin{align}
+ & E_{0}=E_{1}+E_{2} \\
+ & H_{0}=-CE_{1}+CE_{2} \\
+ & CE_{d}=CE_{1}e^{ikd}+CE_{2}e^{-ikd} \\
+ & H_{d}=-CE_{1}e^{ikd}+CE_{2}e^{-ikd}
+\end{align}$$
+We can solve:
+$$\begin{align}
+ & E_{1}=\frac{CE_{d}-H_{d}}{2C}e^{-ikd},\ E_{2}= \frac{CE_{d}+H_{d}}{2C}e^{ikd}
+\end{align}$$
+Then we have:
+$$\begin{align}
+ & E_{0}= E_{d}\cos kd+i \frac{H_{d}}{C}\sin kd \\
+ & H_{0}= H_{d}\cos kd+iCE_{d}\sin kd
+\end{align}$$
+Then:
+$$\begin{align}
+\begin{pmatrix}
+E_{0} \\
+H_{0}
+\end{pmatrix}=\begin{pmatrix}
+\cos kd & \frac{i\sin kd}{C} \\
+iC\sin kd & \cos kd
+\end{pmatrix} \begin{pmatrix}
+E_{d} \\
+H_{d}
+\end{pmatrix}
+\end{align}$$
