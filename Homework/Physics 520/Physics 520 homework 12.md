@@ -71,5 +71,144 @@ H-\mu N & = \sum_{\mathbf{k}}(\xi_{\mathbf{k}}(c^{\dagger}_{\mathbf{k},\uparrow}
 \end{pmatrix}\psi_{\mathbf{k}},\ \psi_{\mathbf{k}}=\begin{pmatrix} c_{\mathbf{k},\uparrow} & c^{\dagger}_{\mathbf{k},\uparrow} & c_{-\mathbf{k},\downarrow} & c^{\dagger}_{-\mathbf{k},\downarrow} 
 \end{pmatrix}^{T}
 \end{align}$$
+Take $\psi_{\mathbf{k}}=(c_{\mathbf{k},\uparrow},c_{\mathbf{k},\downarrow},c^{\dagger}_{-\mathbf{k},\uparrow},c^{\dagger}_{-\mathbf{k},\downarrow})^{T}$. Then $\psi_{\mathbf{k}}$ is still fermionic. (One can verify that $\{ (\psi_{\mathbf{k}})_{a},(\psi_{\mathbf{p}})^{\dagger}_{b} \}=\delta_{\mathbf{k},\mathbf{p}}\delta_{a,b}$.). Then we have:
+$$\begin{align}
+H-\mu N & = \sum_{\mathbf{k}}(\xi_{\mathbf{k}}(c^{\dagger}_{\mathbf{k},\uparrow}c_{\mathbf{k},\uparrow}+c^{\dagger}_{-\mathbf{k},\downarrow}c_{-\mathbf{k},\downarrow}))+\sum_{\mathbf{k}}(c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow}\Delta+\Delta ^{*}c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow}),\ \xi_{\mathbf{k}}=\epsilon_{\mathbf{k}}-\mu  \\
+ & = \sum_{\mathbf{k}}(\xi_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\uparrow}c_{\mathbf{k},\uparrow}-\xi_{\mathbf{k}}c_{-\mathbf{k},\downarrow}c^{\dagger}_{-\mathbf{k},\downarrow})+\sum_{\mathbf{k}}(c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow}\Delta+\Delta ^{*}c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow}) \\
+ & = \sum_{\mathbf{k}}\psi_{\mathbf{k}}^{\dagger} \begin{pmatrix}
+\xi_{\mathbf{k}} & 0 & 0 & \Delta \\
+0 & 0 & 0 & 0 \\
+0 & 0 & 0 & 0 &  \\
+\Delta ^{*} & 0 & 0 & -\xi_{\mathbf{k}} 
+\end{pmatrix} \psi_{\mathbf{k}}
+\end{align}$$
+We know that permuting the rows and columns does not change the spectrum. So we are effectively diagonalizing:
+$$\begin{pmatrix}
+\xi_{\mathbf{k}} & \Delta & 0 & 0 \\
+\Delta ^{*} & -\xi_{\mathbf{k}} & 0 & 0 \\
+0 & 0 & 0 & 0 \\
+0 & 0 & 0 & 0
+\end{pmatrix}$$
+Then we only need to diagonalize the block. The eigenequation is:
+$$\begin{align}
+ & (\xi_{\mathbf{k}}-E)(-\xi_{\mathbf{k}}-E)-|\Delta|^{2}=0 \\
+\implies & E^{2}-\xi_{\mathbf{k}}^{2}-|\Delta|^{2}=0 \\
+\implies & E= \pm \sqrt{ \xi_{\mathbf{k}}^{2}+|\Delta|^{2} }
+\end{align}$$
+The other two eigen values are just $E=0$. 
+## (e)
+
+Take $\Delta$ real. We have:
+$$
+\beta_{\mathbf{p}\uparrow}=u_{\mathbf{p}}c_{\mathbf{p}\uparrow}+v_{\mathbf{p}}c^{\dagger}_{-\mathbf{p}\downarrow},\qquad \beta_{-\mathbf{p}\downarrow}=u_{\mathbf{p}}c_{-\mathbf{p}\downarrow}-v_{\mathbf{p}}c^{\dagger}_{\mathbf{p}\uparrow}
+$$
+Then the fermionic anticommutation relations require:
+$$
+\begin{align}
+ & \{ \beta_{\mathbf{p},\uparrow},\beta_{\mathbf{p},\uparrow}^{\dagger} \}=1 \\
+\implies & \{ uc-vc^{\dagger},u^{*}c^{\dagger}-v^{*}c \}=1 \\
+\implies & |u_{\mathbf{p}} |^{2}+|{v}_{\mathbf{p}}|^{2}=1
+\end{align}
+$$
+$$
+\{\beta_{\mathbf{p}\uparrow},\beta_{-\mathbf{p}\downarrow}\}=-u_{\mathbf{p}}v_{\mathbf{p}}\{c_{\mathbf{p}\uparrow},c^{\dagger}_{\mathbf{p}\uparrow}\}+u_{\mathbf{p}}v_{\mathbf{p}}\{c^{\dagger}_{-\mathbf{p}\downarrow},c_{-\mathbf{p}\downarrow}\}=0
+$$
+Take $u$, $v$ real and set $u=\cos\theta$, $v=\sin\theta$. We can invert the transformation:
+$$
+c_{\mathbf{p}\uparrow}=u\beta_{\mathbf{p}\uparrow}-v\beta^{\dagger}_{-\mathbf{p}\downarrow},\qquad c^{\dagger}_{-\mathbf{p}\downarrow}=v\beta_{\mathbf{p}\uparrow}+u\beta^{\dagger}_{-\mathbf{p}\downarrow}
+$$
+Write $\beta_{1}\equiv\beta_{\mathbf{p}\uparrow}$ and $\beta_{2}\equiv\beta_{-\mathbf{p}\downarrow}$, we have:
+$$
+\begin{aligned}
+c^{\dagger}_{\mathbf{p}\uparrow}c_{\mathbf{p}\uparrow}+c^{\dagger}_{-\mathbf{p}\downarrow}c_{-\mathbf{p}\downarrow}
+&=\left(u\beta^{\dagger}_{1}-v\beta_{2}\right)\left(u\beta_{1}-v\beta^{\dagger}_{2}\right)+\left(v\beta_{1}+u\beta^{\dagger}_{2}\right)\left(v\beta^{\dagger}_{1}+u\beta_{2}\right)\\
+&=(u^{2}-v^{2})\left(\beta^{\dagger}_{1}\beta_{1}+\beta^{\dagger}_{2}\beta_{2}\right)-2uv\left(\beta^{\dagger}_{1}\beta^{\dagger}_{2}+\beta_{2}\beta_{1}\right)+2v^{2}
+\end{aligned}
+$$
+and:
+$$
+-\Delta\left(c^{\dagger}_{\mathbf{p}\uparrow}c^{\dagger}_{-\mathbf{p}\downarrow}+c_{-\mathbf{p}\downarrow}c_{\mathbf{p}\uparrow}\right)=-2\Delta uv\left(\beta^{\dagger}_{1}\beta_{1}+\beta^{\dagger}_{2}\beta_{2}\right)-\Delta(u^{2}-v^{2})\left(\beta^{\dagger}_{1}\beta^{\dagger}_{2}+\beta_{2}\beta_{1}\right)+\text{const}
+$$
+Hence
+$$
+H=\sum_{\mathbf{p}}\left[\lambda_{\mathbf{p}}\left(\beta^{\dagger}_{\mathbf{p}\uparrow}\beta_{\mathbf{p}\uparrow}+\beta^{\dagger}_{-\mathbf{p}\downarrow}\beta_{-\mathbf{p}\downarrow}\right)+\eta_{\mathbf{p}}\left(\beta^{\dagger}_{\mathbf{p}\uparrow}\beta^{\dagger}_{-\mathbf{p}\downarrow}+\beta_{-\mathbf{p}\downarrow}\beta_{\mathbf{p}\uparrow}\right)\right]+\text{const}
+$$
+where:
+$$
+\lambda_{\mathbf{p}}=\xi_{\mathbf{p}}(u^{2}-v^{2})-2\Delta uv,\qquad \eta_{\mathbf{p}}=-2\xi_{\mathbf{p}}uv-\Delta(u^{2}-v^{2})
+$$
+We want the hamiltonian to be diagonal. So we set:
+$$
+2\xi_{\mathbf{p}}uv+\Delta(u^{2}-v^{2})=0\quad\Longrightarrow\quad \xi_{\mathbf{p}}\sin2\theta+\Delta\cos2\theta=0\quad\Longrightarrow\quad \tan2\theta=-\frac{\Delta}{\xi_{\mathbf{p}}}
+$$
+We choose:
+$$
+\sin2\theta=-\frac{\Delta}{E_{\mathbf{p}}},\qquad \cos2\theta=\frac{\xi_{\mathbf{p}}}{E_{\mathbf{p}}},\qquad E_{\mathbf{p}}=\sqrt{\xi^{2}_{\mathbf{p}}+\Delta^{2}}
+$$
+(we can obtain the negative branch by observing that $\sin 2\theta= \frac{\Delta}{E_{\mathbf{p}}},\ \cos 2\theta= - \frac{\xi_{\mathbf{p}}}{E_{\mathbf{p}}}$ satisfies $\tan 2\theta=- \frac{\Delta}{\xi_{\mathbf{p}}}$ as well). Then we have:
+$$
+\lambda_{\mathbf{p}}=\xi_{\mathbf{p}}\cos2\theta-\Delta\sin2\theta=E_{\mathbf{p}}=\pm\sqrt{\xi^{2}_{\mathbf{p}}+\Delta^{2}}
+$$
+Next, if we are in the positive branch, we have:
+$$\begin{align}
+ & \cos 2\theta= 2\cos ^{2}\theta-1 = \frac{\xi_{\mathbf{p}}}{E_{\mathbf{p}}} \\
+\implies & u_{\mathbf{p}}^{2}= \frac{1}{2}\left( 1+ \frac{\xi_{\mathbf{p}}}{E_{\mathbf{p}}} \right) \\
+ & \sin ^{2} \theta= \frac{1-\cos 2\theta}{2}= \frac{1}{2}\left( 1- \frac{\xi_{\mathbf{p}}}{E_{\mathbf{p}}} \right) \\
+\implies & v^{2}_{\mathbf{p}}= \frac{1}{2}\left( 1- \frac{\xi_{\mathbf{p}}}{E_{\mathbf{p}}} \right) 
+\end{align}$$
+If we are in the negative branch, we just flip the sign of $\xi_{\mathbf{p}}$. 
+## (f)
+
+We have $N= \sum_{\mathbf{k}}(\beta ^{\dagger}_{\mathbf{k},\uparrow}\beta_{\mathbf{k},\uparrow}+\beta ^{\dagger}_{-\mathbf{k},\downarrow}\beta_{-\mathbf{k},\downarrow})=\sum_{\mathbf{k}}N_{\mathbf{k}}$. Then:
+$$\begin{align}
+[N,H] & = \left[ \sum_{\mathbf{k}}N_{\mathbf{k}},\sum_{\mathbf{p}}\lambda_{\mathbf{p}}N_{\mathbf{p}} \right] \\
+ & = \sum_{\mathbf{k},\mathbf{p}}\lambda_{\mathbf{p}}[N_{\mathbf{k}},N_{\mathbf{p}}]
+\end{align}$$
+We know:
+$$\begin{align}
+[N_{\mathbf{k}},N_{\mathbf{p}}] & = [\beta ^{\dagger}_{\mathbf{k},\uparrow}\beta_{\mathbf{k},\uparrow}+\beta ^{\dagger}_{-\mathbf{k},\downarrow}\beta_{-\mathbf{k},\downarrow},\beta ^{\dagger}_{\mathbf{p},\uparrow}\beta_{\mathbf{p},\uparrow}+\beta ^{\dagger}_{-\mathbf{p},\downarrow}\beta_{-\mathbf{p},\downarrow}] 
+\end{align}$$
+If $\mathbf{k}\neq \mathbf{p}$, then the labels for each term in the above expression are different. In general, we are computing terms of this form $(a\neq b)$:
+$$\begin{align}
+[\beta ^{\dagger}_{a}\beta_{a},\beta ^{\dagger}_{b}\beta_{b}] & = \beta ^{\dagger}_{a}\beta_{a} \beta ^{\dagger}_{b}\beta_{b}-\beta ^{\dagger}_{b}\beta_{b}\beta ^{\dagger}_{a}\beta_{a} \\
+ & = \beta ^{\dagger}_{a}\beta_{a}\beta ^{\dagger}_{b}\beta_{b}-(-1)^{2}(-1)^{2} \beta ^{\dagger}_{a}\beta_{a}\beta ^{\dagger}_{b}\beta_{b} \\
+ & = 0 
+\end{align}$$
+Then:
+$$\begin{align}
+[N_{\mathbf{k}},N_{\mathbf{p}}]=0
+\end{align}$$
+If $\mathbf{k}=\mathbf{p}$, then the non-vanishing commutators would be:
+$$\begin{align}
+[N_{\mathbf{k}},N_{\mathbf{p}}] & = [\beta ^{\dagger}_{\mathbf{k},\uparrow}\beta_{\mathbf{k},\uparrow},\beta ^{\dagger}_{\mathbf{k},\uparrow}\beta_{\mathbf{k},\uparrow}]+ [\beta ^{\dagger}_{-\mathbf{k},\downarrow}\beta_{-\mathbf{k},\downarrow},\beta ^{\dagger}_{-\mathbf{k},\downarrow}\beta_{-\mathbf{k},\downarrow}] \\
+ & = 0
+\end{align}$$
+Therefore $[N,H]=0$. So the number of quasiparticles is conserved.
+## (g)
+
+We have:
+$$\begin{align}
+\langle c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow}\rangle & = \langle (v^{*}\beta ^{\dagger}_{\mathbf{k},\uparrow}+u^{*}\beta_{-\mathbf{k},\downarrow})(u\beta_{\mathbf{k},\uparrow}-v\beta ^{\dagger}_{-\mathbf{k},\downarrow})\rangle \\
+ & = v^{*}u \langle \beta ^{\dagger}_{\mathbf{k},\uparrow}\beta_{\mathbf{k},\uparrow}\rangle- u^{*}v \langle \beta_{-\mathbf{k},\downarrow}\beta ^{\dagger}_{-\mathbf{k},\downarrow}\rangle \\
+ & = v^{*} u n_{\mathbf{k},\uparrow}-u^{*}v(1- n_{-\mathbf{k},\downarrow})
+\end{align}$$
+Take $u,v\in \mathbb{R}$. Then:
+$$\begin{align}
+\langle c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow}\rangle  & = vu f_{\mathbf{k}}-uv(1-f_{\mathbf{k}}) \\
+ &  = uv(2f_{\mathbf{k}}-1)
+\end{align}$$
+Then:
+$$\begin{align}
+\Delta & = \frac{U}{V}\sum_{\mathbf{k}} uv(2f_{\mathbf{k}}-1) \\
+ & = \frac{U}{2V}\sum_{\mathbf{k}}\sin 2\theta(2f_{\mathbf{k}}-1) \\
+ & = -\frac{U}{2V}\sum_{\mathbf{k}}  \frac{\Delta}{\sqrt{ \xi_{\mathbf{k}}^{2}+\Delta^{2} }}\left(  \frac{2}{e^{\beta E_{\mathbf{k}} }+1}-1 \right) \\
+ \implies 1 & = \frac{U}{2V}\sum_{\mathbf{k}} \frac{1}{\sqrt{ \xi^{2}_{\mathbf{k}}+\Delta^{2} }} \frac{e^{\beta E_{\mathbf{k}}}-1}{e^{\beta E_{\mathbf{k}}}+1}= \frac{U}{2}\int_{|\xi_{\mathbf{k}}|\leq \hbar \omega_{D}}  \frac{d^{3}k}{(2\pi)^{3}} \frac{1}{\sqrt{ \xi^{2}_{\mathbf{k}}+\Delta^{2} }} \tanh\left( \frac{\beta E_{\mathbf{k}}}{2} \right) \\
+\implies & 1= \frac{U}{2}\int_{|\xi_{\mathbf{k}}|\leq \hbar \omega_{D} } \frac{d^{3}k}{(2\pi)^{3}} \frac{1}{E_{\mathbf{k}}}\tanh\left(  \frac{\beta E_{\mathbf{k}}}{2} \right)= \frac{U}{2}\int_{|\xi_{\mathbf{k}}|\leq \hbar \omega_{D}} dE N(E) \frac{1}{E}\tanh\left(  \frac{\beta E}{2} \right)
+\end{align}$$
+If we assume that the k-space is isotropic, then:
+$$\begin{align}
+ & 1= \frac{U}{2}\cdot 2 \int_{\Delta}^{\Delta+\hbar \omega_{D}}dE N(E) \frac{1}{E} \tanh\left(  \frac{\beta E}{2} \right) \\
+\implies & 1 \approx U N(\Delta)\int _{\Delta}^{\Delta+\hbar \omega_{D}}dE \frac{1}{E}\tanh\left(  \frac{\beta E}{2} \right)
+\end{align}$$
 
 
