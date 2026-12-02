@@ -115,3 +115,60 @@ E \\
 H
 \end{pmatrix}_{z=d}
 \end{align}$$
+## (b)
+
+Set $\delta= \frac{\pi}{2}$. Then the transfer matrix:
+$$\begin{align}
+\begin{pmatrix}
+0 & \frac{i}{n} \\
+in & 0
+\end{pmatrix}
+\end{align}$$
+## (c)
+
+We know that $E,H$ should be continuous since the material is an insulator and non-magnetic. Then the overall transfer matrix is:
+$$\begin{align}
+\begin{pmatrix}
+0 & \frac{i}{n_{L}} \\
+in_{L} & 0
+\end{pmatrix} \begin{pmatrix}
+0 & \frac{i}{n_{H}} \\
+in_{H} & 0
+\end{pmatrix} & = \begin{pmatrix}
+- \frac{n_{H}}{n_{L}} & 0 \\
+0 & - \frac{n_{L}}{n_{H}}
+\end{pmatrix} \\
+ & = \begin{pmatrix}
+-1.517 & 0 \\
+0 & -0.659
+\end{pmatrix}
+\end{align}$$
+## (d)
+
+For N HL pairs, we have:
+$$\begin{align}
+\begin{pmatrix}
+- \frac{n_{H}}{n_{L}} & 0 \\
+0 & - \frac{n_{L}}{n_{H}}
+\end{pmatrix}^{N} & = \begin{pmatrix}
+\left( - \frac{n_{H}}{n_{L}} \right)^{N } & 0 \\
+0 & \left( - \frac{n_{L}}{n_{H}} \right)^{N}
+\end{pmatrix}
+\end{align}$$
+## (e)
+
+This is because for each HL pair, as the beam is going into H, then we get a $\pi$ phase shift in the reflection. The beam then go into L, which does not have the reflection phase shift. But as this beam reflects back, the optical path length is $\frac{\lambda_{0}}{2}$, which gives a $\pi$ phase shift. Then these two beams just constructively interfere to enhance reflection. The more HL pairs you have, the more enhancement you will get.
+# Question 3
+## (a)
+
+The first reason could be that on the extended source, there is already a phase accumulation difference as the light propagate to the slits. Because the light are emitted from different spots, the distances between those spots and the slits are different. 
+
+The second reason could be that the light from different spots are not coherent. 
+## (b)
+
+We now that the distance from the source to the plane of slits is $L$. The source has linear extension of $a$. Therefore under paraxial approximation, we have:
+$$\begin{align}
+\Delta \theta_{S}= \frac{a}{L}
+\end{align}$$
+## (c)
+
