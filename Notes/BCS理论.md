@@ -107,3 +107,12 @@ $$\begin{align}
 E_{\mathbf{p}} & = \pm \sqrt{ \epsilon_{\mathbf{p}}^{2}+\Delta^{2} }
 \end{align}$$
 超导能隙为$2\Delta$。
+
+# 3. BCS基态
+
+构造BCS基态：
+$$\begin{align}
+\ket{\Psi_{\text{BCS}}}=\text{const.}\exp\left( \sum_{k}\alpha_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow} \right) 
+\end{align}$$
+可以证明$\ket{\Psi_{\text{BCS}}}$是$H$本征态。我们在$\ket{\Psi_{\text{BCS}}}$下通过最小化$\langle H\rangle$来找到基态。
+
