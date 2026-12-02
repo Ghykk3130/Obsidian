@@ -39,7 +39,7 @@ where the field $E$ is in the x direction. By $\nabla \times \mathbf{E}=- \frac{
 $$\begin{align}
 \mathbf{k}\times \mathbf{E}=- \mu \omega \mathbf{H}
 \end{align}$$
-Then the $\mathbf{H}$ field is in the $y$ direction. And the magnitude factor is just $-\frac{k}{\mu \omega}=- \frac{1}{\mu v}=- \sqrt{ \frac{\epsilon}{\mu} }=C$. Then:
+Then the $\mathbf{H}$ field is in the $y$ direction. And the magnitude factor is just $-\frac{k}{\mu \omega}=- \frac{1}{\mu v}=- \sqrt{ \frac{\epsilon}{\mu} }=-C$. Then:
 $$\begin{align}
 H= -CE_{1}e^{ikz}+CE_{2}e^{-ikz}
 \end{align}$$
@@ -71,4 +71,47 @@ iC\sin kd & \cos kd
 E_{d} \\
 H_{d}
 \end{pmatrix}
+\end{align}$$
+Recall that for non-magnetic materials, $\mu_{r}=1$. We know that:
+$$\begin{align}
+C & = \sqrt{ \frac{\epsilon}{\mu} } \\
+ & = \sqrt{ \frac{\epsilon_{r}\epsilon_{0}}{\mu_{0}} } \\
+ & = \sqrt{ \epsilon_{r}\mu_{r} } \frac{1}{\sqrt{ \epsilon_{0} /\mu_{0} }} \\
+ & = \frac{n}{Z_{0}}
+\end{align}$$
+Then:
+$$\begin{align}
+ & \begin{pmatrix}
+E_{0} \\
+H_{0}
+\end{pmatrix}= \begin{pmatrix}
+\cos kd &  Z_{0} \frac{i}{n}\sin kd \\
+  \frac{in}{Z_{0}}\sin kd & \cos kd
+\end{pmatrix} \begin{pmatrix}
+E_{d} \\
+H_{d}
+\end{pmatrix} \\
+\implies & \begin{pmatrix}
+E_{0} \\
+Z_{0}H_{0}
+\end{pmatrix}= \begin{pmatrix}
+\cos kd & \frac{i}{n}\sin kd \\
+in \sin kd & \cos kd
+\end{pmatrix} \begin{pmatrix}
+E_{d} \\
+Z_{0}H_{d}
+\end{pmatrix}
+\end{align}$$
+If we ignore the normalization factor $Z_{0}$, and let $\delta=kd$, then we have:
+$$\begin{align}
+ & \begin{pmatrix}
+E \\
+H
+\end{pmatrix}_{z=0}= \begin{pmatrix}
+\cos\delta & \frac{i}{n}\sin\delta \\
+in \sin\delta & \cos\delta
+\end{pmatrix} \begin{pmatrix}
+E \\
+H
+\end{pmatrix}_{z=d}
 \end{align}$$
