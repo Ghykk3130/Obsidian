@@ -184,6 +184,30 @@ $$\begin{align}
  & = 0
 \end{align}$$
 Therefore $[N,H]=0$. So the number of quasiparticles is conserved.
+
+To compute the particle number commutator, we first try:
+$$\begin{align}
+\left[ \sum_{\mathbf{k},s}c^{\dagger}_{\mathbf{k},s}c_{\mathbf{k},s},c^{\dagger}_{\mathbf{p},\sigma} \right] & = [c^{\dagger}_{\mathbf{p},\sigma}c_{\mathbf{p},\sigma},c^{\dagger}_{\mathbf{p},\sigma}] \\
+ & = c^{\dagger}cc^{\dagger}-c^{\dagger}c^{\dagger}c \\
+ & = c^{\dagger}cc^{\dagger} \\
+ & = c^{\dagger}(1-c^{\dagger}c) \\
+ & = c^{\dagger}_{\mathbf{p},\sigma}
+\end{align}$$
+Similarly:
+$$\begin{align}
+\left[ \sum_{\mathbf{k},s}c^{\dagger}_{\mathbf{k},s}c_{\mathbf{k},s},c_{\mathbf{p},\sigma} \right] &= [c^{\dagger}_{\mathbf{p},\sigma}c_{\mathbf{p},\sigma},c_{\mathbf{p},\sigma}] \\
+ & = c^{\dagger}cc-cc^{\dagger}c \\
+ & = -cc^{\dagger}c \\
+ & = -(1-c^{\dagger}c)c \\
+ & = -c_{\mathbf{p},\sigma}
+\end{align}$$
+Therefore:
+$$\begin{align}
+\left[ \sum_{\mathbf{k},\sigma}c^{\dagger}_{\mathbf{k},s}c_{\mathbf{k},s},\sum_{\mathbf{k}}\xi_{\mathbf{p}} (n_{\mathbf{k},\uparrow}+n_{-\mathbf{k},\downarrow})+\sum_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow }\Delta+\sum_{\mathbf{k}}\Delta ^{*}c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow} \right] & = \sum_{\mathbf{k}}\left[ \sum_{\mathbf{p},\sigma}c^{\dagger}_{\mathbf{p},\sigma}c_{\mathbf{p},\sigma},c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow}\Delta \right]+ \sum_{\mathbf{k}}\left[ \sum_{\mathbf{p},\sigma}c^{\dagger}_{\mathbf{p},\sigma}c_{\mathbf{p},\sigma},c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow}\Delta ^{*} \right]  \\
+ & = 2\Delta\sum_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow}-2\Delta ^{*}\sum_{\mathbf{k}}c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow}
+\end{align}$$
+This is non-zero. 
+
 ## (g)
 
 We have:
@@ -212,19 +236,31 @@ $$\begin{align}
 \end{align}$$
 Set $F(\Delta,T)=UN(0)\int_{0}^{\hbar \omega_{D}}d\xi \frac{1}{E}\tanh\left(  \frac{\beta E}{2} \right)$. Obviously, $\tanh$'s slope is at most $1$ at the origin. Then the slope is always smaller. But the slope of $E$ is always $1$. Therefore, $E$ grows faster than $\tanh \left(  \frac{\beta E}{2} \right)$. Then $F(\Delta,T)$ is a decreasing function of $E$, which means that it is also a decreasing function of $\Delta$. 
 
-Know that $F(\Delta,T)$ takes maximum at $\Delta=0$, so if $F_{\text{max}}>1$, then there must be solutions $\Delta\neq 0$. However, once $F_{\text{max}}=1$, the gap closes. So the critical case is:
+Know that $F(\Delta,T)$ takes maximum at $\Delta=0$, so if $F_{\text{max}}>1$, then there must be solutions $\Delta\neq 0$. However, once $F_{\text{max}}<1$, the gap closes. Obviously for $F_{\text{max}}=1$, the only self-consistent solution is $\Delta=0$. 
+
+If we are close to transition, we take $\Delta=0$. Then:
 $$\begin{align}
- & F_{\text{max}}= UN(0)\int_{0}^{\hbar \omega_{D}}d\xi \frac{1}{\xi}\tanh\left(  \frac{\beta \xi}{2} \right)=1 \\
-\implies & UN(0)\int_{0}^{\beta \hbar \omega_{D}}dx \frac{1}{x}\tanh\left(  \frac{x}{2} \right)\approx 1
+ & 1= UN(0)\int_{0}^{\hbar \omega_{D}}d\xi \frac{1}{\xi} \tanh \frac{\beta \xi}{2} \\
+\implies & 1=UN(0) \int_{0}^{\beta \hbar \omega_{D}/2}dx \frac{1}{x}\tanh x
 \end{align}$$
-By Mathematica, we know $\int_{0}^{\hbar \beta \omega_{D}}dx \frac{1}{x}\tanh\left(  \frac{x}{2} \right)\approx \ln \frac{2e^{0.5772}\beta \hbar \omega_{D}}{\pi}$. So the critical condition is:
+We have:
 $$\begin{align}
- & UN(0)\ln \frac{2e^{0.5772}\beta \hbar \omega_{D}}{\pi}=1 \\
-\implies & T_{c}= \frac{2e^{0.5772}}{\pi k_{B}}e^{- \frac{1}{UN(0)}}\hbar \omega_{D}
+\int_{0}^{\beta \hbar \omega_{D}/2}dx \frac{1}{x}\tanh x & =  \ln \frac{\beta \hbar \omega_{D}}{2} \tanh \frac{\beta \hbar \omega_{D}}{2} - \int_{0}^{\beta \hbar \omega_{D}/2}dx \ln x \frac{1}{\cosh ^{2}x}
+\end{align}$$
+We know that for large $x$, the integrand $\frac{\ln x}{\cosh ^{2}x}\sim \frac{\ln x}{(e^{x})^{2}}$ would be very small. Therefore, the tail does not contribute too much. So we approximate by:
+$$\begin{align}
+\int_{0}^{\beta \hbar \omega_{D}/2}dx \frac{1}{x}\tanh x & =  \ln \frac{\beta \hbar \omega_{D}}{2} \tanh \frac{\beta \hbar \omega_{D}}{2} - \int_{0}^{\infty}dx \ln x \frac{1}{\cosh ^{2}x} \\
+ & = \ln \frac{\beta \hbar \omega_{D}}{2}\tanh \frac{\beta \hbar \omega_{D}}{2}- \gamma \\
+ & \approx \ln \frac{\beta \hbar \omega_{D}}{2}-\gamma \\
+ & = \ln\left(  e^{-\gamma} \frac{\beta \hbar \omega_{D}}{2} \right)
+\end{align}$$
+Set this equal to one to obtain:
+$$\begin{align}
+ & k_{B}T_{c}= \frac{e^{-\gamma}}{2}\hbar \omega_{D}\exp\left( - \frac{1}{UN(0)} \right)=1.13 \hbar \omega_{D}\exp\left( - \frac{1}{UN(0)} \right)
 \end{align}$$
 At $T=0$, we have:
 $$\begin{align}
-F(\Delta,0) & = UN(0)\int_{0}^{\hbar \omega_{D}}d\xi \frac{1}{\sqrt{ \xi^{2}+\Delta^{2} }} \\
+1 & = UN(0)\int_{0}^{\hbar \omega_{D}}d\xi \frac{1}{\sqrt{ \xi^{2}+\Delta^{2} }} \\
  & = UN(0)\int_{0}^{\hbar \omega_{D}}d\xi \frac{1}{\sqrt{ \xi^{2}-(i\Delta )^{2} }} \\
   & = UN(0)  \frac{1}{i} \int \frac{d\xi}{i\Delta} \frac{1}{\sqrt{ 1-\left(  \frac{\xi}{i\Delta} \right)^{2} }} \\
  & = -iUN(0)\arcsin\left(  \frac{\hbar \omega_{D}}{i\Delta} \right)
@@ -237,7 +273,7 @@ $$\begin{align}
 \end{align}$$
 This approximation makes sense because $\Delta$ is small. So that $e^{ \frac{1}{UN(0)}}- e^{- \frac{1}{UN(0)}}$ must be large. Therefore the denominator is dominated by $e^{\frac{1}{UN(0)}}$. Combine with the $T_{c}$ found above, we get:
 $$\begin{align}
- & \frac{T_{c}}{\Delta}= \frac{2e^{0.5772}}{2\pi k_{B}} \\
-\implies & 2\Delta= \frac{2\pi k_{B}}{e^{0.5772}}T_{c}\approx  3.52 T_{c}
+ & \frac{T_{c}}{\Delta}= \frac{1.13}{2 k_{B}} \\
+\implies & 2\Delta=  3.52 T_{c}
 \end{align}$$
 

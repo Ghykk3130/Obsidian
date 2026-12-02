@@ -587,6 +587,42 @@ k_{Z_{2}}= ik_{0}\sqrt{ n_{1}^{2}\sin ^{2}\theta_{i}-n_{2}^{2} }
 \end{align}$$
 ## (d)
 
+Know that $\mathbf{H}\propto \mathbf{k}\times \mathbf{E}$. If $\mathbf{E}\\ \propto \cos(\omega t)$. Since $\mathbf{k}=(k^{x}_{t},0,i\kappa)$. So $H_{z}\propto k_{i}^{x}\cos(\omega t)$, $H_{x}\propto \kappa \sin(\omega t)$. The reason why we are having a sin is because the $i$ carried by $\kappa$ gives a phase shift of $\frac{\pi}{2}$. So:
+$$\begin{align}
+ & \mathbf{S}=\mathbf{E}\times \mathbf{H}
+\end{align}$$
+Then:
+$$\begin{align}
+S_{z} & = E_{x}H_{y}-E_{y}H_{x} \\
+ & = -E_{y}H_{x} \\
+ & \propto \sin(\omega t)\cos(\omega t)\propto \sin(2\omega t)
+\end{align}$$
+Then the power transmitted is $\propto \langle \sin 2\omega t\rangle$. But $\int_{0}^{T}dt \sin(2\omega t)=0$. So we must have $S_{z}=0$. 
+## (e)
+
+Recall:
+$$\begin{align}
+\cos \theta_{t} & = \sqrt{ 1-\sin ^{2}\theta_{t} } \\
+ & = \sqrt{ 1- \frac{n_{2}^{2}}{n_{1}^{2}}\sin ^{2}\theta_{i} } \\
+ & = \frac{i}{n_{1}}\sqrt{ n_{2}^{2}\sin ^{2}\theta_{i}-n_{1}^{2} }
+\end{align}$$
+If we look at:
+$$\begin{align}
+r_{s} & = \frac{n_{1}\cos \theta_{i}-n_{2}\cos \theta_{t}}{n_{1}\cos \theta_{i}+n_{2}\cos \theta_{t}} \\
+ & = \frac{n_{1}\cos \theta_{i}- i \frac{n_{2}}{n_{1}}\sqrt{ n_{2}^{2}\sin ^{2}\theta_{i}-n_{1}^{2} }}{n_{1}\cos \theta_{i}+i \frac{n_{2}}{n_{1}}\sqrt{ n_{2}^{2}\sin ^{2}\theta_{i}-n_{1}^{2} }}
+\end{align}$$
+Then the numerator and denominator are complex conjugate. So $|r_{s}|=1$. And:
+$$\begin{align}
+\text{arg}  (r_{s}) & = -2\arctan\left(  \frac{n_{2}}{n_{1}^{2}} \frac{\sqrt{ n_{2}^{2}\sin ^{2}\theta_{i}-n_{1}^{2} }}{\cos \theta_{i}} \right)
+\end{align}$$
+For the same reason, the denominator and numerator of $r_{p}$ are also complex conjugate. So $|r_{p}|=1$. By replacing $n_{1}\leftrightarrow n_{2}$, we get:
+$$\begin{align}
+\text{arg}(r_{p})=-2 \arctan\left(  \frac{n_{1}}{n_{2}^{2}} \frac{\sqrt{ n_{2}^{2}\sin ^{2}\theta_{i}-n_{1}^{2} }}{\cos \theta_{i}} \right)
+\end{align}$$
+The arguments are different in general.
+## (f)
+
+An incident linearly polarized wave with equal TE ($s$) and TM ($p$) components consists of two orthogonal field components of equal amplitude $E_0$ oscillating in phase. Upon total internal reflection, $\vert{}r_s\vert{} = \vert{}r_p\vert{} = 1$ preserves the equal amplitudes, while the unequal phase shifts are given by the unequal arguments. So the two orthogonal oscillations are out of step and the electric field traces an ellipse.
 
 
 
