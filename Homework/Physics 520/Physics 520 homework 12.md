@@ -61,51 +61,107 @@ $$\lambda= \sqrt{ E_{0}^{2}+E_{1}^{2} }$$
 ## (d)
 
 We guess:
-$$\begin{align}
-\ket{\Psi_{\text{BCS}}}  & = \prod_{\mathbf{k}}(u_{\mathbf{k}}+v_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow})\ket{0} 
-\end{align}$$
-We first compute:
-$$\begin{align}
-n_{\mathbf{k},\uparrow} \ket{\Psi_{\text{BCS}}} & =  
-\end{align}$$
+$$
+|\Psi_{\text{BCS}}\rangle=\prod_{\mathbf{k}}(u_{\mathbf{k}}+v_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow})|0\rangle
+$$
+where $u_{\mathbf{k}}\in\mathbb{R}_{\ge0}$, $v_{\mathbf{k}}=|v_{\mathbf{k}}|e^{i\theta_{\mathbf{k}}}$, $u^{2}_{\mathbf{k}}+|v_{\mathbf{k}}|^{2}=1$. This is the most general state in which each pair independently sits in a superposition of $|0\rangle$ and $|pair\rangle$; the price is that $N$ is not conserved.
 
+The pairing term is written with a minus sign below. With the problem's $+\Delta c^{\dagger}c^{\dagger}$ convention, the phase locking below gives $\theta_{\mathbf{k}}=\phi+\pi$ instead, so $v_{\mathbf{k}}=-|v_{\mathbf{k}}|e^{i\phi}$ and $u_{\mathbf{k}}v_{\mathbf{k}}=-\Delta/2E_{\mathbf{k}}$, while $E_{\mathbf{k}}$ and the spectrum are unchanged.
+
+We first compute:
+$$
+\begin{align}
+\langle n_{\mathbf{k},\uparrow}\rangle & =\langle n_{-\mathbf{k},\downarrow}\rangle=|v_{\mathbf{k}}|^{2} \\
+\langle c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow}\rangle & =u_{\mathbf{k}}v_{\mathbf{k}} \\
+\langle c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow}\rangle & =u_{\mathbf{k}}v^{*}_{\mathbf{k}}
+\end{align}
+$$
+where $c^{\dagger}c^{\dagger}$ keeps only the $u_{\mathbf{k}}|0\rangle$ term, which then contracts with $\langle pair|$.
 
 We have:
-$$\begin{align}
-H-\mu N & = \sum_{\mathbf{k}}(\xi_{\mathbf{k}}(c^{\dagger}_{\mathbf{k},\uparrow}c_{\mathbf{k},\uparrow}+c^{\dagger}_{-\mathbf{k},\downarrow}c_{-\mathbf{k},\downarrow}))+\sum_{\mathbf{k}}(c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow}\Delta+\Delta ^{*}c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow}),\ \xi_{\mathbf{k}}=\epsilon_{\mathbf{k}}-\mu \\
- & = \sum_{\mathbf{k}}\psi_{\mathbf{k}}^{\dagger} \begin{pmatrix}
-\xi_{\mathbf{k}} & 0 & 0 & \Delta \\
-0 & 0 & 0 & 0 \\
-0 & 0 & \xi_{\mathbf{k}} & 0 \\
-\Delta ^{*} & 0 & 0 & 0
-\end{pmatrix}\psi_{\mathbf{k}},\ \psi_{\mathbf{k}}=\begin{pmatrix} c_{\mathbf{k},\uparrow} & c^{\dagger}_{\mathbf{k},\uparrow} & c_{-\mathbf{k},\downarrow} & c^{\dagger}_{-\mathbf{k},\downarrow} 
-\end{pmatrix}^{T}
-\end{align}$$
-Take $\psi_{\mathbf{k}}=(c_{\mathbf{k},\uparrow},c_{\mathbf{k},\downarrow},c^{\dagger}_{-\mathbf{k},\uparrow},c^{\dagger}_{-\mathbf{k},\downarrow})^{T}$. Then $\psi_{\mathbf{k}}$ is still fermionic. (One can verify that $\{ (\psi_{\mathbf{k}})_{a},(\psi_{\mathbf{p}})^{\dagger}_{b} \}=\delta_{\mathbf{k},\mathbf{p}}\delta_{a,b}$.). Then we have:
-$$\begin{align}
-H-\mu N & = \sum_{\mathbf{k}}(\xi_{\mathbf{k}}(c^{\dagger}_{\mathbf{k},\uparrow}c_{\mathbf{k},\uparrow}+c^{\dagger}_{-\mathbf{k},\downarrow}c_{-\mathbf{k},\downarrow}))+\sum_{\mathbf{k}}(c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow}\Delta+\Delta ^{*}c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow}),\ \xi_{\mathbf{k}}=\epsilon_{\mathbf{k}}-\mu  \\
- & = \sum_{\mathbf{k}}(\xi_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\uparrow}c_{\mathbf{k},\uparrow}-\xi_{\mathbf{k}}c_{-\mathbf{k},\downarrow}c^{\dagger}_{-\mathbf{k},\downarrow})+\sum_{\mathbf{k}}(c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow}\Delta+\Delta ^{*}c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow}) \\
- & = \sum_{\mathbf{k}}\psi_{\mathbf{k}}^{\dagger} \begin{pmatrix}
-\xi_{\mathbf{k}} & 0 & 0 & \Delta \\
-0 & 0 & 0 & 0 \\
-0 & 0 & 0 & 0 &  \\
-\Delta ^{*} & 0 & 0 & -\xi_{\mathbf{k}} 
-\end{pmatrix} \psi_{\mathbf{k}}
-\end{align}$$
-We know that permuting the rows and columns does not change the spectrum. So we are effectively diagonalizing:
-$$\begin{pmatrix}
-\xi_{\mathbf{k}} & \Delta & 0 & 0 \\
-\Delta ^{*} & -\xi_{\mathbf{k}} & 0 & 0 \\
-0 & 0 & 0 & 0 \\
-0 & 0 & 0 & 0
-\end{pmatrix}$$
-Then we only need to diagonalize the block. The eigenequation is:
-$$\begin{align}
- & (\xi_{\mathbf{k}}-E)(-\xi_{\mathbf{k}}-E)-|\Delta|^{2}=0 \\
-\implies & E^{2}-\xi_{\mathbf{k}}^{2}-|\Delta|^{2}=0 \\
-\implies & E= \pm \sqrt{ \xi_{\mathbf{k}}^{2}+|\Delta|^{2} }
-\end{align}$$
-The other two eigen values are just $E=0$. 
+$$
+K=H-\mu N=\sum_{\mathbf{k},\sigma}\xi_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\sigma}c_{\mathbf{k},\sigma}-\sum_{\mathbf{k}}\left(\Delta c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow}+\Delta^{*}c_{-\mathbf{k},\downarrow}c_{\mathbf{k},\uparrow}\right)
+$$
+Then:
+$$
+\begin{align}
+\mathcal{E}(\{u,v\}) & =\langle K\rangle \\
+ & =\sum_{\mathbf{k}}\left[2\xi_{\mathbf{k}}|v_{\mathbf{k}}|^{2}-\Delta u_{\mathbf{k}}v^{*}_{\mathbf{k}}-\Delta^{*}u_{\mathbf{k}}v_{\mathbf{k}}\right]
+\end{align}
+$$
+Write $\Delta=|\Delta|e^{i\phi}$ and $v_{\mathbf{k}}=|v_{\mathbf{k}}|e^{i\theta_{\mathbf{k}}}$, then
+$$
+-\Delta uv^{*}-\Delta^{*}uv=-2|\Delta|u|v|\cos(\phi-\theta_{\mathbf{k}})
+$$
+The phase $\theta_{\mathbf{k}}$ appears only in this term, so each $\mathbf{k}$ locks its phase independently. We enforce $\cos(\phi-\theta_{\mathbf{k}})=1$:
+$$
+\begin{align}
+\implies & \theta_{\mathbf{k}}=\phi,\qquad v_{\mathbf{k}}=|v_{\mathbf{k}}|e^{i\phi}
+\end{align}
+$$
+Nothing else fixes this phase; without the pairing term it would be free. Then:
+$$
+\mathcal{E}=\sum_{\mathbf{k}}\left[2\xi_{\mathbf{k}}|v_{\mathbf{k}}|^{2}-2|\Delta|u_{\mathbf{k}}|v_{\mathbf{k}}|\right]
+$$
+Set $u_{\mathbf{k}}=\cos\alpha_{\mathbf{k}}$, $|v_{\mathbf{k}}|=\sin\alpha_{\mathbf{k}}$, $\alpha_{\mathbf{k}}\in[0,\pi/2]$, then
+$$
+\mathcal{E}=\sum_{\mathbf{k}}\left[\xi_{\mathbf{k}}(1-\cos2\alpha_{\mathbf{k}})-|\Delta|\sin2\alpha_{\mathbf{k}}\right]
+$$
+We enforce:
+$$
+\begin{align}
+\frac{\partial\mathcal{E}}{\partial\alpha_{\mathbf{k}}} & =2\xi_{\mathbf{k}}\sin2\alpha_{\mathbf{k}}-2|\Delta|\cos2\alpha_{\mathbf{k}}=0 \\
+\implies & \tan2\alpha_{\mathbf{k}}=\frac{|\Delta|}{\xi_{\mathbf{k}}}
+\end{align}
+$$
+The second derivative is $4(\xi_{\mathbf{k}}\cos2\alpha_{\mathbf{k}}+|\Delta|\sin2\alpha_{\mathbf{k}})=4E_{\mathbf{k}}>0$, so this is a minimum. Then:
+$$
+\begin{align}
+ & \sin2\alpha_{\mathbf{k}}=\frac{|\Delta|}{E_{\mathbf{k}}},\qquad \cos2\alpha_{\mathbf{k}}=\frac{\xi_{\mathbf{k}}}{E_{\mathbf{k}}},\qquad E_{\mathbf{k}}=\sqrt{\xi^{2}_{\mathbf{k}}+|\Delta|^{2}} \\
+\implies & u^{2}_{\mathbf{k}}=\frac{1+\cos2\alpha_{\mathbf{k}}}{2}=\frac{1}{2}\left(1+\frac{\xi_{\mathbf{k}}}{E_{\mathbf{k}}}\right),\qquad v^{2}_{\mathbf{k}}=\frac{1-\cos2\alpha_{\mathbf{k}}}{2}=\frac{1}{2}\left(1-\frac{\xi_{\mathbf{k}}}{E_{\mathbf{k}}}\right)
+\end{align}
+$$
+Substitute back:
+$$
+\mathcal{E}_{\min}=\sum_{\mathbf{k}}\left[\xi_{\mathbf{k}}\left(1-\frac{\xi_{\mathbf{k}}}{E_{\mathbf{k}}}\right)-\frac{|\Delta|^{2}}{E_{\mathbf{k}}}\right]=\sum_{\mathbf{k}}(\xi_{\mathbf{k}}-E_{\mathbf{k}})
+$$
+We have $u_{\mathbf{k}}v_{\mathbf{k}}=\frac{1}{2}\sin2\alpha_{\mathbf{k}}=\frac{\Delta}{2E_{\mathbf{k}}}$. Substitute into the definition of $\Delta$:
+$$
+\begin{align}
+\Delta & =\frac{U}{V}\sum_{\mathbf{k}}u_{\mathbf{k}}v_{\mathbf{k}}=\frac{U}{V}\sum_{\mathbf{k}}\frac{\Delta}{2E_{\mathbf{k}}} \\
+\implies & 1=\frac{U}{2V}\sum_{\mathbf{k}}\frac{1}{E_{\mathbf{k}}}
+\end{align}
+$$
+For fixed $\mathbf{k}$, the two modes span a 4-dimensional space, and the fermion parity splits it into
+$$
+\{|0\rangle,\ c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow}|0\rangle\},\qquad \{c^{\dagger}_{\mathbf{k},\uparrow}|0\rangle,\ c^{\dagger}_{-\mathbf{k},\downarrow}|0\rangle\}
+$$
+$K$ is quadratic and conserves parity, so the two sectors do not mix. The BCS factor is in the even sector, and the state orthogonal to it is $(-v^{*}+uc^{\dagger}c^{\dagger})|0\rangle$. The odd sector is the two single-occupation states.
+
+For the single quasiparticle, we replace the $\mathbf{k}$ factor by a single electron:
+$$
+|\Psi_{\mathbf{k},\uparrow}\rangle=c^{\dagger}_{\mathbf{k},\uparrow}\prod_{\mathbf{q}\neq\mathbf{k}}\left(u_{\mathbf{q}}+v_{\mathbf{q}}c^{\dagger}_{\mathbf{q},\uparrow}c^{\dagger}_{-\mathbf{q},\downarrow}\right)|0\rangle
+$$
+There is only one electron in the $\mathbf{k}$ pair, so the pairing expectation vanishes and only $\xi_{\mathbf{k}}$ remains. Then:
+$$
+E=\sum_{\mathbf{q}\neq\mathbf{k}}(\xi_{\mathbf{q}}-E_{\mathbf{q}})+\xi_{\mathbf{k}}=E_{g}+E_{\mathbf{k}}
+$$
+For the orthogonal pair state, we take
+$$
+|\phi_{\mathbf{k}}\rangle=\left(-v^{*}_{\mathbf{k}}+u_{\mathbf{k}}c^{\dagger}_{\mathbf{k},\uparrow}c^{\dagger}_{-\mathbf{k},\downarrow}\right)|0\rangle
+$$
+Its occupation is $u^{2}$ and its pairing expectation is $\langle c^{\dagger}c^{\dagger}\rangle=-uv^{*}$. Then:
+$$
+\langle\phi_{\mathbf{k}}|K_{\mathbf{k}}|\phi_{\mathbf{k}}\rangle=2\xi_{\mathbf{k}}u^{2}_{\mathbf{k}}+\Delta u_{\mathbf{k}}v^{*}_{\mathbf{k}}+\Delta^{*}u_{\mathbf{k}}v_{\mathbf{k}}=\xi_{\mathbf{k}}+E_{\mathbf{k}}
+$$
+which is $2E_{\mathbf{k}}$ above the $\xi_{\mathbf{k}}-E_{\mathbf{k}}$ of the ground-state pair. So the spectrum is $0$, $E_{\mathbf{k}}$, $2E_{\mathbf{k}}$.
+
+Collecting the four states of each pair, the many-body eigenstates and energies are
+$$
+|\Psi_{\{n\}}\rangle=\bigotimes_{\mathbf{k}}|\psi_{\mathbf{k}}(n_{\mathbf{k},\uparrow},n_{-\mathbf{k},\downarrow})\rangle,\qquad E_{\text{tot}}-\mu N=\sum_{\mathbf{k}}(\xi_{\mathbf{k}}-E_{\mathbf{k}})+\sum_{\mathbf{k}}E_{\mathbf{k}}(n_{\mathbf{k},\uparrow}+n_{-\mathbf{k},\downarrow})
+$$
+where $(n_{\mathbf{k},\uparrow},n_{-\mathbf{k},\downarrow})\in\{(0,0),(1,0),(0,1),(1,1)\}$ are the quasiparticle occupations, i.e. the BCS factor, the two single-occupation states, and the orthogonal pair state, with energies $\xi_{\mathbf{k}}-E_{\mathbf{k}}$, $\xi_{\mathbf{k}}$, and $\xi_{\mathbf{k}}+E_{\mathbf{k}}$.
+
 ## (e)
 
 Take $\Delta$ real. We have:
@@ -264,7 +320,7 @@ $$\begin{align}
  & \approx \ln \frac{\beta \hbar \omega_{D}}{2}-\gamma \\
  & = \ln\left(  e^{-\gamma} \frac{\beta \hbar \omega_{D}}{2} \right)
 \end{align}$$
-Set this equal to one to obtain:
+Here $\gamma$ is just a number that we substitute in later. Set the expression equal to one to obtain:
 $$\begin{align}
  & k_{B}T_{c}= \frac{e^{-\gamma}}{2}\hbar \omega_{D}\exp\left( - \frac{1}{UN(0)} \right)=1.13 \hbar \omega_{D}\exp\left( - \frac{1}{UN(0)} \right)
 \end{align}$$
@@ -284,6 +340,6 @@ $$\begin{align}
 This approximation makes sense because $\Delta$ is small. So that $e^{ \frac{1}{UN(0)}}- e^{- \frac{1}{UN(0)}}$ must be large. Therefore the denominator is dominated by $e^{\frac{1}{UN(0)}}$. Combine with the $T_{c}$ found above, we get:
 $$\begin{align}
  & \frac{T_{c}}{\Delta}= \frac{1.13}{2 k_{B}} \\
-\implies & 2\Delta=  3.52 T_{c}
+\implies & 2\Delta=  3.52 k_{B}T_{c}
 \end{align}$$
 
