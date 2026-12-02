@@ -33,7 +33,7 @@ Then the $d_{\text{min}}= \frac{\lambda_{0}}{2n_{2}}$, which is two times larger
 # Question 2
 ## (a)
 
-Say the field is propagating along z. Suppress the time-dependence $e^{i\omega t}$, we have:
+Say the field is propagating along z, and there is a reflected wave going opposite. Suppress the time-dependence $e^{i\omega t}$, we have:
 $$E=E_{1}e^{ikz}+E_{2}e^{-ikz}$$
 where the field $E$ is in the x direction. By $\nabla \times \mathbf{E}=- \frac{\partial \mathbf{B}}{\partial t}=- \mu \frac{\partial \mathbf{H}}{\partial t}$, we have:
 $$\begin{align}
@@ -161,9 +161,8 @@ This is because for each HL pair, as the beam is going into H, then we get a $\p
 # Question 3
 ## (a)
 
-The first reason could be that on the extended source, there is already a phase accumulation difference as the light propagate to the slits. Because the light are emitted from different spots, the distances between those spots and the slits are different. 
+On the extended source, the first issue is that the light from different spots are not coherent. They might be emitted with random phase. But even if when they are emitted, their phases are equal, spatial decoherence is still a problem.  There is already a phase accumulation difference as the light from two spots propagate to the slits. Because the light are emitted from different spots, the distances between those spots and the slits are different. This produce a phase difference that might destroy the coherence. 
 
-The second reason could be that the light from different spots are not coherent. 
 ## (b)
 
 We now that the distance from the source to the plane of slits is $L$. The source has linear extension of $a$. Therefore under paraxial approximation, we have:
@@ -174,19 +173,19 @@ $$\begin{align}
 
 Pick a point on the extended source with height $y$. Then the pathlength difference to the two slits is:
 $$\begin{align}
-\Delta L & = \sqrt{ L^{2}+ \left( \frac{d}{2}+y \right)^{2} }- \sqrt{ L^{2}+\left(  \frac{d}{2}-y \right)^{2} } \\
- & \approx \sqrt{ L^{2}+ dy }- \sqrt{ L^{2}-dy } \\
- & =L\sqrt{ 1+ \frac{dy}{L^{2}} }- L\sqrt{ 1- \frac{dy}{L} } \\
- & \approx \frac{dy}{L}
+\Delta L & = \sqrt{ L^{2}+ \left( \frac{a}{2}+y \right)^{2} }- \sqrt{ L^{2}+\left(  \frac{a}{2}-y \right)^{2} } \\
+ & \approx \sqrt{ L^{2}+ ay }- \sqrt{ L^{2}-ay } \\
+ & =L\sqrt{ 1+ \frac{ay}{L^{2}} }- L\sqrt{ 1- \frac{ay}{L} } \\
+ & \approx \frac{ay}{L}
 \end{align}$$
 So on the two ends of the source, the pathlength difference is at most:
 $$\begin{align}
-\frac{2d \frac{a}{2}}{L}= \frac{da}{L}
+\frac{2a \frac{d}{2}}{L}= \frac{da}{L}
 \end{align}$$
 If this gives a destructive interference, then we get the coherent length:
 $$\begin{align}
  & \frac{da}{L}= \frac{\lambda}{2} \\
-\implies & l_{\text{coh}}\sim  a \sim \frac{L \lambda }{a}
+\implies & l_{\text{coh}}\sim  d \sim \frac{L \lambda }{a}
 \end{align}$$
 ## (d)
 
@@ -222,6 +221,9 @@ $$\begin{align}
 L_{c} & = c\tau_{c} \\
  & = 18\text{ mm}
 \end{align}$$
+## (d)
+
+If the optical pathlength difference become $L_{c}$, then the temporal decoherence would destroy any pattern. So that the critical case is when $\Delta\text{OPL}=L_{c}=18\text{ mm}$.
 ## (e)
 
 From the formula above, we know that $\tau_{c}\propto \frac{1}{\Delta \lambda}$. So it is easy to conclude that the lower $\Delta \lambda$ is, the larger $\tau_{c}$ would be. From a quantum mechanical point of view, know that $\tau_{c}\Delta E \geq \hbar$, then the more precise we know about the spectrum, the longer $\tau_{c}$ would be.
