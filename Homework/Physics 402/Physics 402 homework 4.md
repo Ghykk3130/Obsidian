@@ -498,12 +498,98 @@ $$\begin{align}
 
 We calculate:
 $$\begin{align}
-\theta_{B} & = \arctan\left(  \frac{n_{a}}{n_{g}} \right)= \arctan\left(  \frac{2}{3} \right)= 33..69^{\circ}
+\theta_{B} & = \arctan\left(  \frac{n_{g}}{n_{a}} \right)= \arctan\left(  \frac{3}{2} \right)= 56.3^{\circ}
 \end{align}$$
 ## (c)
 
 In the derivation above, we have just shown that $\theta_{B}+\theta_{t}=90^{\circ}$.
 ## (d)
+
+If we are in TE mode, we set:
+$$\begin{align}
+ & r_{s}=0 \\
+\implies & n_{1}\cos \theta_{i}=n_{2}\cos \theta_{t} \\
+\end{align}$$
+We also have:
+$$n_{1}\sin \theta_{i}=n_{2}\sin \theta_{t}$$
+When $n_{1}\neq n_{2}$, squaring both equations and add them:
+$$\begin{align}
+ & n_{1}^{2}=n_{2}^{2} \rightarrow \leftarrow
+\end{align}$$
+which is impossible. 
+## (a)
+
+If the transmission angle is $90^{\circ}$, we have:
+$$\begin{align}
+ & n_{1}\sin \theta_{c}=n_{2} \sin 90^{\circ} \\
+\implies & \sin \theta_{c}= \frac{n_{2}}{n_{1}}
+\end{align}$$
+## (b)
+
+We have:
+$$\begin{align}
+\theta_{c} & = \arcsin\left(  \frac{n_{a}}{n_{g}} \right) =\arcsin\left(  \frac{2}{3} \right)\approx 41.8^{\circ}
+\end{align}$$
+This angle is identical for TE and TM polarizations because the derivation does not rely on laws involving polarization. We simply use Snell's law, which is the same for both TE and TM.
+# Question 10
+## (a)
+
+For TE wave, we have:
+$$\begin{align}
+ & \hat{\mathbf{k}}_{i}= (\sin 50^{\circ}, 0, -\cos 50^{\circ}) \\
+ & \hat{\mathbf{E}}_{i}= (0,-1,0) \\
+ & \hat{ \mathbf{H}}_{i}=(-\cos 50^{\circ}, 0,-\sin 50^{\circ})
+\end{align}$$
+And also:
+$$\begin{align}
+ & \hat{\mathbf{k}}_{r}= (\sin 50^{\circ},0,\cos 50^{\circ}) \\
+ & \hat{\mathbf{E}}_{r}= (0,-1,0) \\
+ &  \hat{\mathbf{H}}_{r}= (\cos 50^{\circ},0,-\sin 50^{\circ})
+\end{align}$$
+## (b)
+
+For TM wave, we have:
+$$\begin{align}
+ & \hat{\mathbf{E} }_{i}=(\cos 50^{\circ}, 0, \sin 50^{\circ}) \\
+ & \mathbf{H}_{i}=(0,-1,0)
+\end{align}$$
+## (c)
+
+We have:
+$$\begin{align}
+ & \nabla \times \mathbf{E}=- \mu_{0}\frac{\partial \mathbf{H} }{\partial t} \\
+\implies & \nabla \times(\nabla \times \mathbf{E})=-\mu_{0} \frac{\partial^{2}}{\partial^{} t^{2}}\epsilon \mathbf{E} \\
+\implies & -\nabla^{2}\mathbf{E}=- \mu_{0}\epsilon \frac{\partial^{2}}{\partial t^{2}}\mathbf{E} \\
+\implies & \left(  \mu_{0}\epsilon \frac{\partial^{2}}{\partial t^{2}}-\nabla^{2} \right)\mathbf{E}=0
+\end{align}$$
+where we assume that there is no charge, so that $\nabla \cdot \mathbf{E}=0$. Let $\mathbf{E}\propto e^{i(\mathbf{k}\cdot \mathbf{r}-\omega t)}=e^{i(k^{x}x+k^{z}z-\omega t)}$. Substitute this into the equation above to obtain:
+$$\begin{align}
+ & \mu_{0}\epsilon \omega^{2}-(k^{x})^{2}-(k^{z})^{2}=0 \\
+\implies & \mu_{0}\epsilon c^{2}k_{0}^{2}=(k^{x})^{2}+(k^{z})^{2} \\
+\implies & \left(  \frac{c}{v} \right)^{2}k_{0}^{2}=(k^{x})^{2}+(k^{z})^{2} \\
+\implies & n_{2}^{2}k_{0}^{2}=(k^{x}_{t})^{2}+(k^{z}_{t} )^{2}
+\end{align}$$
+Here we assume that $\mu_{r}=1$, and in the last step we substitute the transmission wave vector. By Snell's law we know that:
+$$\begin{align}
+k_{i}^{x}=k_{i}^{x}=k_{i} \sin \theta_{i}= n_{1}k_{0}\sin \theta_{i}
+\end{align}$$
+Then:
+$$\begin{align}
+  k_{t}^{z} & =\sqrt{ n_{2}^{2}k_{0}^{2}-n_{1}^{2}k_{0}\sin ^{2}\theta_{i} } 
+\end{align}$$
+If $\sin\theta_{i}> \frac{n_{2}}{n_{1}}$, then we have:
+$$\begin{align}
+k^{z}_{t} & = i k_{0}\sqrt{ n_{1}^{2}\sin ^{2}\theta_{i}-n_{2}^{2} }
+\end{align}$$
+If we switch to the notation in the problem, we have:
+$$\begin{align}
+k_{Z_{2}}= ik_{0}\sqrt{ n_{1}^{2}\sin ^{2}\theta_{i}-n_{2}^{2} }
+\end{align}$$
+## (d)
+
+
+
+
 
 
 
