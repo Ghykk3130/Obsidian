@@ -172,3 +172,18 @@ $$\begin{align}
 \end{align}$$
 ## (c)
 
+Pick a point on the extended source with height $y$. Then the pathlength difference to the two slits is:
+$$\begin{align}
+\Delta L & = \sqrt{ L^{2}+ \left( \frac{d}{2}+y \right)^{2} }- \sqrt{ L^{2}+\left(  \frac{d}{2}-y \right)^{2} } \\
+ & \approx \sqrt{ L^{2}+ dy }- \sqrt{ L^{2}-dy } \\
+ & =L\sqrt{ 1+ \frac{dy}{L^{2}} }- L\sqrt{ 1- \frac{dy}{L} } \\
+ & \approx \frac{dy}{L}
+\end{align}$$
+So on the two ends of the source, the pathlength difference is at most:
+$$\begin{align}
+\frac{2d \frac{a}{2}}{L}= \frac{da}{L}
+\end{align}$$
+If this gives a destructive interference, then we get the coherent length:
+$$\begin{align}
+ & \frac{das}{}
+\end{align}$$
