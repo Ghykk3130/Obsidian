@@ -288,7 +288,14 @@ $$\begin{align}
  & + \frac{4e^{4}}{E^{2}_{\text{cm}}(4m^{2}-E^{2}_{\text{cm}})\sin ^{2} \frac{\theta}{2} }\left( -2m^{2}\cos \theta+E^{2}_{\text{cm}}\cos ^{2} \frac{\theta}{2}  \right)\left( 4m^{2}-2m^{2}\cos \theta+E^{2}_{\text{cm}}\cos ^{2} \frac{\theta}{2} \right)
 \end{align}$$
 # Problem 3
+## (a)
 
+We have:
+$$\begin{align}
+ & \partial_{\mu} \frac{\partial\mathcal{L}}{\partial(\partial_{\mu}\phi_{A})}- \frac{\partial\mathcal{L}}{\partial \phi_{A}}= \Box \phi_{A}+m^{2}\phi_{A}+2g\phi_{C}\phi_{A}=0 \\
+ & \partial_{\mu} \frac{\partial\mathcal{L}}{\partial(\partial_{\mu}\phi_{B})}- \frac{\partial\mathcal{L}}{\partial \phi_{A}}= \Box \phi_{B}+m^{2}\phi_{B}+2g\phi_{C}\phi_{B}=0 \\
+ &  \partial_{\mu} \frac{\partial\mathcal{L}}{\partial(\partial_{\mu}\phi_{C})}- \frac{\partial\mathcal{L}}{\partial \phi_{C}}=  \Box\phi_{C} +M^{2}\phi_{C}+g\phi_{A}^{2}+g\phi_{B}^{2}=0
+\end{align}$$
 ## (b)
 
 We have:
@@ -307,4 +314,20 @@ $$\begin{align}
 \phi_{C}
 \end{pmatrix}_{0}
 \end{align}$$
+
+## (c)
+
+We compute:
+$$\begin{align}
+\frac{\partial\mathcal{L}}{\partial(\partial_{\mu}\phi_{A})}\delta \phi_{A} & = \lambda \phi_{B}\partial^{\mu}\phi_{A}
+\end{align}$$
+$$\frac{\partial\mathcal{L}}{\partial(\partial_{\mu}\phi_{B})}\delta \phi_{B}=-\lambda \phi_{A}\partial^{\mu}\phi_{B}$$
+We know that $\mathcal{J}^{\mu}=0$ since the lagrangian is not changing. So:
+$$\begin{align}
+j^{\mu} & = \phi_{B}\partial^{\mu}\phi_{A}-\phi_{A}\partial^{\mu}\phi_{B}
+\end{align}$$
+## (d)
+
+Each vertex carries $-ig$. The vertices are:
+## (e)
 
