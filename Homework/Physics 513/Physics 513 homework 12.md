@@ -122,6 +122,34 @@ $$\begin{align}
 
 = & \frac{1}{s^{2}} 32 [((p\cdot k^{'})(k\cdot p^{'})+(k\cdot k^{'})(p\cdot p^{'})+m^{2}p\cdot k+m^{2}p^{'}\cdot k^{'}+2m^{4}]
 \end{align}$$
+
+>[!Success] Lemma
+>$$p\cdot k=p^{'}\cdot k^{'},\ p\cdot p^{'}=k\cdot k^{'},\ k\cdot p^{'}=p\cdot k^{'}$$
+## Proof of lemma.
+
+Know that $p^{2}=k^{2}=p^{'2}=k^{'2}=m^{2}$. Then:
+$$\begin{align}
+ & (p+k)^{2}=(p^{'}+k^{'})^{2} \\
+\implies & p^{2}+k^{2}+2p\cdot k =p^{'2}+k^{'2}+2p^{'}\cdot k^{'} \\
+\implies & p\cdot k=p^{'}\cdot k^{'}
+\end{align}$$
+$$\begin{align}
+ & (p-p^{'})^{2}=(k-k^{'})^{2} \\
+\implies & p\cdot p^{'}=k\cdot k^{'} 
+\end{align}$$
+$$\begin{align}
+ & (k-p^{'})^{2}=(p-k^{'})^{2} \\
+\implies & k\cdot p^{'}=p\cdot k^{'}
+\end{align}$$
+>[!Right]
+>$\blacksquare$
+
+So:
+$$\begin{align}
+ & \frac{g_{\mu \nu}g_{\rho \sigma}}{s^{2}}\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma^{\rho}(\rlap{/}p+m)]\text{Tr}[ \gamma^{\nu}(\rlap{/}p^{'}+m)\gamma^{\sigma}(\rlap{/}k^{'}-m)] \\
+= &  \frac{32}{s^{2}}[(k\cdot p^{'})^{2}+(p\cdot p^{'})^{2}+2m^{2}p\cdot k+2m^{4}]
+\end{align}$$
+
 Similarly, it is easy to compute:
 $$\begin{align}
 \left|\bar{u}(p^{'})\gamma^{\mu}u(p) \frac{-ig_{\mu \nu}}{t}\bar{v}(k)\gamma^{\nu}v(k^{'})\right|^{2} & = \frac{g_{\mu \nu}g_{\rho \sigma}}{t^{2}}\text{Tr}(\gamma^{\mu}(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m))\text{Tr}(\gamma^{\nu}(\rlap{/}k-m)\gamma^{\sigma}(\rlap{/}k^{'}-m))
@@ -134,7 +162,8 @@ $$\begin{align}
 Then:
 $$\begin{align}
  & \frac{g_{\mu \nu}g_{\rho \sigma}}{t^{2}}\text{Tr}(\gamma^{\mu}(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m))\text{Tr}(\gamma^{\nu}(\rlap{/}k-m)\gamma^{\sigma}(\rlap{/}k^{'}-m)) \\
-= &  \frac{1}{t^{2}}32[ (p\cdot k^{'})(p^{'}\cdot k)+(p^{'}\cdot k^{'})(p\cdot k)-m^{2}p\cdot p^{'}-m^{2}k\cdot k^{'}+2m^{4}]
+= &  \frac{1}{t^{2}}32[ (p\cdot k^{'})(p^{'}\cdot k)+(p^{'}\cdot k^{'})(p\cdot k)-m^{2}p\cdot p^{'}-m^{2}k\cdot k^{'}+2m^{4}] \\
+= & \frac{32}{t^{2}}[(p\cdot k^{'})^{2}+(p\cdot k)^{2}-2m^{2}p\cdot p^{'}+2m^{4}]
 
 \end{align}$$
 
@@ -142,5 +171,91 @@ Next we compute the interference term. We compute:
 $$\begin{align}
  & \sum_{s,r,s ^{'},r^{'}}\left(\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{s} \bar{u}(p^{'})\gamma^{\nu}v(k^{'})\right)^{*}\left(\bar{u}(p^{'})\gamma^{\mu}u(p) \frac{-ig_{\mu \nu}}{t}\bar{v}(k)\gamma^{\nu}v(k^{'})\right) \\
 = &  \frac{g_{\mu \nu}g_{\rho \sigma}}{st}\sum\bar{u}^{s}\gamma^{\mu}u^{r}\bar{v}^{r ^{'}}\gamma^{\nu}u^{s ^{'}}\bar{u}^{s ^{'}}\gamma^{\rho}u^{s}\bar{v}^{r}\gamma^{\sigma}v^{r^{'}} \\
- = &  \frac{g_{\mu \nu}g_{\rho \sigma}}{st}\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma^{\sigma}(\rlap{/}k^{'}-m)\gamma^{\nu}(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m)]
+ = &  \frac{g_{\mu \nu}g_{\rho \sigma}}{st}\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma^{\sigma}(\rlap{/}k^{'}-m)\gamma^{\nu}(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m)] \\
+ = &  \frac{1}{st}\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma_{\rho}(\rlap{/}k^{'}-m)\gamma_{\mu}(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m)]
+\end{align}$$
+Borrow the identities we derived in the previous homework. We have:
+$$\begin{align}
+\gamma^{\mu}(\rlap{/}k-m)\gamma_{\rho}(\rlap{/}k^{'}-m)\gamma_{\mu} & = \gamma^{\mu}\rlap{/}k\gamma_{\rho}\rlap{/}k^{'}\gamma_{\mu}-m(\gamma^{\mu}\gamma_{\rho}\rlap{/}k^{'}\gamma_{\mu}+\gamma^{\mu}\rlap{/}k\gamma_{\rho}\gamma_{\mu})+m^{2}\gamma^{\mu}\gamma_{\rho}\gamma_{\mu}  \\
+ & = -2\rlap{/}k^{'}\gamma_{\rho}\rlap{/}k  -4m(k^{'}_{\rho}+k_{\rho})-2m^{2}\gamma_{\rho}
+\end{align}$$
+Then we want to compute:
+$$\begin{align}
+ & \frac{1}{st}\text{Tr}[(-2\rlap{/}k^{'}\gamma_{\rho}\rlap{/}k  -4m(k^{'}_{\rho}+k_{\rho})-2m^{2}\gamma_{\rho})(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m)] 
+\end{align}$$
+We find:
+$$\begin{align}
+\text{Tr}(-2\rlap{/}k^{'}\gamma_{\rho}\rlap{/}k(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m) ) & = -2\text{Tr}(\rlap{/}k(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m)\rlap{/}k^{'}\gamma_{\rho} ) \\
+ & = -2\text{Tr}(\rlap{/}k(\rlap{/}p^{'}+m)(4p\cdot k^{'}-2m\rlap{/}k^{'})) \\
+ & = -2\text{Tr}(\rlap{/}k\rlap{/}p^{'}4p\cdot k^{'})-2\text{Tr}(-2m^{2}\rlap{/}k\rlap{/}k^{'}) \\
+ & = -32 (k\cdot p^{'})(p\cdot k^{'})+16m^{2}(k\cdot k^{'})
+\end{align}$$
+$$\begin{align}
+\text{Tr}(-4m(k^{'}_{\rho}+k_{\rho})(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m)) & = \text{Tr}(-4m^{2}(k^{'}_{\rho}+k_{\rho})\rlap{/}p^{'}\gamma^{\rho})+\text{Tr}(-4m^{2}(k^{'}_{\rho}+k_{\rho})\gamma^{\rho}\rlap{/}p)  \\
+ & = \text{Tr}(-4m^{2}\rlap{/}p^{'}(\rlap{/}k^{'}+\rlap{/}k))+\text{Tr}(-4m^{2}(\rlap{/}k^{'}+\rlap{/}k)\rlap{/}p) \\
+ & = -16m^{2}(k^{'}+k)\cdot(p^{'}+p)
+\end{align}$$
+$$\begin{align}
+\text{Tr}(-2m^{2}\gamma_{\rho}(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m)) & = (-2m^{2})\text{Tr}[\gamma^{\rho}(\rlap{/}p+m)\gamma_{\rho}(\rlap{/}p^{'}+m)] \\
+ & = (-2m^{2})\text{Tr}[(-2\rlap{/}p+4m)(\rlap{/}p^{'}+m)] \\
+ & = (-2m^{2})[\text{Tr}(-2\rlap{/}p\rlap{/}p^{'})+Tr(4m^{2})] \\
+ & = 16m^{2}p\cdot p^{'}-32m^{4}
+\end{align}$$
+Then:
+$$\begin{align}
+ & \frac{1}{st}\text{Tr}[(-2\rlap{/}k^{'}\gamma_{\rho}\rlap{/}k  -4m(k^{'}_{\rho}+k_{\rho})-2m^{2}\gamma_{\rho})(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m)] \\
+= & - \frac{16}{st}[2(k\cdot p^{'})(p\cdot k^{'})-m^{2}k\cdot k^{'}+m^{2}(k^{'}+k)\cdot(p^{'}+p)-m^{2}p\cdot p^{'}+2m^{4}]
+\end{align}$$
+
+Then:
+$$\begin{align}
+ & \frac{1}{st}\text{Tr}[(-2\rlap{/}k^{'}\gamma_{\rho}\rlap{/}k  -4m(k^{'}_{\rho}+k_{\rho})-2m^{2}\gamma_{\rho})(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m)] \\
+= & - \frac{16}{st}[2(k\cdot p^{'})^{2}-2m^{2}p\cdot p^{'}+2m^{2}(k\cdot p+k\cdot p^{'})+2m^{4}] 
+\end{align}$$
+Notice that:
+$$\begin{align}
+-2m^{2}p\cdot p^{'}+2m^{2}(k\cdot p+k\cdot p^{'}) & = -2m^{2}(p\cdot p^{'}-k\cdot p-k\cdot p^{'}) \\
+ & = -2m^{2}(p\cdot(p^{'}-k)-k\cdot p^{'}) \\
+ & = -2m^{2}(p\cdot(p-k^{'})-k\cdot p^{'}) \\
+ & = -2m^{2}(p^{2}-2k\cdot p^{'}) \\
+ & = -2m^{4}+4m^{2}k\cdot p^{'}
+\end{align}$$
+So:
+$$\begin{align}
+ & \frac{1}{st}\text{Tr}[(-2\rlap{/}k^{'}\gamma_{\rho}\rlap{/}k  -4m(k^{'}_{\rho}+k_{\rho})-2m^{2}\gamma_{\rho})(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m)]  \\
+= &  - \frac{32}{st}k\cdot p^{'}(k\cdot p^{'}+2m^{2}) 
+\end{align}$$
+We have:
+$$\begin{align}
+|\mathcal{M} |^{2} & = e^{4}\frac{32}{s^{2}}[(k\cdot p^{'})^{2}+(p\cdot p^{'})^{2}+2m^{2}p\cdot k+2m^{4}] \\
+ & + e^{4}\frac{32}{t^{2}}[(p\cdot k^{'})^{2}+(p\cdot k)^{2}-2m^{2}p\cdot p^{'}+2m^{4}] \\
+ & - 2e^{4}\mathrm{Re}\left[- \frac{32}{st}k\cdot p^{'}(k\cdot p^{'}+2m^{2})\right]
+\end{align}$$
+We add back the spin average factor, which is $\frac{1}{4}$:
+$$\begin{align}
+\overline{|\mathcal{M} |^{2} }& = \frac{8e^{4}}{s^{2}}[(k\cdot p^{'})^{2}+(p\cdot p^{'})^{2}+2m^{2}p\cdot k+2m^{4}] \\
+ & +\frac{8e^{4}}{t^{2}}[(k\cdot p^{'})^{2}+(p\cdot k)^{2}-2m^{2}p\cdot p^{'}+2m^{4}]  \\
+ & + \frac{16e^{4}}{st}(k\cdot p^{'})(k\cdot p^{'}+2m^{2})
+\end{align}$$
+## (c)
+
+We solve:
+$$\begin{align}
+ & u=(p-k^{'})^{2} \\
+\implies & u=p^{2}+k^{'2}-2p\cdot k^{'}=2m^{2}-2k\cdot p^{'}  \\
+\implies & k\cdot p^{'}= \frac{2m^{2}-u}{2}
+\end{align}$$
+$$\begin{align}
+ & t=(p-p^{'})^{2} \\
+\implies & p\cdot p^{'}= \frac{2m^{2}-t}{2}
+\end{align}$$
+$$\begin{align}
+ & s=(p+k)^{2} \\
+\implies & p\cdot k= \frac{s-2m^{2}}{2}
+\end{align}$$
+Then it's easy to compute:
+$$\begin{align}
+\overline{|\mathcal{M}|^{2}} & = \frac{2e^{4}}{s^{2}}[(2m^{2}-u)^{2}+(2m^{2}-t)^{2}+4m^{2}s] \\
+ & + \frac{2e^{4}}{t^{2}}[(2m^{2}-u)^{2}+(2m^{2}-s)^{2}+4m^{2}t] \\
+ & + \frac{4e^{4}}{st}(2m^{2}-u)^{}(6m^{2}-u)
 \end{align}$$
