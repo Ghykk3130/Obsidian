@@ -210,7 +210,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Euler Lagrange",
+                "query": "Feynman",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -234,7 +234,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -335,8 +336,10 @@
   },
   "active": "d474628a68544230",
   "lastOpenFiles": [
-    "Notes/经典场论.md",
+    "Notes/Feynman传播子.md",
     "Homework/Physics 513/Physics 513 homework 12.md",
+    "Pictures/5bb271d31fb3e1224c802e95c25d39cd.jpg",
+    "Notes/经典场论.md",
     "Homework/Physics 520/Physics 520 homework 12.md",
     "Homework/Physics 402/Physics 402 homework 4.md",
     "Homework/Physics 402/Physics 402 Problem Set 3.md",
@@ -365,8 +368,6 @@
     "_probe.out",
     "_probe.js",
     "Notes/费米子的Feynman规则.md",
-    "Notes/Feynman传播子.md",
-    "Notes/Feynman图.md",
-    "SimpleWick-test.md"
+    "Notes/Feynman图.md"
   ]
 }

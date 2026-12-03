@@ -329,5 +329,8 @@ j^{\mu} & = \phi_{B}\partial^{\mu}\phi_{A}-\phi_{A}\partial^{\mu}\phi_{B}
 ## (d)
 
 Each vertex carries $-ig$. The vertices are:
+![[5bb271d31fb3e1224c802e95c25d39cd.jpg|centering|400]]
+The propagators are just Feynman propagators.
 ## (e)
+
 
