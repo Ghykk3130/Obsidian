@@ -167,12 +167,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/QED.md",
+                "file": "Homework/Physics 513/Physics 513 homework 12.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "QED"
+              "title": "Physics 513 homework 12"
             }
           }
         ],
@@ -210,7 +210,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "QED",
+                "query": "simple wick",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -234,8 +234,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -256,7 +255,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Notes/QED.md",
+                "file": "Homework/Physics 513/Physics 513 homework 12.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -335,7 +334,10 @@
   },
   "active": "d474628a68544230",
   "lastOpenFiles": [
+    "Notes/SimpleWick 用法.md",
     "Homework/Physics 513/Physics 513 homework 12.md",
+    "Pictures/e34a0d3057431f9b6744f73e455cebcd.jpg",
+    "Notes/QED.md",
     "Homework/Physics 513/Physics 513 homework 11.md",
     "Notes/BCS理论.md",
     "Homework/Physics 402/Physics 402 homework 4.md",
@@ -357,11 +359,9 @@
     "_patch.py",
     "_probe.out",
     "_probe.js",
-    "Notes/QED.md",
     "Notes/费米子的Feynman规则.md",
     "Notes/Feynman传播子.md",
     "Notes/Feynman图.md",
-    "Notes/SimpleWick 用法.md",
     "SimpleWick-test.md"
   ]
 }

@@ -65,4 +65,28 @@ Then:
 $$\begin{align}
 k_{\nu}\mathcal{M}^{\nu}=0
 \end{align}$$
+# Problem 2
+## (a)
 
+![[e34a0d3057431f9b6744f73e455cebcd.jpg|centering|500]]
+
+For the first diagram, the amplitude is:
+$$\begin{align}
+-(-ie)^{2}\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{q^{2}+i\epsilon} \bar{u}(p^{'})\gamma^{\nu}v(k^{'}),\ q=p+k
+\end{align}$$
+For this term, since we are considering a contraction of this form:
+$$\begin{align}
+\wickcross{a_{k^{'} }}{a_{p^{'}}\bar{\psi}}{\psi }\phi \wick{\bar{\psi}\wick{\psi \phi a^{\dagger}_{p}} a^{\dagger}_{k}}
+\end{align}$$
+The fermion lines cross each other for odd number of times. So we get a minus sign. For the second diagram:
+$$\begin{align}
+(-ie)^{2} \bar{u}(p^{'})\gamma^{\mu}u(p) \frac{-ig_{\mu \nu}}{q^{2}+i\epsilon}\bar{v}(k)\gamma^{\nu}v(k^{'}), q=p-p^{'}
+\end{align}$$
+Similarly, we are considering a contraction where the fermion lines cross each other for even number of times, so we get a plus sign.
+## (b)
+
+We first compute:
+$$\begin{align}
+\left|\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{q^{2}+i\epsilon} \bar{u}(p^{'})\gamma^{\nu}v(k^{'})\right|^{2} & = \left(\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{q^{2}+i\epsilon} \bar{u}(p^{'})\gamma^{\nu}v(k^{'})\right)^{\dagger}\left(\bar{v}(k) \gamma^{\rho}u(p) \frac{-ig_{\rho \sigma}}{q^{2}+i\epsilon} \bar{u}(p^{'})\gamma^{\sigma}v(k^{'})\right) \\
+ & = \bar{u}(p)\gamma^{\mu}v(k) \frac{ig_{\mu\nu}}{q^{2}+i\epsilon} \bar{v}(k^{'})\gamma^{\nu}u(p^{'})\bar{v}(k) \gamma^{\rho}u(p) \frac{-ig_{\rho \sigma}}{q^{2}+i\epsilon} \bar{u}(p^{'})\gamma^{\sigma}v(k^{'})
+\end{align}$$
