@@ -287,4 +287,24 @@ $$\begin{align}
  & + \frac{2e^{4}}{(4m^{2}-E^{2}_{\text{cm}})^{2}\sin ^{4} \frac{\theta}{2}}\left[\left( -2m^{2}\cos \theta+E^{2}_{\text{cm} }\cos ^{2} \frac{\theta}{2} \right)^{2} +(2m^{2}-E^{2}_{\text{cm}})^{2}+4m^{2}(4m^{2}-E^{2}_{\text{cm}})\sin ^{2} \frac{\theta}{2}  \right] \\
  & + \frac{4e^{4}}{E^{2}_{\text{cm}}(4m^{2}-E^{2}_{\text{cm}})\sin ^{2} \frac{\theta}{2} }\left( -2m^{2}\cos \theta+E^{2}_{\text{cm}}\cos ^{2} \frac{\theta}{2}  \right)\left( 4m^{2}-2m^{2}\cos \theta+E^{2}_{\text{cm}}\cos ^{2} \frac{\theta}{2} \right)
 \end{align}$$
+# Problem 3
+
+## (b)
+
+We have:
+$$\begin{align}
+\begin{pmatrix}
+\phi_{A} \\
+\phi_{B} \\
+\phi_{C}
+\end{pmatrix}_{\lambda}=\begin{pmatrix}
+\cos \lambda & \sin \lambda & 0 \\
+-\sin \lambda & \cos \lambda & 0 \\
+0 & 0 & 1
+\end{pmatrix} \begin{pmatrix}
+\phi_{A} \\
+\phi_{B} \\
+\phi_{C}
+\end{pmatrix}_{0}
+\end{align}$$
 
