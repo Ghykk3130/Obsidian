@@ -259,3 +259,32 @@ $$\begin{align}
  & + \frac{2e^{4}}{t^{2}}[(2m^{2}-u)^{2}+(2m^{2}-s)^{2}+4m^{2}t] \\
  & + \frac{4e^{4}}{st}(2m^{2}-u)^{}(6m^{2}-u)
 \end{align}$$
+We can write the Mandelstam variables in terms of $E_{\text{cm}},\ \theta$. We have:
+$$\begin{align}
+ u & = (p-k^{'})^{2} \\
+ & = (E_{\mathbf{p}}-E_{\mathbf{k}^{'}})^{2}-|\mathbf{p}-\mathbf{k}^{'} |^{2} \\
+ & = -4|\mathbf{p}|^{2} \cos ^{2} \frac{\theta}{2} \\
+ & =(4m^{2}-E_{\text{cm}}^{2})\cos ^{2} \frac{\theta}{2}
+\end{align}$$
+$$\begin{align}
+t & = (p-p^{'})^{2} \\
+ & = (E_{\mathbf{p}}-E_{\mathbf{p}^{'}})^{2}-|\mathbf{p}-\mathbf{p}^{'} |^{2} \\
+ & = -4|\mathbf{p}|^{2}\sin ^{2} \frac{\theta}{2} \\
+ & = (4m^{2}-E^{2}_{\text{cm}})\sin ^{2} \frac{\theta}{2}
+\end{align}$$
+$$\begin{align}
+s & = (p+k)^{2} \\
+ & = E_{\text{cm}}^{2}
+\end{align}$$
+Then:
+$$\begin{align}
+ 2m^{2}-u & = -2m^{2}\cos \theta+E^{2}_{\text{cm}} \cos ^{2} \frac{\theta}{2} \\
+2m^{2}-t & = 2m^{2}\cos \theta+E^{2}_{\text{cm}}\sin ^{2} \frac{\theta}{2}
+\end{align}$$
+Then:
+$$\begin{align}
+\overline{|\mathcal{M}|^{2}} & = \frac{2e^{4}}{E^{4}_{\text{cm}}}\left[ \left( -2m^{2}\cos \theta+E^{2}_{\text{cm} }\cos ^{2} \frac{\theta}{2} \right)^{2}+\left( 2m^{2}\cos \theta+E^{2}_{\text{cm}}\sin ^{2} \frac{\theta}{2} \right)^{2}+4m^{2}E^{2}_{\text{cm}} \right] \\
+ & + \frac{2e^{4}}{(4m^{2}-E^{2}_{\text{cm}})^{2}\sin ^{4} \frac{\theta}{2}}\left[\left( -2m^{2}\cos \theta+E^{2}_{\text{cm} }\cos ^{2} \frac{\theta}{2} \right)^{2} +(2m^{2}-E^{2}_{\text{cm}})^{2}+4m^{2}(4m^{2}-E^{2}_{\text{cm}})\sin ^{2} \frac{\theta}{2}  \right] \\
+ & + \frac{4e^{4}}{E^{2}_{\text{cm}}(4m^{2}-E^{2}_{\text{cm}})\sin ^{2} \frac{\theta}{2} }\left( -2m^{2}\cos \theta+E^{2}_{\text{cm}}\cos ^{2} \frac{\theta}{2}  \right)\left( 4m^{2}-2m^{2}\cos \theta+E^{2}_{\text{cm}}\cos ^{2} \frac{\theta}{2} \right)
+\end{align}$$
+

@@ -29,7 +29,8 @@ $$\begin{align}
  &  \frac{2\pi n_{2}}{\lambda_{0}}\cdot 2d+\pi= (1+2n)\pi \\
 \implies & d= \frac{n}{2} \frac{\lambda_{0}}{n_{2}}
 \end{align}$$
-Then the $d_{\text{min}}= \frac{\lambda_{0}}{2n_{2}}$, which is two times larger than the $d$ we found in part (d).
+Then the $d_{\text{min}}= \frac{\lambda_{0}}{2n_{2}}$, which is two times larger than the $d$ we found in part (d). But the answer could also be that $n=0$, and you do not need the second film. 
+
 # Question 2
 ## (a)
 
@@ -195,9 +196,10 @@ $$a\ll l_{\text{coh}}\sim \frac{L\lambda}{a}$$
 
 $$\begin{align}
 l_{\text{coh}} & \sim \frac{2 \times 600}{0.5} \\
- & = 2400\text{ m}
+ & = 2400\ \mu\text{m} \\
+ & = 2.4mm
 \end{align}$$
-Since $1\text{ mm}\ll 2400\text{ m}$, we would observe strong interference.
+Since $1\text{ mm}< 2.4\text{ mm}$, we would observe relatively clear interference.
 # Question 4
 ## (a)
 
