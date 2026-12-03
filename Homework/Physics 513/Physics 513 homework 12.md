@@ -91,4 +91,9 @@ $$\begin{align}
  & = \bar{u}(p)\gamma^{\mu}v(k) \frac{ig_{\mu\nu}}{q^{2}} \bar{v}(k^{'})\gamma^{\nu}u(p^{'})\bar{v}(k) \gamma^{\rho}u(p) \frac{-ig_{\rho \sigma}}{q^{2}} \bar{u}(p^{'})\gamma^{\sigma}v(k^{'})
 \end{align}$$
 Take the spin sum:
-$$$$
+$$\begin{align}
+\frac{g_{\mu \nu}g_{\rho \sigma}}{q^{4}}\sum_{s,r,s^{'},r^{'} }  \bar{u}^{s}\gamma^{\mu}v^{r} \bar{v}^{r^{'}}\gamma^{\nu}u^{s ^{'}}  \bar{v}^{r}\gamma^{\rho}v^{s}\bar{u}^{s ^{'}}  \gamma^{\sigma}v^{r^{'}}  & =  \frac{g_{\mu \nu}g_{\rho \sigma}}{q^{4}}\sum \bar{u}^{s}_{a} \gamma^{\mu}_{ab}v^{r}_{b}\bar{v}^{r ^{'}}_{c}\gamma^{\nu}_{cd} u^{s ^{'}}_{d}\bar{v}^{r}_{e}\gamma^{\rho}_{ef}u^{s}_{f}\gamma^{\sigma}_{gh}v^{ r ^{'} }_{h} \\
+ & = \frac{g_{\mu \nu }g_{\rho \sigma}}{q^{4}}(\rlap{/}p+m)_{fa}(\rlap{/}p^{'}+m)_{dg}(\rlap{/}k-m)_{be}(\rlap{/}k^{'}-m)_{hc} \gamma^{\mu}_{ab}\gamma^{\nu}_{cd}\gamma^{\rho_{}}_{ef}\gamma^{\sigma}_{gh}\\
+ & = \frac{g_{\mu \nu}g_{\rho \sigma}}{q^{4}}\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma^{\rho}(\rlap{/}p+m)]\text{Tr}[ \gamma^{\nu}(\rlap{/}p^{'}+m)\gamma^{\sigma}(\rlap{/}k^{'}-m)]
+\end{align}$$
+
