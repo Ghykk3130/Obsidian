@@ -174,10 +174,10 @@ $$\begin{align}
 
 Pick a point on the extended source with height $y$. Then the pathlength difference to the two slits is:
 $$\begin{align}
-\Delta L & = \sqrt{ L^{2}+ \left( \frac{a}{2}+y \right)^{2} }- \sqrt{ L^{2}+\left(  \frac{a}{2}-y \right)^{2} } \\
- & \approx \sqrt{ L^{2}+ ay }- \sqrt{ L^{2}-ay } \\
- & =L\sqrt{ 1+ \frac{ay}{L^{2}} }- L\sqrt{ 1- \frac{ay}{L} } \\
- & \approx \frac{ay}{L}
+\Delta L & = \sqrt{ L^{2}+ \left( \frac{d}{2}+y \right)^{2} }- \sqrt{ L^{2}+\left(  \frac{d}{2}-y \right)^{2} } \\
+ & \approx \sqrt{ L^{2}+ dy }- \sqrt{ L^{2}-dy } \\
+ & =L\sqrt{ 1+ \frac{dy}{L^{2}} }- L\sqrt{ 1- \frac{dy}{L^{2}} } \\
+ & \approx \frac{dy}{L}
 \end{align}$$
 So on the two ends of the source, the pathlength difference is at most:
 $$\begin{align}
@@ -191,7 +191,7 @@ $$\begin{align}
 ## (d)
 
 To have high visibility, we demand that the blurring effect from spatial decoherence must be weak. Therefore, the separation between the slits must be small. We must have:
-$$a\ll l_{\text{coh}}\sim \frac{L\lambda}{a}$$
+$$d\ll l_{\text{coh}}\sim \frac{L\lambda}{a}$$
 ## (e)
 
 $$\begin{align}
@@ -300,7 +300,7 @@ $$\begin{align}
 
 Single slit minima are given by:
 $$\begin{align}
- & \beta= n\pi,\ n\neq 1 \\
+ & \beta= n\pi,\ n\neq 0 \\
 \implies & \theta= \frac{n\lambda}{a}
 \end{align}$$
 Double slit maxima are given by:
@@ -409,11 +409,11 @@ $$\begin{align}
 Then:
 $$\begin{align}
 r_{s} & = \frac{\frac{\sqrt{ 2 }}{2}- 1.5 \times \frac{\sqrt{ 7 }}{3}}{ \frac{\sqrt{ 2 }}{2}+ 1.5 \times \frac{\sqrt{ 7 }}{3}} \\
- & \approx -0.3
+ & \approx -0.303
 \end{align}$$
 $$\begin{align}
 r_{p} & = \frac{1.5 \times \frac{\sqrt{ 2 }}{2}- \frac{\sqrt{ 7 }}{3}}{1.5\times \frac{\sqrt{ 2 }}{2}+ \frac{\sqrt{ 7 }}{3}} \\
- & \approx 0.09
+ & \approx 0.092
 \end{align}$$
 ## (e)
 
@@ -421,7 +421,7 @@ $r_{s}<0$, meaning that for the TE component, there would be a $\pi$ phase shift
 # Question 8
 ## (a)
 
-This is because the reflectance and transmittance are defined in terms of the power ratio. To calculate them, we take account of the effective surface area. The effective surface area for the incident and reflected beams are the same because $\theta_{i}=\theta_{r}$. But the effective surface area for the incident and transmitted beams are different because $\theta_{i}+ \theta_{t}$.
+This is because the reflectance and transmittance are defined in terms of the power ratio. To calculate them, we take account of the effective surface area. The effective surface area for the incident and reflected beams are the same because $\theta_{i}=\theta_{r}$. But the effective surface area for the incident and transmitted beams are different because $\theta_{i}\neq \theta_{t}$.
 ## (b)
 
 Know that:
@@ -442,16 +442,18 @@ t_{s} & = \frac{2n_{1}\cos \theta_{i}}{n_{1}\cos \theta_{i}+n_{2}\cos \theta_{t}
 \end{align}$$
 Then:
 $$\begin{align}
-T_{s} & = \frac{4n_{1}n_{2}\cos \theta_{t}\cos \theta_{t}}{(n_{1}\cos \theta_{i}+n_{2}\cos \theta_{t})^{2}}
+T_{s} & = \frac{4n_{1}n_{2}\cos \theta_{i}\cos \theta_{t}}{(n_{1}\cos \theta_{i}+n_{2}\cos \theta_{t})^{2}} \\
+ & \approx 0.908
 \end{align}$$
 ## (d)
 
 We have:
 $$\begin{align}
 R_{s} & = |r_{s}|^{2} \\
- & = \frac{(n_{1}\cos \theta_{i}-n_{2}\cos \theta_{t})^{2}}{(n_{1}\cos \theta_{i}+n_{2}\cos \theta_{t})^{2}}
+ & = \frac{(n_{1}\cos \theta_{i}-n_{2}\cos \theta_{t})^{2}}{(n_{1}\cos \theta_{i}+n_{2}\cos \theta_{t})^{2}} \\
+ & \approx 0.0920
 \end{align}$$
-Then:
+Clearly if we add them, we get $1$. Or in a formal way:
 $$\begin{align}
 R_{s}+T_{s} & = \frac{4n_{1}n_{2}\cos \theta_{t}\cos \theta_{i}+(n_{1}\cos \theta_{i}-n_{2}\cos \theta_{t})^{2}}{(n_{1}\cos \theta_{i}+n_{2}\cos \theta_{t})^{2}} \\
  & = \frac{(n_{1}\cos \theta_{i}+n_{2}\cos \theta_{t})^{2}}{(n_{1}\cos \theta_{i}+n_{2}\cos \theta_{t})^{2} } \\
@@ -575,11 +577,11 @@ $$\begin{align}
 \end{align}$$
 Here we assume that $\mu_{r}=1$, and in the last step we substitute the transmission wave vector. By Snell's law we know that:
 $$\begin{align}
-k_{i}^{x}=k_{i}^{x}=k_{i} \sin \theta_{i}= n_{1}k_{0}\sin \theta_{i}
+k_{t}^{x}=k_{i}^{x}=k_{i} \sin \theta_{i}= n_{1}k_{0}\sin \theta_{i}
 \end{align}$$
 Then:
 $$\begin{align}
-  k_{t}^{z} & =\sqrt{ n_{2}^{2}k_{0}^{2}-n_{1}^{2}k_{0}\sin ^{2}\theta_{i} } 
+  k_{t}^{z} & =\sqrt{ n_{2}^{2}k_{0}^{2}-n_{1}^{2}k_{0}^{2}\sin ^{2}\theta_{i} } 
 \end{align}$$
 If $\sin\theta_{i}> \frac{n_{2}}{n_{1}}$, then we have:
 $$\begin{align}
@@ -588,6 +590,10 @@ k^{z}_{t} & = i k_{0}\sqrt{ n_{1}^{2}\sin ^{2}\theta_{i}-n_{2}^{2} }
 If we switch to the notation in the problem, we have:
 $$\begin{align}
 k_{Z_{2}}= ik_{0}\sqrt{ n_{1}^{2}\sin ^{2}\theta_{i}-n_{2}^{2} }
+\end{align}$$
+Then the transmitted field decays as:
+$$\begin{align}
+E_{t}\propto e^{i(k_{t}^{x}x+k_{Z_{2}}z-\omega t)}=e^{i(k_{t}^{x}x-\omega t)}e^{-\kappa z}\propto \exp(-\kappa z),\qquad \kappa=k_{0}\sqrt{ n_{1}^{2}\sin ^{2}\theta_{i}-n_{2}^{2} }
 \end{align}$$
 ## (d)
 
@@ -607,26 +613,26 @@ Then the power transmitted is $\propto \langle \sin 2\omega t\rangle$. But $\int
 Recall:
 $$\begin{align}
 \cos \theta_{t} & = \sqrt{ 1-\sin ^{2}\theta_{t} } \\
- & = \sqrt{ 1- \frac{n_{2}^{2}}{n_{1}^{2}}\sin ^{2}\theta_{i} } \\
- & = \frac{i}{n_{1}}\sqrt{ n_{2}^{2}\sin ^{2}\theta_{i}-n_{1}^{2} }
+ & = \sqrt{ 1- \frac{n_{1}^{2}}{n_{2}^{2}}\sin ^{2}\theta_{i} } \\
+ & = \frac{i}{n_{2}}\sqrt{ n_{1}^{2}\sin ^{2}\theta_{i}-n_{2}^{2} }
 \end{align}$$
 If we look at:
 $$\begin{align}
 r_{s} & = \frac{n_{1}\cos \theta_{i}-n_{2}\cos \theta_{t}}{n_{1}\cos \theta_{i}+n_{2}\cos \theta_{t}} \\
- & = \frac{n_{1}\cos \theta_{i}- i \frac{n_{2}}{n_{1}}\sqrt{ n_{2}^{2}\sin ^{2}\theta_{i}-n_{1}^{2} }}{n_{1}\cos \theta_{i}+i \frac{n_{2}}{n_{1}}\sqrt{ n_{2}^{2}\sin ^{2}\theta_{i}-n_{1}^{2} }}
+ & = \frac{n_{1}\cos \theta_{i}- i \sqrt{ n_{1}^{2}\sin ^{2}\theta_{i}-n_{2}^{2} }}{n_{1}\cos \theta_{i}+i \sqrt{ n_{1}^{2}\sin ^{2}\theta_{i}-n_{2}^{2} }}
 \end{align}$$
 Then the numerator and denominator are complex conjugate. So $|r_{s}|=1$. And:
 $$\begin{align}
-\text{arg}  (r_{s}) & = -2\arctan\left(  \frac{n_{2}}{n_{1}^{2}} \frac{\sqrt{ n_{2}^{2}\sin ^{2}\theta_{i}-n_{1}^{2} }}{\cos \theta_{i}} \right)
+\text{arg}  (r_{s}) & = -2\arctan\left(  \frac{\sqrt{ n_{1}^{2}\sin ^{2}\theta_{i}-n_{2}^{2} }}{n_{1}\cos \theta_{i}} \right)
 \end{align}$$
 For the same reason, the denominator and numerator of $r_{p}$ are also complex conjugate. So $|r_{p}|=1$. By replacing $n_{1}\leftrightarrow n_{2}$, we get:
 $$\begin{align}
-\text{arg}(r_{p})=-2 \arctan\left(  \frac{n_{1}}{n_{2}^{2}} \frac{\sqrt{ n_{2}^{2}\sin ^{2}\theta_{i}-n_{1}^{2} }}{\cos \theta_{i}} \right)
+\text{arg}(r_{p})=-2 \arctan\left(  \frac{n_{1}}{n_{2}^{2}} \frac{\sqrt{ n_{1}^{2}\sin ^{2}\theta_{i}-n_{2}^{2} }}{\cos \theta_{i}} \right)
 \end{align}$$
 The arguments are different in general.
 ## (f)
 
-An incident linearly polarized wave with equal TE ($s$) and TM ($p$) components consists of two orthogonal field components of equal amplitude $E_0$ oscillating in phase. Upon total internal reflection, $\vert{}r_s\vert{} = \vert{}r_p\vert{} = 1$ preserves the equal amplitudes, while the unequal phase shifts are given by the unequal arguments. So the two orthogonal oscillations are out of step and the electric field traces an ellipse.
+An incident linearly polarized wave with equal TE and TM components consists of two orthogonal field components of equal amplitude $E_0$ oscillating in phase. Upon total internal reflection, $\vert{}r_s\vert{} = \vert{}r_p\vert{} = 1$ preserves the equal amplitudes, while the unequal phase shifts are given by the unequal arguments. So the two orthogonal oscillations are out of step and the electric field traces an ellipse.
 
 
 

@@ -168,7 +168,7 @@
               "type": "markdown",
               "state": {
                 "file": "Homework/Physics 402/Physics 402 homework 4.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -238,8 +238,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "46a80f8c4abe6250",
