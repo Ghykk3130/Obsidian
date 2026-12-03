@@ -72,7 +72,7 @@ k_{\nu}\mathcal{M}^{\nu}=0
 
 For the first diagram, the amplitude is:
 $$\begin{align}
--(-ie)^{2}\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{q^{2}+i\epsilon} \bar{u}(p^{'})\gamma^{\nu}v(k^{'}),\ q=p+k
+-(-ie)^{2}\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{s+i\epsilon} \bar{u}(p^{'})\gamma^{\nu}v(k^{'}),\ s=(p+k)^{2}
 \end{align}$$
 For this term, since we are considering a contraction of this form:
 $$\begin{align}
@@ -80,21 +80,21 @@ $$\begin{align}
 \end{align}$$
 The fermion lines cross each other for odd number of times. So we get a minus sign. For the second diagram:
 $$\begin{align}
-(-ie)^{2} \bar{u}(p^{'})\gamma^{\mu}u(p) \frac{-ig_{\mu \nu}}{q^{2}+i\epsilon}\bar{v}(k)\gamma^{\nu}v(k^{'}), q=p-p^{'}
+(-ie)^{2} \bar{u}(p^{'})\gamma^{\mu}u(p) \frac{-ig_{\mu \nu}}{t+i\epsilon}\bar{v}(k)\gamma^{\nu}v(k^{'}), t=(p-p^{'})^{2}
 \end{align}$$
 Similarly, we are considering a contraction where the fermion lines cross each other for even number of times, so we get a plus sign.
 ## (b)
 
 We first compute:
 $$\begin{align}
-\left|\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{q^{2}} \bar{u}(p^{'})\gamma^{\nu}v(k^{'})\right|^{2} & = \left(\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{q^{2}} \bar{u}(p^{'})\gamma^{\nu}v(k^{'})\right)^{\dagger}\left(\bar{v}(k) \gamma^{\rho}u(p) \frac{-ig_{\rho \sigma}}{q^{2}} \bar{u}(p^{'})\gamma^{\sigma}v(k^{'})\right) \\
- & = \bar{u}(p)\gamma^{\mu}v(k) \frac{ig_{\mu\nu}}{q^{2}} \bar{v}(k^{'})\gamma^{\nu}u(p^{'})\bar{v}(k) \gamma^{\rho}u(p) \frac{-ig_{\rho \sigma}}{q^{2}} \bar{u}(p^{'})\gamma^{\sigma}v(k^{'})
+\left|\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{s} \bar{u}(p^{'})\gamma^{\nu}v(k^{'})\right|^{2} & = \left(\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{s} \bar{u}(p^{'})\gamma^{\nu}v(k^{'})\right)^{\dagger}\left(\bar{v}(k) \gamma^{\rho}u(p) \frac{-ig_{\rho \sigma}}{s} \bar{u}(p^{'})\gamma^{\sigma}v(k^{'})\right) \\
+ & = \bar{u}(p)\gamma^{\mu}v(k) \frac{ig_{\mu\nu}}{s} \bar{v}(k^{'})\gamma^{\nu}u(p^{'})\bar{v}(k) \gamma^{\rho}u(p) \frac{-ig_{\rho \sigma}}{s} \bar{u}(p^{'})\gamma^{\sigma}v(k^{'})
 \end{align}$$
 Take the spin sum:
 $$\begin{align}
-\frac{g_{\mu \nu}g_{\rho \sigma}}{q^{4}}\sum_{s,r,s^{'},r^{'} }  \bar{u}^{s}\gamma^{\mu}v^{r} \bar{v}^{r^{'}}\gamma^{\nu}u^{s ^{'}}  \bar{v}^{r}\gamma^{\rho}v^{s}\bar{u}^{s ^{'}}  \gamma^{\sigma}v^{r^{'}}  & =  \frac{g_{\mu \nu}g_{\rho \sigma}}{q^{4}}\sum \bar{u}^{s}_{a} \gamma^{\mu}_{ab}v^{r}_{b}\bar{v}^{r ^{'}}_{c}\gamma^{\nu}_{cd} u^{s ^{'}}_{d}\bar{v}^{r}_{e}\gamma^{\rho}_{ef}u^{s}_{f}\gamma^{\sigma}_{gh}v^{ r ^{'} }_{h} \\
- & = \frac{g_{\mu \nu }g_{\rho \sigma}}{q^{4}}(\rlap{/}p+m)_{fa}(\rlap{/}p^{'}+m)_{dg}(\rlap{/}k-m)_{be}(\rlap{/}k^{'}-m)_{hc} \gamma^{\mu}_{ab}\gamma^{\nu}_{cd}\gamma^{\rho_{}}_{ef}\gamma^{\sigma}_{gh}\\
- & = \frac{g_{\mu \nu}g_{\rho \sigma}}{q^{4}}\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma^{\rho}(\rlap{/}p+m)]\text{Tr}[ \gamma^{\nu}(\rlap{/}p^{'}+m)\gamma^{\sigma}(\rlap{/}k^{'}-m)]
+\frac{g_{\mu \nu}g_{\rho \sigma}}{s^{2}}\sum_{s,r,s^{'},r^{'} }  \bar{u}^{s}\gamma^{\mu}v^{r} \bar{v}^{r^{'}}\gamma^{\nu}u^{s ^{'}}  \bar{v}^{r}\gamma^{\rho}v^{s}\bar{u}^{s ^{'}}  \gamma^{\sigma}v^{r^{'}}  & =  \frac{g_{\mu \nu}g_{\rho \sigma}}{s^{2}}\sum \bar{u}^{s}_{a} \gamma^{\mu}_{ab}v^{r}_{b}\bar{v}^{r ^{'}}_{c}\gamma^{\nu}_{cd} u^{s ^{'}}_{d}\bar{v}^{r}_{e}\gamma^{\rho}_{ef}u^{s}_{f}\gamma^{\sigma}_{gh}v^{ r ^{'} }_{h} \\
+ & = \frac{g_{\mu \nu }g_{\rho \sigma}}{s^{2}}(\rlap{/}p+m)_{fa}(\rlap{/}p^{'}+m)_{dg}(\rlap{/}k-m)_{be}(\rlap{/}k^{'}-m)_{hc} \gamma^{\mu}_{ab}\gamma^{\nu}_{cd}\gamma^{\rho_{}}_{ef}\gamma^{\sigma}_{gh}\\
+ & = \frac{g_{\mu \nu}g_{\rho \sigma}}{s^{2}}\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma^{\rho}(\rlap{/}p+m)]\text{Tr}[ \gamma^{\nu}(\rlap{/}p^{'}+m)\gamma^{\sigma}(\rlap{/}k^{'}-m)]
 \end{align}$$
 Know that:
 $$\begin{align}
@@ -116,19 +116,31 @@ $$\begin{align}
 \end{align}$$
 Then:
 $$\begin{align}
- & \frac{g_{\mu \nu}g_{\rho \sigma}}{q^{4}}\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma^{\rho}(\rlap{/}p+m)]\text{Tr}[ \gamma^{\nu}(\rlap{/}p^{'}+m)\gamma^{\sigma}(\rlap{/}k^{'}-m)] \\= &  \frac{16}{q^{4}}[ (p\cdot k^{'})(k\cdot p^{'})-(p^{'}\cdot k^{'}+m^{2})(p\cdot k)+(k\cdot k^{'})(p\cdot p^{'}) \\
+ & \frac{g_{\mu \nu}g_{\rho \sigma}}{s^{2}}\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma^{\rho}(\rlap{/}p+m)]\text{Tr}[ \gamma^{\nu}(\rlap{/}p^{'}+m)\gamma^{\sigma}(\rlap{/}k^{'}-m)] \\= &  \frac{16}{s^{2}}[ (p\cdot k^{'})(k\cdot p^{'})-(p^{'}\cdot k^{'}+m^{2})(p\cdot k)+(k\cdot k^{'})(p\cdot p^{'}) \\
  & -(p\cdot k+m^{2})(p^{'}\cdot k^{'})+(p\cdot k+m^{2})(p^{'}\cdot k^{'}+m^{2})4-(p\cdot k+m^{2})(p^{'}\cdot k^{'}) \\
  & +(p\cdot p^{'})(k\cdot k^{'})-(p^{'}\cdot k^{'}+m^{2})(p\cdot k)+(p\cdot k^{'})(k\cdot p^{'})] \\
 
-= & \frac{1}{q^{4}} 32 [((p\cdot k^{'})(k\cdot p^{'})+(k\cdot k^{'})(p\cdot p^{'})+m^{2}p\cdot k+m^{2}p^{'}\cdot k^{'}+2m^{4}]
+= & \frac{1}{s^{2}} 32 [((p\cdot k^{'})(k\cdot p^{'})+(k\cdot k^{'})(p\cdot p^{'})+m^{2}p\cdot k+m^{2}p^{'}\cdot k^{'}+2m^{4}]
 \end{align}$$
 Similarly, it is easy to compute:
 $$\begin{align}
-\left|\bar{u}(p^{'})\gamma^{\mu}u(p) \frac{-ig_{\mu \nu}}{q^{2}}\bar{v}(k)\gamma^{\nu}v(k^{'})\right|^{2} & = \frac{g_{\mu \nu}g_{\rho \sigma}}{q^{4}}\text{Tr}(\gamma^{\mu}(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m))\text{Tr}(\gamma^{\nu}(\rlap{/}k-m)\gamma^{\sigma}(\rlap{/}k^{'}-m))
+\left|\bar{u}(p^{'})\gamma^{\mu}u(p) \frac{-ig_{\mu \nu}}{t}\bar{v}(k)\gamma^{\nu}v(k^{'})\right|^{2} & = \frac{g_{\mu \nu}g_{\rho \sigma}}{t^{2}}\text{Tr}(\gamma^{\mu}(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m))\text{Tr}(\gamma^{\nu}(\rlap{/}k-m)\gamma^{\sigma}(\rlap{/}k^{'}-m))
 \end{align}$$
 We know clearly that:
 $$\begin{align}
 \text{Tr}(\gamma^{\mu}(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m) ) & = 4(p^{\mu}p^{'\rho}-p\cdot p^{'}g^{\mu \rho}+p^{\rho}p^{'\mu}+m^{2}g^{\mu \rho}) \\
 \text{Tr}(\gamma^{\nu}(\rlap{/}k-m)\gamma^{\sigma}(\rlap{/}k^{'}-m)) & = 4(k^{'\nu}k^{\sigma}-k\cdot k^{'}g^{\nu \sigma}+k^{'\sigma}k^{\nu}+m^{2}g^{\nu \sigma})
 \end{align}$$
+Then:
+$$\begin{align}
+ & \frac{g_{\mu \nu}g_{\rho \sigma}}{t^{2}}\text{Tr}(\gamma^{\mu}(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m))\text{Tr}(\gamma^{\nu}(\rlap{/}k-m)\gamma^{\sigma}(\rlap{/}k^{'}-m)) \\
+= &  \frac{1}{t^{2}}32[ (p\cdot k^{'})(p^{'}\cdot k)+(p^{'}\cdot k^{'})(p\cdot k)-m^{2}p\cdot p^{'}-m^{2}k\cdot k^{'}+2m^{4}]
 
+\end{align}$$
+
+Next we compute the interference term. We compute:
+$$\begin{align}
+ & \sum_{s,r,s ^{'},r^{'}}\left(\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{s} \bar{u}(p^{'})\gamma^{\nu}v(k^{'})\right)^{*}\left(\bar{u}(p^{'})\gamma^{\mu}u(p) \frac{-ig_{\mu \nu}}{t}\bar{v}(k)\gamma^{\nu}v(k^{'})\right) \\
+= &  \frac{g_{\mu \nu}g_{\rho \sigma}}{st}\sum\bar{u}^{s}\gamma^{\mu}u^{r}\bar{v}^{r ^{'}}\gamma^{\nu}u^{s ^{'}}\bar{u}^{s ^{'}}\gamma^{\rho}u^{s}\bar{v}^{r}\gamma^{\sigma}v^{r^{'}} \\
+ = &  \frac{g_{\mu \nu}g_{\rho \sigma}}{st}\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma^{\sigma}(\rlap{/}k^{'}-m)\gamma^{\nu}(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m)]
+\end{align}$$
