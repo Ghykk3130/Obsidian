@@ -122,4 +122,13 @@ $$\begin{align}
 
 = & \frac{1}{q^{4}} 32 [((p\cdot k^{'})(k\cdot p^{'})+(k\cdot k^{'})(p\cdot p^{'})+m^{2}p\cdot k+m^{2}p^{'}\cdot k^{'}+2m^{4}]
 \end{align}$$
+Similarly, it is easy to compute:
+$$\begin{align}
+\left|\bar{u}(p^{'})\gamma^{\mu}u(p) \frac{-ig_{\mu \nu}}{q^{2}}\bar{v}(k)\gamma^{\nu}v(k^{'})\right|^{2} & = \frac{g_{\mu \nu}g_{\rho \sigma}}{q^{4}}\text{Tr}(\gamma^{\mu}(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m))\text{Tr}(\gamma^{\nu}(\rlap{/}k-m)\gamma^{\sigma}(\rlap{/}k^{'}-m))
+\end{align}$$
+We know clearly that:
+$$\begin{align}
+\text{Tr}(\gamma^{\mu}(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m) ) & = 4(p^{\mu}p^{'\rho}-p\cdot p^{'}g^{\mu \rho}+p^{\rho}p^{'\mu}+m^{2}g^{\mu \rho}) \\
+\text{Tr}(\gamma^{\nu}(\rlap{/}k-m)\gamma^{\sigma}(\rlap{/}k^{'}-m)) & = 4(k^{'\nu}k^{\sigma}-k\cdot k^{'}g^{\nu \sigma}+k^{'\sigma}k^{\nu}+m^{2}g^{\nu \sigma})
+\end{align}$$
 
