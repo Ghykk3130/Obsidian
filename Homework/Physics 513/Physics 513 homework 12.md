@@ -96,4 +96,30 @@ $$\begin{align}
  & = \frac{g_{\mu \nu }g_{\rho \sigma}}{q^{4}}(\rlap{/}p+m)_{fa}(\rlap{/}p^{'}+m)_{dg}(\rlap{/}k-m)_{be}(\rlap{/}k^{'}-m)_{hc} \gamma^{\mu}_{ab}\gamma^{\nu}_{cd}\gamma^{\rho_{}}_{ef}\gamma^{\sigma}_{gh}\\
  & = \frac{g_{\mu \nu}g_{\rho \sigma}}{q^{4}}\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma^{\rho}(\rlap{/}p+m)]\text{Tr}[ \gamma^{\nu}(\rlap{/}p^{'}+m)\gamma^{\sigma}(\rlap{/}k^{'}-m)]
 \end{align}$$
+Know that:
+$$\begin{align}
+\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma^{\rho}(\rlap{/}p+m)] & = \text{Tr}(\rlap{/}p\gamma^{\mu}\rlap{/}k\gamma^{\rho}-\rlap{/}p\gamma^{\mu}m\gamma^{\rho}+m\gamma^{\mu}\rlap{/}k\gamma^{\rho}-m^{2}\gamma^{\mu }\gamma^{\rho}) \\
+ & = \text{Tr}(\rlap{/}p\gamma^{\mu}\rlap{/}k\gamma^{\rho} )-m^{2}\text{Tr}(\gamma^{\mu}\gamma^{\rho})
+\end{align}$$
+We compute:
+$$\begin{align}
+\text{Tr}(\rlap{/}p\gamma^{\mu}\rlap{/}k\gamma^{\rho}) & = p_{\alpha }k_{\beta}\text{Tr}(\gamma^{\alpha}\gamma^{\mu}\gamma^{\beta}\gamma^{\rho}) \\
+ & = p_{\alpha}k_{\beta} 4(g^{\alpha \mu}g^{\beta \rho}-g^{\alpha \beta}g^{\mu \rho}+g^{\mu \beta}g^{\alpha \rho}) \\
+ & = 4(p^{\mu}k^{\rho}-p\cdot kg^{\mu \rho}+p^{\rho}k^{\mu})
+\end{align}$$
+Then:
+$$\begin{align}
+\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma^{\rho}(\rlap{/}p+m)] & = 4(p^{\mu}k^{\rho}-p\cdot kg^{\mu \rho}+p^{\rho}k^{\mu}-m^{2}g^{\mu \rho})\end{align}$$
+Then clearly:
+$$\begin{align}
+\text{Tr}(\gamma^{\nu}(\rlap{/}p^{'}+m)\gamma^{\sigma}(\rlap{/}k^{'}-m))= 4(k^{'\nu}p^{'\sigma}-p^{'}\cdot k^{'}g^{\nu \sigma}+k^{'\sigma}p^{'\nu}-m^{2}g^{\nu \sigma})
+\end{align}$$
+Then:
+$$\begin{align}
+ & \frac{g_{\mu \nu}g_{\rho \sigma}}{q^{4}}\text{Tr}[\gamma^{\mu}(\rlap{/}k-m)\gamma^{\rho}(\rlap{/}p+m)]\text{Tr}[ \gamma^{\nu}(\rlap{/}p^{'}+m)\gamma^{\sigma}(\rlap{/}k^{'}-m)] \\= &  \frac{16}{q^{4}}[ (p\cdot k^{'})(k\cdot p^{'})-(p^{'}\cdot k^{'}+m^{2})(p\cdot k)+(k\cdot k^{'})(p\cdot p^{'}) \\
+ & -(p\cdot k+m^{2})(p^{'}\cdot k^{'})+(p\cdot k+m^{2})(p^{'}\cdot k^{'}+m^{2})4-(p\cdot k+m^{2})(p^{'}\cdot k^{'}) \\
+ & +(p\cdot p^{'})(k\cdot k^{'})-(p^{'}\cdot k^{'}+m^{2})(p\cdot k)+(p\cdot k^{'})(k\cdot p^{'})] \\
+
+= & \frac{1}{q^{4}} 32 [((p\cdot k^{'})(k\cdot p^{'})+(k\cdot k^{'})(p\cdot p^{'})+m^{2}p\cdot k+m^{2}p^{'}\cdot k^{'}+2m^{4}]
+\end{align}$$
 
