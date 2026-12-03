@@ -87,6 +87,8 @@ Similarly, we are considering a contraction where the fermion lines cross each o
 
 We first compute:
 $$\begin{align}
-\left|\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{q^{2}+i\epsilon} \bar{u}(p^{'})\gamma^{\nu}v(k^{'})\right|^{2} & = \left(\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{q^{2}+i\epsilon} \bar{u}(p^{'})\gamma^{\nu}v(k^{'})\right)^{\dagger}\left(\bar{v}(k) \gamma^{\rho}u(p) \frac{-ig_{\rho \sigma}}{q^{2}+i\epsilon} \bar{u}(p^{'})\gamma^{\sigma}v(k^{'})\right) \\
- & = \bar{u}(p)\gamma^{\mu}v(k) \frac{ig_{\mu\nu}}{q^{2}+i\epsilon} \bar{v}(k^{'})\gamma^{\nu}u(p^{'})\bar{v}(k) \gamma^{\rho}u(p) \frac{-ig_{\rho \sigma}}{q^{2}+i\epsilon} \bar{u}(p^{'})\gamma^{\sigma}v(k^{'})
+\left|\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{q^{2}} \bar{u}(p^{'})\gamma^{\nu}v(k^{'})\right|^{2} & = \left(\bar{v}(k) \gamma^{\mu}u(p) \frac{-ig_{\mu\nu}}{q^{2}} \bar{u}(p^{'})\gamma^{\nu}v(k^{'})\right)^{\dagger}\left(\bar{v}(k) \gamma^{\rho}u(p) \frac{-ig_{\rho \sigma}}{q^{2}} \bar{u}(p^{'})\gamma^{\sigma}v(k^{'})\right) \\
+ & = \bar{u}(p)\gamma^{\mu}v(k) \frac{ig_{\mu\nu}}{q^{2}} \bar{v}(k^{'})\gamma^{\nu}u(p^{'})\bar{v}(k) \gamma^{\rho}u(p) \frac{-ig_{\rho \sigma}}{q^{2}} \bar{u}(p^{'})\gamma^{\sigma}v(k^{'})
 \end{align}$$
+Take the spin sum:
+$$$$
