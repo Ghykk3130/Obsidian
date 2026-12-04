@@ -234,13 +234,11 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "46a80f8c4abe6250",
@@ -334,7 +332,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d474628a68544230",
+  "active": "4554678b1c56ca51",
   "lastOpenFiles": [
     "Notes/Feynman传播子.md",
     "Homework/Physics 513/Physics 513 homework 12.md",

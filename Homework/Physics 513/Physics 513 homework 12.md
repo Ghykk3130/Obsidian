@@ -356,22 +356,22 @@ j^{\mu} & = \phi_{B}\partial^{\mu}\phi_{A}-\phi_{A}\partial^{\mu}\phi_{B}
 \end{align}$$
 ## (d)
 
-Each vertex carries $-ig$. The vertices are:
+We know that there are two vertices corresponding to $\phi_{C}\phi_{A}^{2}$ and $\phi_{C}\phi_{B}^{2}$. In $\phi_{C}\phi_{A}^{2}$, we can permute $\phi_{A}$ to get a factor of $2$. This is the same for $\phi_{C}\phi_{B}^{2}$.  So each vertex carries $-2ig$. The vertices are:
 ![[5bb271d31fb3e1224c802e95c25d39cd.jpg|centering|400]]
 The propagators are just Feynman propagators.
 ## (e)
 
 Clearly, for the $AA\rightarrow AA$ scattering, we have s,t,u channels. We add their amplitudes:
 $$\begin{align}
-i \mathcal{M} & = (-ig)^{2}\left[  \frac{i}{(p+k)^{2}-m_{C}^{2}}+ \frac{i}{(p-p^{'})^{2}-m^{2}_{C}}+ \frac{i}{(k-p^{'})^{2}-m^{2}_{C}} \right]
+i \mathcal{M} & = (-2ig)^{2}\left[  \frac{i}{(p+k)^{2}-M^{2}}+ \frac{i}{(p-p^{'})^{2}-M^{2}}+ \frac{i}{(k-p^{'})^{2}-M^{2}} \right]
 \end{align}$$
 For the $BB\rightarrow BB$ scattering, we also have the s,t,u channels. The amplitude is:
 $$\begin{align}
-i \mathcal{M} & = (-ig)^{2}\left[  \frac{i}{(p+k)^{2}-m_{C}^{2}}+ \frac{i}{(p-p^{'})^{2}-m^{2}_{C}}+ \frac{i}{(k-p^{'})^{2}-m^{2}_{C}} \right]
+i \mathcal{M} & = (-2ig)^{2}\left[  \frac{i}{(p+k)^{2}-M^{2}}+ \frac{i}{(p-p^{'})^{2}-M^{2}}+ \frac{i}{(k-p^{'})^{2}-M^{2}} \right]
 \end{align}$$
 For the $BB\rightarrow AA$ scattering, we only have the s channel:
 $$\begin{align}
-i\mathcal{M} & = (-ig)^{2} \frac{i}{(p+k)^{2}-m^{2}_{C}}
+i\mathcal{M} & = (-2ig)^{2} \frac{i}{(p+k)^{2}-M^{2}}
 \end{align}$$
 For the $AB\rightarrow AB$ scattering, we only have the t channel:
-$$i\mathcal{M}=(-ig)^{2} \frac{i}{(p-p^{'})^{2}-m^{2}_{C}}$$
+$$i\mathcal{M}=(-2ig)^{2} \frac{i}{(p-p^{'})^{2}-M^{2}}$$
