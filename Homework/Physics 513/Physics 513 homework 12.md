@@ -298,7 +298,36 @@ $$\begin{align}
 \end{align}$$
 ## (b)
 
-We have:
+Observe that:
+$$\begin{align}
+\frac{1}{2}(\partial(\phi_{A}+\lambda \phi_{B}))^{2}+ \frac{1}{2}(\partial(\phi_{B}-\lambda \phi_{A}))^{2} & = \frac{1}{2}(\partial \phi_{A}+\lambda \partial \phi_{B})^{2}+ \frac{1}{2}(\partial \phi_{B}-\lambda \partial \phi_{A})^{2} \\
+ & = \frac{1}{2}(\partial \phi_{A})^{2}+\lambda \partial \phi_{A}\cdot \partial \phi_{B} + \frac{1}{2}(\partial \phi_{B})^{2}-\lambda \partial \phi_{B} \cdot \partial \phi_{A} \\
+ & = \frac{1}{2}(\partial \phi_{A})^{2}+ \frac{1}{2}(\partial \phi_{B})^{2}
+\end{align}$$
+And also:
+$$\begin{align}
+(\phi_{A}+\lambda \phi_{B})^{2}+(\phi_{B}-\lambda \phi_{A})^{2} & = \phi_{A}^{2}+2\lambda \phi_{A}\phi_{B}+\phi_{B}^{2}-2\lambda \phi_{A}\phi_{B} \\
+ & = \phi_{A}^{2}+\phi_{B}^{2}
+\end{align}$$
+Therefore after make the infinitesimal transformation, the lagrangian is unchanged.
+
+For the $SO(2)$ infinitesimal transformation, obviously we have:
+$$\begin{align}
+\begin{pmatrix}
+\phi_{A} \\
+\phi_{B} \\
+\phi_{C}
+\end{pmatrix} \rightarrow \begin{pmatrix}
+1 & \lambda & 0 \\
+-\lambda & 1 & 0 \\
+0 & 0 & 1
+\end{pmatrix} \begin{pmatrix}
+\phi_{A} \\
+\phi_{B} \\
+\phi_{C}
+\end{pmatrix}
+\end{align}$$
+Obviously, this corresponds to a finite transformation:
 $$\begin{align}
 \begin{pmatrix}
 \phi_{A} \\
@@ -314,7 +343,6 @@ $$\begin{align}
 \phi_{C}
 \end{pmatrix}_{0}
 \end{align}$$
-
 ## (c)
 
 We compute:
@@ -333,4 +361,17 @@ Each vertex carries $-ig$. The vertices are:
 The propagators are just Feynman propagators.
 ## (e)
 
-
+Clearly, for the $AA\rightarrow AA$ scattering, we have s,t,u channels. We add their amplitudes:
+$$\begin{align}
+i \mathcal{M} & = (-ig)^{2}\left[  \frac{i}{(p+k)^{2}-m_{C}^{2}}+ \frac{i}{(p-p^{'})^{2}-m^{2}_{C}}+ \frac{i}{(k-p^{'})^{2}-m^{2}_{C}} \right]
+\end{align}$$
+For the $BB\rightarrow BB$ scattering, we also have the s,t,u channels. The amplitude is:
+$$\begin{align}
+i \mathcal{M} & = (-ig)^{2}\left[  \frac{i}{(p+k)^{2}-m_{C}^{2}}+ \frac{i}{(p-p^{'})^{2}-m^{2}_{C}}+ \frac{i}{(k-p^{'})^{2}-m^{2}_{C}} \right]
+\end{align}$$
+For the $BB\rightarrow AA$ scattering, we only have the s channel:
+$$\begin{align}
+i\mathcal{M} & = (-ig)^{2} \frac{i}{(p+k)^{2}-m^{2}_{C}}
+\end{align}$$
+For the $AB\rightarrow AB$ scattering, we only have the t channel:
+$$i\mathcal{M}=(-ig)^{2} \frac{i}{(p-p^{'})^{2}-m^{2}_{C}}$$
