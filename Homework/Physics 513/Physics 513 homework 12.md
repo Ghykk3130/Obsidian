@@ -363,15 +363,55 @@ The propagators are just Feynman propagators.
 
 Clearly, for the $AA\rightarrow AA$ scattering, we have s,t,u channels. We add their amplitudes:
 $$\begin{align}
-i \mathcal{M} & = (-2ig)^{2}\left[  \frac{i}{(p+k)^{2}-M^{2}}+ \frac{i}{(p-p^{'})^{2}-M^{2}}+ \frac{i}{(k-p^{'})^{2}-M^{2}} \right]
+i \mathcal{M} & = (-2ig)^{2}\left[  \frac{i}{(p+k)^{2}-M^{2}}+ \frac{i}{(p-p^{'})^{2}-M^{2}}+ \frac{i}{(k-p^{'})^{2}-M^{2}} \right] \\
+ & = (-2ig)^{2}\left[  \frac{i}{s-M^{2}}+ \frac{i}{t-M^{2}}+ \frac{i}{u-M^{2}} \right]
+\end{align}$$
+In the limit of $M\rightarrow \infty$, we write:
+$$\begin{align}
+i\mathcal{M} & = i \frac{12g^{2}}{M^{2}}
 \end{align}$$
 For the $BB\rightarrow BB$ scattering, we also have the s,t,u channels. The amplitude is:
 $$\begin{align}
-i \mathcal{M} & = (-2ig)^{2}\left[  \frac{i}{(p+k)^{2}-M^{2}}+ \frac{i}{(p-p^{'})^{2}-M^{2}}+ \frac{i}{(k-p^{'})^{2}-M^{2}} \right]
+i \mathcal{M} & = (-2ig)^{2}\left[  \frac{i}{(p+k)^{2}-M^{2}}+ \frac{i}{(p-p^{'})^{2}-M^{2}}+ \frac{i}{(k-p^{'})^{2}-M^{2}} \right] \\
+ & = (-2ig)^{2}\left[  \frac{i}{s-M^{2}}+ \frac{i}{t-M^{2}}+ \frac{i}{u-M^{2}} \right]
 \end{align}$$
+In the limit of $M\rightarrow \infty$, we write:
+$$i\mathcal{M}=i \frac{12g^{2}}{M^{2}}$$
 For the $BB\rightarrow AA$ scattering, we only have the s channel:
 $$\begin{align}
-i\mathcal{M} & = (-2ig)^{2} \frac{i}{(p+k)^{2}-M^{2}}
+i\mathcal{M} & = (-2ig)^{2} \frac{i}{(p+k)^{2}-M^{2}}=(-2ig)^{2} \frac{i}{s-M^{2}}
 \end{align}$$
+In the limit of $M\rightarrow \infty$, we write:
+$$i\mathcal{M}= i \frac{4g^{2}}{M^{2}}$$
 For the $AB\rightarrow AB$ scattering, we only have the t channel:
-$$i\mathcal{M}=(-2ig)^{2} \frac{i}{(p-p^{'})^{2}-M^{2}}$$
+$$i\mathcal{M}=(-2ig)^{2} \frac{i}{(p-p^{'})^{2}-M^{2}}=(-2ig)^{2} \frac{i}{t-M^{2}}$$
+In the limit of $M\rightarrow \infty$, we write:
+$$i\mathcal{M}= i \frac{4g^{2}}{M^{2}}$$
+## (f)
+
+The vertex of $\phi_{A}^{4}$ carries a factor of $24i \lambda_{A}$. The vertex of $\phi_{B}^{4}$ carries a factor of $24 i \lambda_{B}$. The vertex of $\phi_{A}^{2}\phi_{B}^{2}$ carries a factor of $\lambda i\cdot 2! \cdot 2! = 4\lambda i$. 
+
+Then in the effective theory, the lowest order $AA\rightarrow AA$ process is just:
+$$\begin{align}
+i\mathcal{M} & = 24 i \lambda_{A}
+\end{align}$$
+The $BB\rightarrow BB$ process is just:
+$$i\mathcal{M}=24 i \lambda_{B}$$
+The $BB\rightarrow AA$ process is just:
+$$i\mathcal{M}= 4\lambda i$$
+The $AB\rightarrow AB$ process is just:
+$$i\mathcal{M}=4 \lambda i$$
+Then we must have:
+$$\begin{align}
+ & \frac{12g^{2}}{M^{2}}=24\lambda_{A}\implies \lambda_{A}=\frac{g^{2}}{2M^{2}} \\
+ & \frac{12g^{2}}{M^{2}}=24 \lambda_{B} \implies \lambda_{B}= \frac{g^{2}}{2M^{2}} \\
+ & \frac{4g^{2}}{M^{2}}=4 \lambda \implies \lambda= \frac{g^{2}}{M^{2}}
+\end{align}$$
+Know that $[\phi]=M^{}$, $[\mathcal{L}]=M^{4}$. So$[g]=M^{1}$. Then $\left[  \frac{g^{2}}{M^{2}}  \right]=M^{0}$. Know that we must have $[\lambda_{A}]=[\lambda_{B}]=[\lambda]=M^{0}$. This is consistent with the our dimensional analysis. 
+
+$\mathcal{L}_{\text{eff}}$ breaks the $SO(2)$ symmetry, since:
+$$\begin{align}
+\phi_{A}^{2}\phi_{B}^{2} & \rightarrow  (\phi_{A}+\lambda \phi_{B})^{2}(\phi_{B}-\lambda \phi_{A})^{2} \\
+ & = (\phi_{A}^{2}+2\lambda \phi_{A}\phi_{B})(\phi_{B}^{2}-2\lambda \phi_{A}\phi_{B}) \\
+ & = \phi_{A}^{2}\phi_{B}^{2}+2\lambda \phi_{A}\phi_{B}^{3}-2\lambda \phi_{A}^{3}\phi_{B}
+\end{align}$$
