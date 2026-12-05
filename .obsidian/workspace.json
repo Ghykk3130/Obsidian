@@ -167,12 +167,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homework/Physics 513/Physics 513 homework 12.md",
+                "file": "Notes/申请.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Physics 513 homework 12"
+              "title": "申请"
             }
           }
         ],
@@ -234,7 +234,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -335,6 +336,7 @@
   },
   "active": "d474628a68544230",
   "lastOpenFiles": [
+    "Homework/Physics 513/Physics 513 homework 12.md",
     "Notes/申请.md",
     "Pictures/Pasted image 20261204122828.png",
     "Pictures/Pasted image 20261204122657.png",
@@ -347,7 +349,6 @@
     "Pictures/Pasted image 20261204122133.png",
     "Pictures/Pasted image 20261204121013.png",
     "AGENTS.md",
-    "Homework/Physics 513/Physics 513 homework 12.md",
     "Notes/Feynman传播子.md",
     "Notes/经典场论.md",
     "Homework/Physics 520/Physics 520 homework 12.md",
