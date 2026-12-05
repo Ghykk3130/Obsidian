@@ -237,6 +237,10 @@ $$\begin{align}
  & +\frac{8e^{4}}{t^{2}}[(k\cdot p^{'})^{2}+(p\cdot k)^{2}-2m^{2}p\cdot p^{'}+2m^{4}]  \\
  & + \frac{16e^{4}}{st}(k\cdot p^{'})(k\cdot p^{'}+2m^{2})
 \end{align}$$
+The differential cross-section is:
+$$\begin{align}
+\frac{d\sigma}{d\Omega} & = \frac{e^{4}}{8\pi^{2}E^{2}_{\text{cm}}}\left[ \frac{1}{s^{2}} \left[ (k\cdot p^{'})^{2}+(p\cdot p^{'})^{2}+2m^{2}p\cdot k+2m^{4}   \right] + \frac{1}{t^{2}} \left[(k\cdot p^{'})^{2}+(p\cdot k)^{2}-2m^{2}p\cdot p^{'}+2m^{4}\right]+ \frac{2}{st}(k\cdot p^{'})(k\cdot p^{'}+2m^{2}) \right]
+\end{align}$$
 ## (c)
 
 We solve:
@@ -287,13 +291,19 @@ $$\begin{align}
  & + \frac{2e^{4}}{(4m^{2}-E^{2}_{\text{cm}})^{2}\sin ^{4} \frac{\theta}{2}}\left[\left( -2m^{2}\cos \theta+E^{2}_{\text{cm} }\cos ^{2} \frac{\theta}{2} \right)^{2} +(2m^{2}-E^{2}_{\text{cm}})^{2}+4m^{2}(4m^{2}-E^{2}_{\text{cm}})\sin ^{2} \frac{\theta}{2}  \right] \\
  & + \frac{4e^{4}}{E^{2}_{\text{cm}}(4m^{2}-E^{2}_{\text{cm}})\sin ^{2} \frac{\theta}{2} }\left( -2m^{2}\cos \theta+E^{2}_{\text{cm}}\cos ^{2} \frac{\theta}{2}  \right)\left( 4m^{2}-2m^{2}\cos \theta+E^{2}_{\text{cm}}\cos ^{2} \frac{\theta}{2} \right)
 \end{align}$$
+Then:
+$$\begin{align}
+\frac{d\sigma}{d\Omega} & = \frac{e^{4}}{32\pi^{2}E^{6}_{\text{cm}}}\left[ \left( -2m^{2}\cos \theta+E^{2}_{\text{cm} }\cos ^{2} \frac{\theta}{2} \right)^{2}+\left( 2m^{2}\cos \theta+E^{2}_{\text{cm}}\sin ^{2} \frac{\theta}{2} \right)^{2}+4m^{2}E^{2}_{\text{cm}} \right] \\
+ & + \frac{e^{4}}{32 \pi^{2}E^{2}_{\text{cm}}(4m^{2}-E^{2}_{\text{cm}})^{2}\sin ^{4} \frac{\theta}{2}}\left[\left( -2m^{2}\cos \theta+E^{2}_{\text{cm} }\cos ^{2} \frac{\theta}{2} \right)^{2} +(2m^{2}-E^{2}_{\text{cm}})^{2}+4m^{2}(4m^{2}-E^{2}_{\text{cm}})\sin ^{2} \frac{\theta}{2}  \right] \\
+ & + \frac{e^{4}}{16\pi^{2}E^{4}_{\text{cm}}(4m^{2}-E^{2}_{\text{cm}})\sin ^{2} \frac{\theta}{2}}\left( -2m^{2}\cos \theta+E^{2}_{\text{cm}}\cos ^{2} \frac{\theta}{2}  \right)\left( 4m^{2}-2m^{2}\cos \theta+E^{2}_{\text{cm}}\cos ^{2} \frac{\theta}{2} \right)
+\end{align}$$
 # Problem 3
 ## (a)
 
 We have:
 $$\begin{align}
  & \partial_{\mu} \frac{\partial\mathcal{L}}{\partial(\partial_{\mu}\phi_{A})}- \frac{\partial\mathcal{L}}{\partial \phi_{A}}= \Box \phi_{A}+m^{2}\phi_{A}+2g\phi_{C}\phi_{A}=0 \\
- & \partial_{\mu} \frac{\partial\mathcal{L}}{\partial(\partial_{\mu}\phi_{B})}- \frac{\partial\mathcal{L}}{\partial \phi_{A}}= \Box \phi_{B}+m^{2}\phi_{B}+2g\phi_{C}\phi_{B}=0 \\
+ & \partial_{\mu} \frac{\partial\mathcal{L}}{\partial(\partial_{\mu}\phi_{B})}- \frac{\partial\mathcal{L}}{\partial \phi_{B}}= \Box \phi_{B}+m^{2}\phi_{B}+2g\phi_{C}\phi_{B}=0 \\
  &  \partial_{\mu} \frac{\partial\mathcal{L}}{\partial(\partial_{\mu}\phi_{C})}- \frac{\partial\mathcal{L}}{\partial \phi_{C}}=  \Box\phi_{C} +M^{2}\phi_{C}+g\phi_{A}^{2}+g\phi_{B}^{2}=0
 \end{align}$$
 ## (b)
@@ -354,6 +364,13 @@ We know that $\mathcal{J}^{\mu}=0$ since the lagrangian is not changing. So:
 $$\begin{align}
 j^{\mu} & = \phi_{B}\partial^{\mu}\phi_{A}-\phi_{A}\partial^{\mu}\phi_{B}
 \end{align}$$
+Then we compute:
+$$\begin{align}
+\partial_{\mu}j^{\mu} & = \partial \phi_{B}\cdot \partial \phi_{A}+\phi_{B}\Box \phi_{A}-\partial \phi_{A}\cdot \partial \phi_{B}-\phi_{A}\Box\phi_{B} \\
+ & = \phi_{B}(-m^{2}\phi_{A}-2g\phi_{C}\phi_{A})-\phi_{A}(-m^{2}\phi_{B}-2g\phi_{C}\phi_{B}) \\
+ & = 0
+\end{align}$$
+So the Noether current is indeed conserved. 
 ## (d)
 
 We know that there are two vertices corresponding to $\phi_{C}\phi_{A}^{2}$ and $\phi_{C}\phi_{B}^{2}$. In $\phi_{C}\phi_{A}^{2}$, we can permute $\phi_{A}$ to get a factor of $2$. This is the same for $\phi_{C}\phi_{B}^{2}$.  So each vertex carries $-2ig$. The vertices are:
@@ -409,9 +426,22 @@ $$\begin{align}
 \end{align}$$
 Know that $[\phi]=M^{}$, $[\mathcal{L}]=M^{4}$. So$[g]=M^{1}$. Then $\left[  \frac{g^{2}}{M^{2}}  \right]=M^{0}$. Know that we must have $[\lambda_{A}]=[\lambda_{B}]=[\lambda]=M^{0}$. This is consistent with the our dimensional analysis. 
 
-$\mathcal{L}_{\text{eff}}$ breaks the $SO(2)$ symmetry, since:
+We calculate:
+$$\begin{align}
+\phi_{A}^{4}+\phi_{B}^{4} & \rightarrow (\phi_{A}+\lambda \phi_{B})^{4}+(\phi_{B}-\lambda \phi_{A})^{4} \\
+ & = (\phi_{A}^{2}+2\lambda \phi_{A}\phi_{B})^{2}+(\phi_{B}^{2}-2\lambda \phi_{A}\phi_{B})^{2} \\
+ & = \phi_{A}^{4}+\phi_{B}^{4}+4\lambda \phi_{A}^{3}\phi_{B}-4\lambda \phi_{B}^{3}\phi_{A}
+\end{align}$$
+And:
 $$\begin{align}
 \phi_{A}^{2}\phi_{B}^{2} & \rightarrow  (\phi_{A}+\lambda \phi_{B})^{2}(\phi_{B}-\lambda \phi_{A})^{2} \\
  & = (\phi_{A}^{2}+2\lambda \phi_{A}\phi_{B})(\phi_{B}^{2}-2\lambda \phi_{A}\phi_{B}) \\
  & = \phi_{A}^{2}\phi_{B}^{2}+2\lambda \phi_{A}\phi_{B}^{3}-2\lambda \phi_{A}^{3}\phi_{B}
 \end{align}$$
+So:
+$$\begin{align}
+\lambda_{A}\phi_{A}^{4}+\lambda_{B}\phi_{B}^{4}+\lambda \phi_{A}^{2}\phi_{B}^{2} & \rightarrow \lambda_{A}\phi_{A}^{4}+\lambda_{B}\phi_{B}^{4}+\lambda \phi_{A}^{2}\phi_{B}^{2} + \frac{g^{2}}{2M^{2}}(4\lambda\phi_{A}^{3}\phi_{B}-4\lambda \phi_{B}^{3}\phi_{A})+\frac{g^{2}}{M^{2}}(2\lambda \phi_{A}\phi_{B}^{3}-2\lambda \phi_{A}^{3}\phi_{B}) \\
+ & = \lambda_{A}\phi_{A}^{4}+\lambda_{B}\phi_{B}^{4}+\lambda \phi_{A}^{2}\phi_{B}^{2}
+\end{align}$$
+Then $\mathcal{L}_{\text{eff}}$ preserves the $SO(2)$ symmetry.
+

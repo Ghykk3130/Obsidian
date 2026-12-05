@@ -167,12 +167,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/申请.md",
+                "file": "Homework/Physics 513/Physics 513 homework 12.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "申请"
+              "title": "Physics 513 homework 12"
             }
           }
         ],
@@ -234,8 +234,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -336,6 +335,7 @@
   },
   "active": "d474628a68544230",
   "lastOpenFiles": [
+    "Notes/申请.md",
     "Pictures/Pasted image 20261204122828.png",
     "Pictures/Pasted image 20261204122657.png",
     "Pictures/Pasted image 20261204122639.png",
@@ -349,7 +349,6 @@
     "AGENTS.md",
     "Homework/Physics 513/Physics 513 homework 12.md",
     "Notes/Feynman传播子.md",
-    "Pictures/5bb271d31fb3e1224c802e95c25d39cd.jpg",
     "Notes/经典场论.md",
     "Homework/Physics 520/Physics 520 homework 12.md",
     "Homework/Physics 402/Physics 402 homework 4.md",
@@ -367,7 +366,6 @@
     "Notes/AB效应.md",
     "Homework/Physics 520/Physics 520 homework 11.md",
     "Homework/Physics 520/Physics 520 homework 9.md",
-    "Notes/申请.md",
     "Notes/超流序参量.md",
     "Notes/Spin以及spinor formalism的基变换.md",
     "Homework/Physics 513/Physics 513 homework 8.md",
