@@ -148,3 +148,5 @@ i\hbar \frac{d\theta}{dt} & = [H,\theta] \\
 
 
 
+$$\mathbf{n}(\mathbf{r})=\sum_{i=1}^{3}(\mathbf{m}_{i}e^{i\mathbf{q}_{i}\cdot \mathbf{r}}+\text{c.c.})$$
+$\mathbf{m}_{1}\perp \mathbf{m}_{2}\perp \mathbf{m}_{3}$
