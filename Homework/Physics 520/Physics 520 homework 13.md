@@ -81,29 +81,29 @@ $$\begin{align}
 
 Let $\ket{N_{L},N_{R}}$ be the state of the system, where $N_{L},N_{R}$ represent the number of cooper pairs. We observe that:
 $$\begin{align}
-[N_{L},e^{i\theta_{1}}] & = \sum_{n}\left[ N_{L}, \frac{(i\theta_{1})^{n}}{n!} \right] \\
- & = \sum_{n} \frac{1}{n!}(-in)i^{n}\theta_{1}^{n-1} \\
- & = \sum_{n} \frac{(i\theta_{1})^{n-1}}{(n-1)!} \\
- & = e^{i\theta_{1}} 
+[N_{L},e^{i\theta_{L}}] & = \sum_{n}\left[ N_{L}, \frac{(i\theta_{L})^{n}}{n!} \right] \\
+ & = \sum_{n} \frac{1}{n!}(-in)i^{n}\theta_{L}^{n-1} \\
+ & = \sum_{n} \frac{(i\theta_{L})^{n-1}}{(n-1)!} \\
+ & = e^{i\theta_{L}} 
 \end{align}$$
 Know that $\ket{N_{L},N_{R}}$ is an eigenstate of $N_{L}$ with $N_{L}\ket{N_{L},N_{R}}=N_{L}\ket{N_{L},N_{R}}$. Then it is natural to compute:
 $$\begin{align}
-N_{L}(e^{i\theta_{1}}\ket{N_{L},N_{R}} ) & = ([N_{L},e^{i\theta_{1}}]+e^{i\theta_{1}}N_{L})\ket{N_{L},N_{R}}  \\
- & = (e^{i\theta_{1}}+e^{i\theta_{1}}N_{L})\ket{N_{L},N_{R}} \\
- & = e^{i\theta_{1}}(N_{L}+1)\ket{N_{L},N_{R}}  
+N_{L}(e^{i\theta_{L}}\ket{N_{L},N_{R}} ) & = ([N_{L},e^{i\theta_{L}}]+e^{i\theta_{L}}N_{L})\ket{N_{L},N_{R}}  \\
+ & = (e^{i\theta_{L}}+e^{i\theta_{L}}N_{L})\ket{N_{L},N_{R}} \\
+ & = e^{i\theta_{L}}(N_{L}+1)\ket{N_{L},N_{R}}  
 \end{align}$$
-Then we have $e^{i\theta_{1}}\ket{N_{L},N_{R}}=\ket{N_{L}+1,N_{R}}$. Similarly, we can show that:
+Then we have $e^{i\theta_{L}}\ket{N_{L},N_{R}}=\ket{N_{L}+1,N_{R}}$. Similarly, we can show that:
 $$\begin{align}
- & e^{-i\theta_{1}}\ket{N_{L},N_{R}}=\ket{N_{L}-1,N_{R}} \\
- & e^{i\theta_{2}}\ket{N_{L},N_{R}} =\ket{N_{L},N_{R}+1}  \\
- & e^{-i\theta_{2}}\ket{N_{L},N_{R}} =\ket{N_{L},N_{R}-1} 
+ & e^{-i\theta_{L}}\ket{N_{L},N_{R}}=\ket{N_{L}-1,N_{R}} \\
+ & e^{i\theta_{R}}\ket{N_{L},N_{R}} =\ket{N_{L},N_{R}+1}  \\
+ & e^{-i\theta_{R}}\ket{N_{L},N_{R}} =\ket{N_{L},N_{R}-1} 
 \end{align}$$
 Then by tight binding, we write down the tunelling hamiltonian:
 $$\begin{align}
 H_{\text{t}} & = -t \sum_{N_{L},N_{R}} (\ket{N_{L}+1,N_{R}-1}\bra{N_{L},N_{R}}+ \ket{N_{L}-1,N_{R}+1} \bra{N_{L},N_{R}}   ) \\
- & = -t \sum \left(e^{i(\theta_{1}-\theta_{2})} \ket{N_{L},N_{R}} \bra{N_{L},N_{R}} +e^{i(\theta_{2}-\theta_{1})}\ket{N_{L},N_{R}} \bra{N_{L},N_{R}} \right) \\
- & = -2t\cos(\theta_{1}-\theta_{2}) \sum \ket{N_{L},N_{R}} \bra{N_{L},N_{R}}  \\
- & = -2t \cos(\theta_{1}-\theta_{2})
+ & = -t \sum \left(e^{i(\theta_{L}-\theta_{R})} \ket{N_{L},N_{R}} \bra{N_{L},N_{R}} +e^{i(\theta_{R}-\theta_{L})}\ket{N_{L},N_{R}} \bra{N_{L},N_{R}} \right) \\
+ & = -2t\cos(\theta_{L}-\theta_{R}) \sum \ket{N_{L},N_{R}} \bra{N_{L},N_{R}}  \\
+ & = -2t \cos(\theta_{L}-\theta_{R})
 \end{align}$$
 And there is also an EM energy:
 $$\begin{align}
@@ -113,12 +113,36 @@ H_{\text{EM}} & = \frac{Q^{2}}{2C} \\
  & = \frac{e^{2}}{8C}(N_{L}-N_{R})^{2}
 \end{align}$$
 Then the hamiltonian is:
-$$H= -2t\cos(\theta_{1}-\theta_{2})+ \frac{e^{2}}{8C}(N_{L}-N_{R})^{2}$$
-We find the equation of motion:
 $$\begin{align}
-
+H & = -2t\cos(\theta_{L}-\theta_{R})+ \frac{e^{2}}{8C}(N_{L}-N_{R})^{2} \\
+ & = -2t\cos \theta+ \frac{e^{2}}{8C}N^{2}
 \end{align}$$
+where $\theta=\theta_{L}-\theta_{R},\ N= \frac{N_{L}-N_{R}}{2}$. We have:
+$$\begin{align}
+[ N,\theta ] & = \left[  \frac{N_{L}-N_{R}}{2},\theta_{L}-\theta_{R}  \right] \\
+ & = \frac{1}{2}[N_{L},\theta_{L}]+ \frac{1}{2}[N_{R},\theta_{R}] \\
+ & = -i
+\end{align}$$
+Then we have the equation of motion:
+$$\begin{align}
+i\hbar \frac{dN}{dt} & = [H,N] \\ & = i \frac{\partial H}{\partial \theta} \\
 
+ & = i \frac{\partial}{\partial \theta}\left( -2t\cos \theta+ \frac{e^{2}}{8C}N^{2} \right) \\
+ \implies \frac{dN}{dt} & = \frac{2t}{\hbar}\sin \theta
+\end{align}$$
+Then:
+$$\begin{align}
+I_{s} & = -2e \frac{dN}{dt} \\
+ & = \frac{-4et}{\hbar}\sin \theta \\
+ & = I_{c}\sin \theta
+\end{align}$$
+We derived the DC Josephson effect. Next, we compute:
+$$\begin{align}
+i\hbar \frac{d\theta}{dt} & = [H,\theta] \\
+ & = -i \frac{\partial H}{\partial N} \\
+  & = -i \frac{\partial}{\partial N}\left( -2t\cos \theta+ \frac{e^{2}}{8C}N^{2} \right) \\
+\implies \frac{d\theta}{dt} & = - \frac{e^{2}}{4C\hbar}N
+\end{align}$$
 
 
 
