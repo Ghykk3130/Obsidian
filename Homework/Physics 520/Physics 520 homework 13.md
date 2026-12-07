@@ -153,6 +153,64 @@ I_{s} & = I_{c}\sin\left( \theta_{L}-\theta_{R}+ \frac{2eV}{\hbar}t \right)
 \end{align}$$
 ## (c)
 
+We have the Kirchhoff's loop:
+$$\begin{align}
+V & = I_{s}R+V_{J}
+\end{align}$$
+Let $\varphi= \theta_{L}-\theta_{R}+ \frac{2eV_{J}}{\hbar }t$ be the phase of the Josephson current. Then $V_{J}= \frac{\partial \varphi}{\partial t} \frac{\hbar}{2e}$. Then we have:
+$$\begin{align}
+V & = I_{c}R\sin \varphi+ \frac{\hbar}{2e} \frac{\partial \varphi}{\partial t} 
+\end{align}$$
+If $\frac{V}{I_{c}R}\leq 1$, then there is a trivial solution:
+$$\varphi=\varphi(0)= \theta_{L}-\theta_{R}$$
+By uniqueness, this is the only solution. If $\frac{V}{I_{c}R}> 1$, we solve:
+$$\begin{align}
+ &  \frac{d\varphi}{V-I_{c}R \sin \varphi}= \frac{2e}{\hbar} dt \\
+\implies &  \int \frac{d\varphi}{V-I_{c}R \sin \varphi}= \frac{2e}{\hbar}t
+\end{align}$$
+It suffices to evaluate the integral:
+$$\begin{align}
+\int \frac{dx}{c- \sin x} & = \int \frac{dx}{c\left( \sin ^{2} \frac{x}{2}+ \cos ^{2} \frac{x}{2} \right)-2 \sin \frac{x}{2}\cos \frac{x}{2}} \\
+ & = \int \frac{\sec ^{2} \frac{x}{2} dx}{c\left( 1+ \tan ^{2} \frac{x}{2} \right)-2\tan \frac{x}{2} } \\
+ & = \int \frac{d \left( \tan  \frac{x}{2} \right)}{c\left( 1+\tan ^{2} \frac{x}{2} \right)-2 \tan \frac{x}{2}},\ c>1
+\end{align}$$
+Let $u= \tan \frac{x}{2}- \frac{1}{c}$, then:
+$$\begin{align}
+\int \frac{dx}{c-\sin x} & = \frac{1}{c} \int \frac{du}{u^{2}+\left( 1- \frac{1}{c^{2}} \right)} \\
+ & = \frac{1}{\sqrt{ c^{2}-1 }}\arctan\left(  \frac{u}{\sqrt{ 1- \frac{1}{c^{2}} }} \right)
+\end{align}$$
+Then:
+$$\begin{align}
+ & \int \frac{d\varphi}{V-I_{c}R\sin \varphi}   =  \frac{1}{\sqrt{ c^{2}-1 }}\arctan\left(  \frac{\tan \frac{\varphi}{2}- \frac{1}{c}}{\sqrt{ 1- \frac{1}{c^{2}} }} \right)= \frac{2e I_{c}R}{\hbar}t+B \\
+\implies & \sqrt{ 1- \frac{1}{c^{2}} }\tan\left( \sqrt{ c^{2}-1 }  \frac{2e I_{c}R}{\hbar}t+B \right)+ \frac{1}{c}= \tan \frac{\varphi }{2}
+\end{align}$$
+Next we compute:
+$$\begin{align}
+I_{c}\sin \varphi & = I_{c}\frac{2\tan \frac{\varphi}{2}}{1+ \tan ^{2} \frac{\varphi}{2}} 
+\end{align}$$
+Let $\psi=\sqrt{ c^{2}-1 } \frac{2e I_{c}R}{\hbar}t+B$. Then we have:
+$$\begin{align}
+2 \tan \frac{\varphi}{2} & = 2 \sqrt{ 1- \frac{1}{c^{2}} }\tan \psi+ \frac{1}{c} \\
+ & = \frac{\frac{1}{c}\cos \psi+ 2 \sqrt{ 1- \frac{1}{c^{2}} }\sin \psi}{\cos \psi}
+\end{align}$$
+$$\begin{align}
+1+\tan ^{2} \frac{\varphi}{2} & = 1+ \left(  \frac{1}{c}+ \sqrt{ 1- \frac{1}{c^{2}} }\tan \psi \right)^{2} \\
+ & = 1+ \frac{1}{c^{2}}+\left( 1- \frac{1}{c^{2}} \right)\tan ^{2} \psi+ \frac{2}{c}\sqrt{ 1- \frac{1}{c^{2}} }\tan \psi  \\
+ & = \frac{\cos ^{2}\psi\left( 1+ \frac{1}{c^{2}} \right)+\left( 1- \frac{1}{c^{2}} \right)\sin ^{2}\psi+ \frac{2}{c}\sqrt{ 1- \frac{1}{c^{2}} }\sin \psi \cos \psi}{\cos ^{2}\psi } \\
+ & = \frac{1+ \frac{1}{c^{2}}\cos 2 \psi+ \frac{1}{c}\sqrt{ 1- \frac{1}{c^{2}} }\sin{2}\psi}{\cos ^{2}\psi} \\
+ & = \frac{1+ \frac{1}{c^{2}} \cos{2} \psi+ \frac{1}{c}\sqrt{ 1- \frac{1}{c^{2}} }\sin 2\psi}{\cos ^{2}\psi}
+\end{align}$$
+Then:
+$$\begin{align}
+\frac{2\tan \frac{\varphi}{2}}{1+ \tan ^{2} \frac{\varphi}{2}} & = 2 \frac{\frac{1}{c}\cos \psi+\sqrt{ 1- \frac{1}{c^{2}} }\sin \psi}{\cos \psi }\cdot \frac{\cos ^{2}\psi}{1-\cos{2}\psi+ \frac{1}{c}\sqrt{ 1- \frac{1}{c^{2}} }\sin{2\psi} } \\
+ & = 2 \frac{\left[  \frac{1}{c}\cos \psi+\sqrt{ 1- \frac{1}{c^{2}} }\sin \psi \right]\cos \psi}{1-\cos 2\psi+ \frac{1}{c}\sqrt{ 1- \frac{1}{c^{2}} }\sin 2 \psi} \\
+ & = \frac{ \frac{2}{c}\cos ^{2} \psi+\sqrt{ 1- \frac{1}{c^{2}} }2 \sin \psi \cos \psi }{1- \cos 2 \psi+ \frac{1}{c}\sqrt{ 1- \frac{1}{c^{2}} }\sin 2 \psi}  \\
+ & = \frac{\frac{1}{c}(1+ \cos 2 \psi)+ \sqrt{ 1- \frac{1}{c^{2}} }\sin 2\psi}{1 + \frac{1}{c^{2}} \cos 2\psi+ \frac{1}{c}\sqrt{ 1- \frac{1}{c^{2}} }\sin 2\psi}
+\end{align}$$
+Then:
+$$\begin{align}
+I_{s} & = I_{c}  \frac{\frac{1}{c}(1+ \cos 2 \psi)+ \sqrt{ 1- \frac{1}{c^{2}} }\sin 2\psi}{1 + \frac{1}{c^{2}} \cos 2\psi+ \frac{1}{c}\sqrt{ 1- \frac{1}{c^{2}} }\sin 2\psi}
+\end{align}$$
 
 
 
