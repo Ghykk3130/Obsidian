@@ -108,14 +108,14 @@ H_{\text{t}} & = -t \sum_{N_{L},N_{R}} (\ket{N_{L}+1,N_{R}-1}\bra{N_{L},N_{R}}+ 
 And there is also an EM energy:
 $$\begin{align}
 H_{\text{EM}} & = \frac{Q^{2}}{2C} \\
- & = \frac{e^{2}}{2C}N^{2} \\
- & = \frac{e^{2}}{2C}\left(   \frac{N_{L}-N_{R}}{2}  \right)^{2} \\
- & = \frac{e^{2}}{8C}(N_{L}-N_{R})^{2}
+ & = \frac{(2e)^{2}}{2C}N^{2} \\
+ & = \frac{(2e)^{2}}{2C}\left(   \frac{N_{L}-N_{R}}{2}  \right)^{2} \\
+ & = \frac{e^{2}}{2C}(N_{L}-N_{R})^{2}
 \end{align}$$
-Then the hamiltonian is:
+Here $N$ is the number of Cooper pairs. Note that each pair carries charge of $-2e$. Then the hamiltonian is:
 $$\begin{align}
 H & = -2t\cos(\theta_{L}-\theta_{R})+ \frac{e^{2}}{8C}(N_{L}-N_{R})^{2} \\
- & = -2t\cos \theta+ \frac{e^{2}}{8C}N^{2}
+ & = -2t\cos \theta+ \frac{2e^{2}}{C}N^{2}
 \end{align}$$
 where $\theta=\theta_{L}-\theta_{R},\ N= \frac{N_{L}-N_{R}}{2}$. We have:
 $$\begin{align}
@@ -127,7 +127,7 @@ Then we have the equation of motion:
 $$\begin{align}
 i\hbar \frac{dN}{dt} & = [H,N] \\ & = i \frac{\partial H}{\partial \theta} \\
 
- & = i \frac{\partial}{\partial \theta}\left( -2t\cos \theta+ \frac{e^{2}}{8C}N^{2} \right) \\
+ & = i \frac{\partial}{\partial \theta}\left( -2t\cos \theta+ \frac{2e^{2}}{C}N^{2} \right) \\
  \implies \frac{dN}{dt} & = \frac{2t}{\hbar}\sin \theta
 \end{align}$$
 Then:
@@ -140,13 +140,20 @@ We derived the DC Josephson effect. Next, we compute:
 $$\begin{align}
 i\hbar \frac{d\theta}{dt} & = [H,\theta] \\
  & = -i \frac{\partial H}{\partial N} \\
-  & = -i \frac{\partial}{\partial N}\left( -2t\cos \theta+ \frac{e^{2}}{8C}N^{2} \right) \\
-\implies \frac{d\theta}{dt} & = - \frac{e^{2}}{4C\hbar}N
+  & = -i \frac{\partial}{\partial N}\left( -2t\cos \theta+ \frac{2e^{2}}{C}N^{2} \right) \\
+\implies \frac{d\theta}{dt} & = - \frac{4e^{2}}{C\hbar}N=  \frac{2eQ}{C\hbar}= \frac{2eV}{\hbar}
 \end{align}$$
+We can integrate to obtain:
+$$\begin{align}
+\theta & = \theta_{L}-\theta_{R}+ \frac{2eV}{\hbar}t
+\end{align}$$
+We substitute this phase shift into the DC Josephson effect to get:
+$$\begin{align}
+I_{s} & = I_{c}\sin\left( \theta_{L}-\theta_{R}+ \frac{2eV}{\hbar}t \right)
+\end{align}$$
+## (c)
 
 
 
 
 
-$$\mathbf{n}(\mathbf{r})=\sum_{i=1}^{3}(\mathbf{m}_{i}e^{i\mathbf{q}_{i}\cdot \mathbf{r}}+\text{c.c.})$$
-$\mathbf{m}_{1}\perp \mathbf{m}_{2}\perp \mathbf{m}_{3}$
