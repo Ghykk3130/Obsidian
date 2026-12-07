@@ -211,7 +211,40 @@ Then:
 $$\begin{align}
 I_{s} & = I_{c}  \frac{\frac{1}{c}(1+ \cos 2 \psi)+ \sqrt{ 1- \frac{1}{c^{2}} }\sin 2\psi}{1 + \frac{1}{c^{2}} \cos 2\psi+ \frac{1}{c}\sqrt{ 1- \frac{1}{c^{2}} }\sin 2\psi}
 \end{align}$$
+Under the limit that $R\rightarrow \infty$, then $c= \frac{V}{I_{c}R}\rightarrow 0$. Then let $\Omega= \sqrt{ 1-c^{2} } \frac{2eI_{c}R}{\hbar}$. Then:
+$$\begin{align}
+\cos(2\psi) & = \cos(2i\Omega t+B) \\
+ & = \cosh(2\Omega t+iB) \\
+\sin(2\psi) & = \sin(2i\Omega t+B) \\
+ & = i \sinh(2\Omega t+iB)
+\end{align}$$
+And we also have:
+$$\begin{align}
+\sqrt{ 1- \frac{1}{c^{2}} } & = \frac{1}{c}\sqrt{ c^{2}-1 } \\
+ & = \frac{i}{c}\sqrt{ 1-c^{2} } \\
+ & \approx \frac{i}{c}
+\end{align}$$
+Then:
+$$\begin{align}
+I_{s} & = I_{c} \frac{ \frac{1}{c}(1+\cosh(2\Omega t+iB))- \frac{1}{c}\sinh(2\Omega t+iB) }{1+ \frac{1}{c^{2}}\cosh(2\Omega t+iB)- \frac{1}{c^{2}}\sinh(2\Omega t+iB)}
+\end{align}$$
+If we take $t\rightarrow \infty$, then:
+$$\begin{align}
+I_{s} & \approx I_{c} \frac{\frac{1}{c}\cosh(2\Omega t+iB)- \frac{1}{c}\sinh(2\Omega t+iB )}{ \frac{1}{c^{2}}\cosh(2\Omega t+iB)- \frac{1}{c^{2}}\sinh(2\Omega t+iB) } \\
+ & = cI_{c} \\
+ & = \frac{V}{R}
+\end{align}$$
+This is as if the Josephson is superconductive. 
+
+If $R\rightarrow 0$, we have just shown this at the beginning that there would be a static solution. Observe that:
+$$\frac{\partial \varphi}{\partial t}=c-\sin \varphi$$
+And there are two static solutions if $c<$
 
 
+:
+$$\begin{align}
+\left.\frac{\partial}{\partial \varphi}(c-\sin \varphi)\right|_{\varphi(0)} & = -\cos \varphi(0)
+\end{align}$$
+This is smaller than zero if we take 
 
 
