@@ -264,6 +264,36 @@ I_{s} & = I_{c}\sin\left( \theta_{L}-\theta_{R}+ \frac{2eV}{\hbar}t \right)
 \end{align}$$
 ## (d)
 
+We already have these equations as we derived the AC Josephson effect. We have:
+$$\begin{align}
+\frac{d \varphi}{dt} & = - \frac{4e^{2}}{C\hbar}N \\
+\frac{dN}{dt} & = \frac{2t}{\hbar}\sin \varphi \\
+\implies \frac{d^{2}\varphi}{dt^{2}} & = - \frac{4e^{2}}{C\hbar}\cdot \frac{2t}{\hbar}\sin \varphi= \frac{2eI_{c}}{C\hbar}\sin \varphi
+\end{align}$$
+Under small angle approximation, we have:
+$$\begin{align}
+ & \frac{d^{2}\varphi}{dt^{2}}= \frac{2eI_{c}}{C\hbar}\varphi
+\end{align}$$
+So the oscillation frequency is clearly:
+$$\begin{align}
+\omega & = \sqrt{ - \frac{2eI_{c}}{C\hbar} } \\
+ & = \sqrt{ \frac{2|e|I_{c}}{C\hbar} }
+\end{align}$$
+## (e)
+
+Substitute in the values we obtain:
+$$\begin{align}
+\omega & \approx 2.31 \times 10^{10}\text{ rad/s}
+\end{align}$$
+Then:
+$$\begin{align}
+T & \sim \frac{\hbar \omega}{k_{B}} \\
+ & \approx 177\text{ mK}
+\end{align}$$
+So to observe an oscillating current, we must cool down the system with  a dilution fridge. 
+
+
+
 
 
 
