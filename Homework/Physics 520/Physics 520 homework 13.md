@@ -238,13 +238,4 @@ This is as if the Josephson is superconductive.
 
 If $R\rightarrow 0$, we have just shown this at the beginning that there would be a static solution. Observe that:
 $$\frac{\partial \varphi}{\partial t}=c-\sin \varphi$$
-And there are two static solutions if $c<$
-
-
-:
-$$\begin{align}
-\left.\frac{\partial}{\partial \varphi}(c-\sin \varphi)\right|_{\varphi(0)} & = -\cos \varphi(0)
-\end{align}$$
-This is smaller than zero if we take 
-
 
