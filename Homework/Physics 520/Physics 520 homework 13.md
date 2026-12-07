@@ -172,23 +172,23 @@ It suffices to evaluate the integral:
 $$\begin{align}
 \int \frac{dx}{c- \sin x} & = \int \frac{dx}{c\left( \sin ^{2} \frac{x}{2}+ \cos ^{2} \frac{x}{2} \right)-2 \sin \frac{x}{2}\cos \frac{x}{2}} \\
  & = \int \frac{\sec ^{2} \frac{x}{2} dx}{c\left( 1+ \tan ^{2} \frac{x}{2} \right)-2\tan \frac{x}{2} } \\
- & = \int \frac{d \left( \tan  \frac{x}{2} \right)}{c\left( 1+\tan ^{2} \frac{x}{2} \right)-2 \tan \frac{x}{2}},\ c>1
+ & = 2\int \frac{d \left( \tan  \frac{x}{2} \right)}{c\left( 1+\tan ^{2} \frac{x}{2} \right)-2 \tan \frac{x}{2}},\ c>1
 \end{align}$$
 Let $u= \tan \frac{x}{2}- \frac{1}{c}$, then:
 $$\begin{align}
-\int \frac{dx}{c-\sin x} & = \frac{1}{c} \int \frac{du}{u^{2}+\left( 1- \frac{1}{c^{2}} \right)} \\
- & = \frac{1}{\sqrt{ c^{2}-1 }}\arctan\left(  \frac{u}{\sqrt{ 1- \frac{1}{c^{2}} }} \right)
+\int \frac{dx}{c-\sin x} & = \frac{2}{c} \int \frac{du}{u^{2}+\left( 1- \frac{1}{c^{2}} \right)} \\
+ & = \frac{2}{\sqrt{ c^{2}-1 }}\arctan\left(  \frac{u}{\sqrt{ 1- \frac{1}{c^{2}} }} \right)
 \end{align}$$
 Then:
 $$\begin{align}
- & \int \frac{d\varphi}{V-I_{c}R\sin \varphi}   =  \frac{1}{\sqrt{ c^{2}-1 }}\arctan\left(  \frac{\tan \frac{\varphi}{2}- \frac{1}{c}}{\sqrt{ 1- \frac{1}{c^{2}} }} \right)= \frac{2e I_{c}R}{\hbar}t+B \\
-\implies & \sqrt{ 1- \frac{1}{c^{2}} }\tan\left( \sqrt{ c^{2}-1 }  \frac{2e I_{c}R}{\hbar}t+B \right)+ \frac{1}{c}= \tan \frac{\varphi }{2}
+ & \int \frac{d\varphi}{V-I_{c}R\sin \varphi}   =  \frac{2}{\sqrt{ c^{2}-1 }}\arctan\left(  \frac{\tan \frac{\varphi}{2}- \frac{1}{c}}{\sqrt{ 1- \frac{1}{c^{2}} }} \right)= \frac{2e I_{c}R}{\hbar}t+B \\
+\implies & \sqrt{ 1- \frac{1}{c^{2}} }\tan\left( \sqrt{ c^{2}-1 }  \frac{e I_{c}R}{\hbar}t+\frac{B}{2} \right)+ \frac{1}{c}= \tan \frac{\varphi }{2}
 \end{align}$$
 Next we compute:
 $$\begin{align}
 I_{c}\sin \varphi & = I_{c}\frac{2\tan \frac{\varphi}{2}}{1+ \tan ^{2} \frac{\varphi}{2}} 
 \end{align}$$
-Let $\psi=\sqrt{ c^{2}-1 } \frac{2e I_{c}R}{\hbar}t+B$. Then we have:
+Let $\psi=\sqrt{ c^{2}-1 } \frac{e I_{c}R}{\hbar}t+\frac{B}{2}$. Then we have:
 $$\begin{align}
 2 \tan \frac{\varphi}{2} & = 2 \sqrt{ 1- \frac{1}{c^{2}} }\tan \psi+ \frac{1}{c} \\
  & = \frac{\frac{1}{c}\cos \psi+ 2 \sqrt{ 1- \frac{1}{c^{2}} }\sin \psi}{\cos \psi}
@@ -218,24 +218,53 @@ $$\begin{align}
 \sin(2\psi) & = \sin(2i\Omega t+B) \\
  & = i \sinh(2\Omega t+iB)
 \end{align}$$
-And we also have:
-$$\begin{align}
-\sqrt{ 1- \frac{1}{c^{2}} } & = \frac{1}{c}\sqrt{ c^{2}-1 } \\
- & = \frac{i}{c}\sqrt{ 1-c^{2} } \\
- & \approx \frac{i}{c}
-\end{align}$$
 Then:
 $$\begin{align}
 I_{s} & = I_{c} \frac{ \frac{1}{c}(1+\cosh(2\Omega t+iB))- \frac{1}{c}\sinh(2\Omega t+iB) }{1+ \frac{1}{c^{2}}\cosh(2\Omega t+iB)- \frac{1}{c^{2}}\sinh(2\Omega t+iB)}
 \end{align}$$
-If we take $t\rightarrow \infty$, then:
+Let $x= 2\Omega t+iB$. Then the numerator is:
 $$\begin{align}
-I_{s} & \approx I_{c} \frac{\frac{1}{c}\cosh(2\Omega t+iB)- \frac{1}{c}\sinh(2\Omega t+iB )}{ \frac{1}{c^{2}}\cosh(2\Omega t+iB)- \frac{1}{c^{2}}\sinh(2\Omega t+iB) } \\
+\frac{1}{c}+\left(  \frac{1}{2c}+ \frac{i}{2}\sqrt{ 1- \frac{1}{c^{2}} } \right)e^{x}+\left(  \frac{1}{2c}- \frac{i}{2}\sqrt{ 1- \frac{1}{c^{2}} } \right)e^{-x}
+\end{align}$$
+Then the denominator is:
+$$\begin{align}
+1+\left(  \frac{1}{2c^{2}}+ \frac{i}{2c}\sqrt{ 1- \frac{1}{c^{2}} } \right)e^{x}+\left(  \frac{1}{2c^{2}}- \frac{i}{2c}\sqrt{ 1- \frac{1}{c^{2}} } \right)e^{-x}
+\end{align}$$
+If we take $t\rightarrow \infty$, which means $x\rightarrow \infty$, then we have:
+$$\begin{align}
+I_{s} & \approx I_{c}\frac{\frac{1}{c}+\left(  \frac{1}{2c}+ \frac{i}{2}\sqrt{ 1- \frac{1}{c^{2}} } \right)e^{x} }{1+\left(  \frac{1}{2c^{2}}+ \frac{i}{2c}\sqrt{ 1- \frac{1}{c^{2}} } \right)e^{x} } \\
+ &   \approx I_{c}\frac{\left( \frac{1}{2c}+ \frac{i}{2}\sqrt{ 1- \frac{1}{c^{2}} } \right)e^{x}}{\left( \frac{1}{2c^{2}}+ \frac{i}{2c}\sqrt{ 1- \frac{1}{c^{2}} } \right)e^{x}} \\
  & = cI_{c} \\
  & = \frac{V}{R}
 \end{align}$$
 This is as if the Josephson is superconductive. 
 
-If $R\rightarrow 0$, we have just shown this at the beginning that there would be a static solution. Observe that:
-$$\frac{\partial \varphi}{\partial t}=c-\sin \varphi$$
+Next, if we take $R\rightarrow 0$, we have $c= \frac{V}{I_{c}R}\rightarrow \infty$. So:
+$$\begin{align}
+I_{s} & = I_{c}  \frac{\frac{1}{c}(1+ \cos 2 \psi)+ \sqrt{ 1- \frac{1}{c^{2}} }\sin 2\psi}{1 + \frac{1}{c^{2}} \cos 2\psi+ \frac{1}{c}\sqrt{ 1- \frac{1}{c^{2}} }\sin 2\psi} \\
+ &  \approx I_{c} \frac{\sin 2\psi}{1} \\
+ & = I_{c}\sin 2\psi
+\end{align}$$
+We know that:
+$$\begin{align}
+2 \psi & = \sqrt{ c^{2}-1 } \frac{2eI_{c}R}{\hbar}t+B  \\
+ & \approx c \frac{2eI_{c}R}{\hbar}t+B \\
+ & = \frac{2eV}{\hbar}t+B
+\end{align}$$
+And the condition to determine $B$ is:
+$$\begin{align}
+  & \sqrt{ 1- \frac{1}{c^{2}} }\tan\left( \sqrt{ c^{2}-1 }  \frac{e I_{c}R}{\hbar}t+\frac{B}{2} \right)+ \frac{1}{c}= \tan \frac{\varphi }{2} \\
+\implies & \tan \left( c \frac{eI_{c}R}{\hbar}t+\frac{B}{2} \right)\approx \tan \frac{\varphi}{2} \\
+\implies & \tan \frac{B}{2}= \tan \frac{\varphi(0)}{2} \\
+\implies & B= \varphi(0)=\theta_{L}-\theta_{R}
+\end{align}$$
+So we restore the AC Josephson effect:
+$$\begin{align}
+I_{s} & = I_{c}\sin\left( \theta_{L}-\theta_{R}+ \frac{2eV}{\hbar}t \right)
+\end{align}$$
+## (d)
+
+
+
+
 
