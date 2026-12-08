@@ -112,9 +112,9 @@ H_{\text{EM}} & = \frac{Q^{2}}{2C} \\
  & = \frac{(2e)^{2}}{2C}\left(   \frac{N_{L}-N_{R}}{2}  \right)^{2} \\
  & = \frac{e^{2}}{2C}(N_{L}-N_{R})^{2}
 \end{align}$$
-Here $N$ is the number of Cooper pairs. Note that each pair carries charge of $-2e$. Then the hamiltonian is:
+Here $N$ is the number of Cooper pairs transferred from $R$ to $L$, and we take $e > 0$ as the elementary charge magnitude so that each Cooper pair carries charge $-2e$ (giving $Q = -2eN$). Then the hamiltonian is:
 $$\begin{align}
-H & = -2t\cos(\theta_{L}-\theta_{R})+ \frac{e^{2}}{8C}(N_{L}-N_{R})^{2} \\
+H & = -2t\cos(\theta_{L}-\theta_{R})+ \frac{e^{2}}{2C}(N_{L}-N_{R})^{2} \\
  & = -2t\cos \theta+ \frac{2e^{2}}{C}N^{2}
 \end{align}$$
 where $\theta=\theta_{L}-\theta_{R},\ N= \frac{N_{L}-N_{R}}{2}$. We have:
@@ -130,10 +130,10 @@ i\hbar \frac{dN}{dt} & = [H,N] \\ & = i \frac{\partial H}{\partial \theta} \\
  & = i \frac{\partial}{\partial \theta}\left( -2t\cos \theta+ \frac{2e^{2}}{C}N^{2} \right) \\
  \implies \frac{dN}{dt} & = \frac{2t}{\hbar}\sin \theta
 \end{align}$$
-Then:
+Then the current flowing from $L$ to $R$ is:
 $$\begin{align}
-I_{s} & = -2e \frac{dN}{dt} \\
- & = \frac{-4et}{\hbar}\sin \theta \\
+I_{s} & = -\frac{dQ}{dt} = 2e \frac{dN}{dt} \\
+ & = \frac{4et}{\hbar}\sin \theta \\
  & = I_{c}\sin \theta
 \end{align}$$
 We derived the DC Josephson effect. Next, we compute:
@@ -161,9 +161,7 @@ Let $\varphi= \theta_{L}-\theta_{R}+ \frac{2eV_{J}}{\hbar }t$ be the phase of th
 $$\begin{align}
 V & = I_{c}R\sin \varphi+ \frac{\hbar}{2e} \frac{\partial \varphi}{\partial t} 
 \end{align}$$
-If $\frac{V}{I_{c}R}\leq 1$, then there is a trivial solution:
-$$\varphi=\varphi(0)= \theta_{L}-\theta_{R}$$
-By uniqueness, this is the only solution. If $\frac{V}{I_{c}R}> 1$, we solve:
+We solve:
 $$\begin{align}
  &  \frac{d\varphi}{V-I_{c}R \sin \varphi}= \frac{2e}{\hbar} dt \\
 \implies &  \int \frac{d\varphi}{V-I_{c}R \sin \varphi}= \frac{2e}{\hbar}t
@@ -268,16 +266,15 @@ We already have these equations as we derived the AC Josephson effect. We have:
 $$\begin{align}
 \frac{d \varphi}{dt} & = - \frac{4e^{2}}{C\hbar}N \\
 \frac{dN}{dt} & = \frac{2t}{\hbar}\sin \varphi \\
-\implies \frac{d^{2}\varphi}{dt^{2}} & = - \frac{4e^{2}}{C\hbar}\cdot \frac{2t}{\hbar}\sin \varphi= \frac{2eI_{c}}{C\hbar}\sin \varphi
+\implies \frac{d^{2}\varphi}{dt^{2}} & = - \frac{4e^{2}}{C\hbar}\cdot \frac{2t}{\hbar}\sin \varphi= -\frac{2eI_{c}}{C\hbar}\sin \varphi
 \end{align}$$
 Under small angle approximation, we have:
 $$\begin{align}
- & \frac{d^{2}\varphi}{dt^{2}}= \frac{2eI_{c}}{C\hbar}\varphi
+ & \frac{d^{2}\varphi}{dt^{2}}= -\frac{2eI_{c}}{C\hbar}\varphi
 \end{align}$$
 So the oscillation frequency is clearly:
 $$\begin{align}
-\omega & = \sqrt{ - \frac{2eI_{c}}{C\hbar} } \\
- & = \sqrt{ \frac{2|e|I_{c}}{C\hbar} }
+\omega & = \sqrt{ \frac{2eI_{c}}{C\hbar} }
 \end{align}$$
 ## (e)
 
@@ -290,7 +287,9 @@ $$\begin{align}
 T & \sim \frac{\hbar \omega}{k_{B}} \\
  & \approx 177\text{ mK}
 \end{align}$$
-So to observe an oscillating current, we must cool down the system with  a dilution fridge. 
+So to suppress the oscillating current, so that we can maintain a fixed cubit, we must cool down the system with  a dilution fridge to a temperature much lower than $177\text{ mK}$. 
+
+
 
 
 

@@ -267,8 +267,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "46a80f8c4abe6250",
@@ -365,6 +364,7 @@
   "active": "6061c91d2987611b",
   "lastOpenFiles": [
     "Homework/Physics 520/Physics 520 homework 13.md",
+    "Notes/申请.md",
     "Notes/对称因子.md",
     "Notes/Feynman传播子.md",
     "ANTIGRAVITY.md",
@@ -375,7 +375,6 @@
     "Notes/Feynman图.md",
     "Notes/超流序参量.md",
     "Notes/BCS理论.md",
-    "Notes/申请.md",
     "Pictures/Pasted image 20261204122828.png",
     "Pictures/Pasted image 20261204122657.png",
     "Pictures/Pasted image 20261204122639.png",
