@@ -58,4 +58,49 @@ $$\begin{align}
 So $D^{-1}_{F\mu \nu} p^{\nu}=0$. 
 ## (e)
 
+We differentiate:
+$$\begin{align}
+\frac{\partial\mathcal{L}}{\partial(\partial_{\rho}A_{\sigma})} & = F^{\sigma \rho}- \frac{1}{\xi} \frac{\partial(\partial_{\mu}A^{\nu})}{\partial(\partial_{\rho}A_{\sigma})} \\
+ & = F^{\sigma \rho}- \frac{1}{\xi}\partial_{\mu}A^{\mu}g^{\rho \sigma}
+\end{align}$$
+Then the equation of motion becomes:
+$$\begin{align}
+ & \partial_{\rho}\left( F^{\sigma \rho}- \frac{1}{\xi}\partial_{\mu}A^{\mu}g^{\rho \sigma} \right)- J^{\sigma}=0 \\
+\implies & \partial_{\rho}\left( F_{\sigma}{}^{\rho}- \frac{1}{\xi}\partial_{\mu}A^{\mu}\delta^{\rho}_{\sigma} \right)=J_{\sigma}
+\end{align}$$
+The left hand side is simply:
+$$\begin{align}
+\partial_{\rho}\left( g_{\sigma \nu}(\partial^{\nu}A^{\rho}-\partial^{\rho}A^{\nu})- \frac{1}{\xi}\partial_{\mu}A^{\mu}\delta^{\rho}_{\sigma} \right) & =  \partial_{\rho}(g_{\sigma \nu}\partial^{\nu}\delta^{\rho}_{\alpha}- g_{\sigma \nu}\partial^{\rho}\delta^{\nu}_{\alpha})A^{\alpha} - \frac{1}{\xi} \partial_{\sigma}\partial_{\mu}\delta^{\mu}_{\alpha}A^{\alpha} \\
+ & = \partial_{\alpha}(g_{\sigma \nu}\partial^{\nu})A^{\alpha}- g_{\sigma \nu}\partial^{2}\delta^{\nu}_{\alpha}A^{\alpha}- \frac{1}{\xi}\partial_{\sigma}\partial_{\alpha}A^{\alpha} \\
+ & = \left( \partial_{\alpha}\partial_{\sigma}- g_{\sigma \alpha}\partial^{2}- \frac{1}{\xi}\partial_{\sigma}\partial_{\alpha} \right) A^{\alpha} \\
+ & = \left[ \left(  1- \frac{1}{\xi} \right) \partial_{\sigma}\partial_{\alpha}-g_{\sigma \alpha}\partial^{2} \right] A^{\alpha }
+\end{align}$$
+So:
+$$\begin{align}
+(\partial^{2})_{\mu \nu} & = \left( 1- \frac{1}{\xi} \right)\partial_{\mu}\partial_{\nu}-g_{\mu \nu}\partial^{2}
+\end{align}$$
+## (f)
+
+Obviously, we just need to replace the factor in front of the $p_{\mu}p_{\nu}$ to $1\leadsto 1- \frac{1}{\xi}$. So the equation is:
+$$\begin{align}
+\left[ \left( 1- \frac{1}{\xi} \right)p_{\mu}p_{\nu}-p^{2} g_{\mu \nu}\right]\tilde{D}^{\nu \lambda}_{F}=-i\delta^{\lambda}_{\mu}
+\end{align}$$
+So clearly, the inverse is:
+$$\begin{align}
+\tilde{D}^{-1}_{F\mu \nu} & = i\left( 1- \frac{1}{\xi} \right)p_{\mu }p_{\nu}-ip^{2}g_{\mu \nu}
+\end{align}$$
+## (g)
+
+We observe that:
+$$\begin{align}
+ & p_{\mu}p_{\nu}p^{\mu}p^{\nu}=p^{4} \\
+\implies &  (p_{\mu}p_{\nu})^{-1}= \frac{p^{\mu}p^{\nu}}{p^{4}}
+\end{align}$$
+Clearly $(g_{\mu \nu})^{-1}=g^{\mu \nu}$. So:
+$$\begin{align}
+\tilde{D}_{F}^{\mu \nu} & = \frac{1}{i\left( 1- \frac{1}{\xi} \right)} \frac{p^{\mu}p^{\nu}}{p^{4}}- \frac{1}{ip^{2}}g^{\mu \nu} \\
+ & = \frac{1}{ip^{2}}\left(  \frac{\xi}{\xi-1}  \frac{p^{\mu}p^{\nu}}{p^{2}}- g^{\mu \nu} \right)
+\end{align}$$
+# Problem 2
+## (a)
 
