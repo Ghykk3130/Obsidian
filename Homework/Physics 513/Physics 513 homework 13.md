@@ -118,3 +118,10 @@ Obviously, we can only have the t. Let the incoming momenta be $p,k$ and the out
 $$\begin{align}
 i\mathcal{M} & = (-ie)^{2} \bar{u}(p^{'})\gamma^{\mu}u(p) \frac{-ig_{\mu \nu}}{t} \bar{u}(k^{'})\gamma^{\nu}u(k)
 \end{align}$$
+We compute:
+$$\begin{align}
+\frac{1}{4}\sum_{\text{spins}} |\mathcal{M} |^{2} & = \frac{e^{4}}{4t^{2}}g_{\mu \nu}g_{\rho \sigma}\sum_{\text{spins}}\bar{u}^{s}\gamma^{\mu} u ^{s ^{'}} \bar{u}^{r}\gamma^{\nu}u^{r ^{'}} \bar{u}^{s ^{'}}\gamma^{\rho}u^{s} \bar{u}^{r ^{'}} \gamma^{\sigma}u^{r} \\
+ & =  \frac{e^{4}}{4t^{2}}g_{\mu \nu}g_{\rho \sigma} \sum (\bar{u}^{s})_{a}(\gamma^{\mu})_{ab}(u^{s ^{'}})_{b} (\bar{u}^{r})_{c}(\gamma^{\nu})_{cd} (u^{r ^{'}})_{d}(\bar{u}^{s ^{'}})_{e} (\gamma^{\rho})_{ef}(u^{s})_{f}(\bar{u}^{r ^{'}})_{g}(\gamma^{\sigma}_{gh})(u^{r})_{h} \\
+ & = \frac{e^{4}}{4t^{2}}g_{\mu \nu}g_{\rho \sigma} \text{Tr}(\gamma^{\mu}(\rlap{/}p^{'}+m_{e})\gamma^{\rho}(\rlap{/}p+m_{e}))\text{Tr}(\gamma^{\nu}(\rlap{/}k^{'}+m_{\mu})\gamma^{\sigma}(\rlap{/}k+m_{\mu})) \\
+ 
+\end{align}$$
