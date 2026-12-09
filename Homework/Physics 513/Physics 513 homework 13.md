@@ -112,3 +112,9 @@ $$\begin{align}
 # Problem 2
 ## (a)
 
+The interaction term is $\bar{\psi}_{e} \gamma^{\nu}\psi_{e}A_{\mu}+ \bar{\psi}_{\mu}\gamma^{\nu}\psi_{\mu}A_{\mu}$. Then in the lowest order, we need to consider an electron vertex and a muon vertex. It's not possible that there are two electron vertices or two muon vertices, because we require the incoming and outgoing particles to be one electron and one muon.
+
+Obviously, we can only have the t. Let the incoming momenta be $p,k$ and the outgoing momenta be $p^{'},k^{'}$, for $e^{-},\mu^{-}$. Then:
+$$\begin{align}
+i\mathcal{M} & = (-ie)^{2} \bar{u}(p^{'})\gamma^{\mu}u(p) \frac{-ig_{\mu \nu}}{t} \bar{u}(k^{'})\gamma^{\nu}u(k)
+\end{align}$$
