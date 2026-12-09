@@ -112,7 +112,7 @@ $$\begin{align}
 # Problem 2
 ## (a)
 
-The interaction term is $\bar{\psi}_{e} \gamma^{\nu}\psi_{e}A_{\mu}+ \bar{\psi}_{\mu}\gamma^{\nu}\psi_{\mu}A_{\mu}$. Then in the lowest order, we need to consider an electron vertex and a muon vertex. It's not possible that there are two electron vertices or two muon vertices, because we require the incoming and outgoing particles to be one electron and one muon.
+The interaction term is $\bar{\psi}_{e} \gamma^{\nu}\psi_{e}A_{\nu}+ \bar{\psi}_{\mu}\gamma^{\nu}\psi_{\mu}A_{\nu}$. Then in the lowest order, we need to consider an electron vertex and a muon vertex. It's not possible that there are two electron vertices or two muon vertices, because we require the incoming and outgoing particles to be one electron and one muon.
 
 Obviously, we can only have the t. Let the incoming momenta be $p,k$ and the outgoing momenta be $p^{'},k^{'}$, for $e^{-},\mu^{-}$. Then:
 $$\begin{align}
@@ -141,9 +141,11 @@ $$\begin{align}
 \overline{|\mathcal{M}|^{2}} & = \frac{e^{4}}{4t^{2}} \cdot 16 (p^{'}_{\nu}p_{\sigma}+(m^{2}-p^{'}\cdot p)g_{\rho \sigma}+p^{'}_{\sigma}p_{\nu})(k^{'\nu}k^{\sigma}+(m^{2}-k^{'}\cdot k)g^{\nu \sigma}+k^{'\sigma}k^{\nu}) \\
  & = \frac{e^{4}}{4t^{2}}\cdot{1}6 [(p^{'}\cdot k^{'})(p\cdot k)+(m^{2}-k^{'}\cdot k)p^{'}\cdot p+(p^{'}\cdot k)(p\cdot k^{'})+(m^{2}-p^{'}\cdot p )k^{'}\cdot k+(m^{2}-p^{'}\cdot p)(m^{2}-k^{'}\cdot k)4 \\
  & +(m^{2}-p^{'}\cdot p)k^{'}\cdot k+(p^{'}\cdot k)(k^{'}\cdot p)+(m^{2}-k^{'}\cdot k)p^{'}\cdot p+(p^{'}\cdot k^{'})(p\cdot k)] \\
- & = \frac{e^{4}}{4t^{2}}\cdot 16[ 2(p^{'}\cdot k^{'})(p\cdot k)-2(m^{2}-k^{'}\cdot k)p^{'}\cdot p+2(p^{'}\cdot k)(k^{'}\cdot p)-2(m^{2}-p^{'}\cdot p)k^{'}\cdot k+4m^{4}+4(p^{'}\cdot p)(k^{'}\cdot k)] \\
- & = \frac{e^{4}}{4t^{2}}\cdot 16 [ 2(p^{'}\cdot k^{'})(p\cdot k)-2m^{2}p^{'}\cdot p-2m^{2}k^{'}\cdot k+2(p^{'}\cdot k)(k^{'}\cdot p)+8(p^{'}\cdot p)(k^{'}\cdot k)+4m^{4}] \\
- & = \frac{8e^{4}}{t^{2}}[(p^{'}\cdot k^{'})(p\cdot k)+(p^{'}\cdot k)(k^{'}\cdot p)-2m^{2}p^{'}\cdot p-2m^{2}k^{'}\cdot k+4(p^{'}\cdot p)(k^{'}\cdot k)+2m^{4}] \\
- & = \frac{8e^{4}}{t^{2} }[(p^{'}\cdot k^{'})(p\cdot k)+(p^{'}\cdot k)(k^{'}\cdot p)-2m^{2}_{e}p^{'}\cdot p-2m^{2}_{\mu}k^{'}\cdot k+4(p^{'}\cdot p)(k^{'}\cdot k)+2m_{e}^{2}m_{\mu}^{2}]
+ &   =  \frac{e^{4}}{4 t^{2} } \cdot 16 [2(p^{'}\cdot k^{'})(p\cdot k)+2(p^{'}\cdot k)(p\cdot k^{'})+2(m^{2}-k^{'}\cdot k)p^{'}\cdot p+2(m^{2}-p^{'}\cdot p)k^{'}\cdot k+m^{2}(m^{2}-k^{'}\cdot k)4-p^{'}\cdot p(m^{2}-k^{'}\cdot k)4] \\
+ & = \frac{e^{4}}{4t^{2}}\cdot 16[2(p^{'}\cdot k^{'})(p\cdot k)+2(p^{'}\cdot k)(p\cdot k^{'})-2m^{2}p^{'}\cdot p-2m^{2}k^{'}\cdot k+4m^{4}] \\
+ & = \frac{8e^{4}}{t^{2}}[(p^{'}\cdot k^{'})(p\cdot k)+(p^{'}\cdot k)(p\cdot k^{'})-m^{2}p^{'}\cdot p-m^{2}k^{'}\cdot k+2m^{4}] \\
+ & = \frac{8e ^{4}}{t^{2}}[(p^{'}\cdot k^{'})(p\cdot k)+(p^{'}\cdot k)(p\cdot k^{'})-m^{2}_{e}p^{'}\cdot p-m^{2}_{\mu}k^{'}\cdot k+2m^{2}_{e}m^{2}_{\mu}]
 \end{align}$$
 Here in the last step I restore the masses. 
+## (b)
+
