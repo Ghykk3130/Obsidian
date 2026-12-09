@@ -22,4 +22,19 @@ $$\begin{align}
  & \partial_{\rho}F^{\sigma \rho}-J^{\sigma}=0 \\
 \implies & (\partial^{2})_{\mu \nu}A^{\nu}=J_{\mu},\ (\partial^{2})_{\mu \nu}=\partial_{\nu}\partial_{\mu}-\partial^{2}g_{\mu \nu}
 \end{align}$$
+## (b)
+
+We have:
+$$\begin{align}
+F_{\mu \nu} & = \partial_{\mu}A_{\nu}-\partial_{\nu}A_{\mu} \\
+ & \rightarrow \partial_{\mu}(A_{\nu}+ \partial_{\nu}\alpha)-\partial_{\nu}(A_{\mu}+\partial_{\mu}\alpha) \\
+ & = F_{\mu \nu}
+\end{align}$$
+So the EM field is unchanged. Then:
+$$\begin{align}
+S & \rightarrow \int d^{4}x\left( - \frac{1}{4}F_{\mu \nu}F^{\mu \nu}+J_{\mu}(A^{\mu}+\partial^{\mu}\alpha) \right) \\
+ & = \int d^{4}x\left( - \frac{1}{4}F_{\mu \nu}F^{\mu \nu}+J_{\mu}A^{\mu} \right)+ \int d^{4}x \partial^{\mu}(J_{\mu}\alpha)
+\end{align}$$
+Since the second term is just a surface term, and it must vanish, we then conclude that $S$ is unchanged.
+## (c)
 
