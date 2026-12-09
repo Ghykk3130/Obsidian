@@ -91,15 +91,23 @@ $$\begin{align}
 \end{align}$$
 ## (g)
 
-We observe that:
+We have:
 $$\begin{align}
- & p_{\mu}p_{\nu}p^{\mu}p^{\nu}=p^{4} \\
-\implies &  (p_{\mu}p_{\nu})^{-1}= \frac{p^{\mu}p^{\nu}}{p^{4}}
+(\tilde{D}^{-1}_{F})^{\mu}{}_{\nu} & = i\left( 1- \frac{1}{\xi} \right)p^{\mu}p_{\nu}-ip^{2}\delta^{\mu}_{\nu} \\
+ & = i\left( 1-\frac{1}{\xi}  \right)p^{2} \frac{p^{\mu}p_{\nu}}{p^{2}}-ip^{2}\left( \delta^{\mu}_{\nu}- \frac{p^{\mu}p_{\nu}}{p^{2}} \right)- ip^{2} \cdot \frac{p^{\mu}p_{\nu}}{p^{2}} \\
+ & = - \frac{i}{\xi} p^{2} \frac{p^{\mu}p_{\nu}}{p^{2}}-ip^{2}\left( \delta^{\mu}_{\nu}- \frac{p^{\mu}p_{\nu}}{p^{2}} \right)
 \end{align}$$
-Clearly $(g_{\mu \nu})^{-1}=g^{\mu \nu}$. So:
+Observe that:
 $$\begin{align}
-\tilde{D}_{F}^{\mu \nu} & = \frac{1}{i\left( 1- \frac{1}{\xi} \right)} \frac{p^{\mu}p^{\nu}}{p^{4}}- \frac{1}{ip^{2}}g^{\mu \nu} \\
- & = \frac{1}{ip^{2}}\left(  \frac{\xi}{\xi-1}  \frac{p^{\mu}p^{\nu}}{p^{2}}- g^{\mu \nu} \right)
+\frac{p^{\rho}p_{\nu}}{p^{2}} \frac{p^{\nu}p_{\sigma}}{p^{2}} & = \frac{p^{\rho}p_{\sigma}}{p^{2}} \\
+\left( \delta^{\mu}_{\nu}- \frac{p^{\mu}p_{\nu}}{p^{2}} \right)\left( \delta^{\nu}_{\sigma}- \frac{p^{\nu}p_{\sigma}}{p^{2}} \right) & = \delta^{\mu}_{\sigma}- \frac{p^{\mu}p_{\sigma}}{p^{2}}- \frac{p^{\mu}p_{\sigma}}{p^{2}}+ \frac{p^{\mu}p_{\sigma}}{p^{2}} \\
+ & = \delta^{\mu}_{\sigma}- \frac{p^{\mu}p_{\sigma}}{p^{2}} \\
+\frac{p^{\mu}p_{\nu}}{p^{2}}\left( \delta^{\nu}_{\sigma}- \frac{p^{\nu}p_{\sigma}}{p^{2}} \right) & = \frac{p^{\mu}p_{\sigma}}{p^{2}}- \frac{p^{\mu}p_{\sigma }}{p^{2}}=0
+\end{align}$$
+So $\frac{p^{\mu}p_{\nu}}{p^{2}}, \delta^{\mu}_{\nu}- \frac{p^{\mu}p_{\nu}}{p^{2}}$ are projection operators. So:
+$$\begin{align}
+(\tilde{D}_{F})^{\mu}{}_{\nu} & = - \frac{\xi}{ip^{2}} \frac{p^{\mu}p_{\nu}}{p^{2}}- \frac{1}{ip^{2}}\left( \delta^{\mu}_{\nu}- \frac{p^{\mu}p_{\nu}}{p^{2}} \right) \\ & = i(\xi-1) \frac{p^{\mu}p_{\nu}}{p^{4}}+ \frac{i}{p^{2}}\delta^{\mu}_{\nu} \\
+\implies \tilde{D}^{\mu \nu}_{F} & = i(\xi-1) \frac{p^{\mu}p^{\nu}}{p^{4}}+ \frac{i}{p^{2}}g^{\mu \nu}
 \end{align}$$
 # Problem 2
 ## (a)
