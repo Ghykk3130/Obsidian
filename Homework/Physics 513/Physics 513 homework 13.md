@@ -125,3 +125,25 @@ $$\begin{align}
  & = \frac{e^{4}}{4t^{2}}g_{\mu \nu}g_{\rho \sigma} \text{Tr}(\gamma^{\mu}(\rlap{/}p^{'}+m_{e})\gamma^{\rho}(\rlap{/}p+m_{e}))\text{Tr}(\gamma^{\nu}(\rlap{/}k^{'}+m_{\mu})\gamma^{\sigma}(\rlap{/}k+m_{\mu})) \\
  
 \end{align}$$
+We compute:
+$$\begin{align}
+\text{Tr}(\gamma^{\mu}(\rlap{/}p^{'}+m_{e})\gamma^{\rho}(\rlap{/}p+m_{e})) & = \text{Tr}(\gamma^{\mu}\rlap{/}p^{'}\gamma^{\rho}\rlap{/}p)+\text{Tr}(\gamma^{\mu}\gamma^{\rho})m^{2} \\
+ & = p^{'}_{\alpha}p_{\beta}\text{Tr}(\gamma^{\mu}\gamma^{\alpha}\gamma^{\rho}\gamma^{\beta})+m^{2} 4g^{\mu \rho} \\
+ & = 4 p^{'}_{\alpha}p_{\beta}(g^{\mu \alpha}g^{\rho \beta}-g^{\mu \rho}g^{\alpha \beta}+g^{\alpha \rho}g^{\mu \beta})+m^{2}4 g^{\mu \rho} \\
+ & = 4(p^{'\mu}p^{\rho}+(m^{2}-p^{'}\cdot p)g^{\mu \rho}+p^{'\rho}p^{\mu})
+\end{align}$$
+Similarly, we know:
+$$\begin{align}
+\text{Tr}(\gamma^{\nu}(\rlap{/}k^{'}+m_{\mu})\gamma^{\sigma}(\rlap{/}k+m_{\mu})) & = 4(k^{'\nu}k^{\sigma}+(m^{2}-k^{'\cdot }k)g^{\nu \sigma}+k^{'\sigma }k^{\nu})
+\end{align}$$
+Then:
+$$\begin{align}
+\overline{|\mathcal{M}|^{2}} & = \frac{e^{4}}{4t^{2}} \cdot 16 (p^{'}_{\nu}p_{\sigma}+(m^{2}-p^{'}\cdot p)g_{\rho \sigma}+p^{'}_{\sigma}p_{\nu})(k^{'\nu}k^{\sigma}+(m^{2}-k^{'}\cdot k)g^{\nu \sigma}+k^{'\sigma}k^{\nu}) \\
+ & = \frac{e^{4}}{4t^{2}}\cdot{1}6 [(p^{'}\cdot k^{'})(p\cdot k)+(m^{2}-k^{'}\cdot k)p^{'}\cdot p+(p^{'}\cdot k)(p\cdot k^{'})+(m^{2}-p^{'}\cdot p )k^{'}\cdot k+(m^{2}-p^{'}\cdot p)(m^{2}-k^{'}\cdot k)4 \\
+ & +(m^{2}-p^{'}\cdot p)k^{'}\cdot k+(p^{'}\cdot k)(k^{'}\cdot p)+(m^{2}-k^{'}\cdot k)p^{'}\cdot p+(p^{'}\cdot k^{'})(p\cdot k)] \\
+ & = \frac{e^{4}}{4t^{2}}\cdot 16[ 2(p^{'}\cdot k^{'})(p\cdot k)-2(m^{2}-k^{'}\cdot k)p^{'}\cdot p+2(p^{'}\cdot k)(k^{'}\cdot p)-2(m^{2}-p^{'}\cdot p)k^{'}\cdot k+4m^{4}+4(p^{'}\cdot p)(k^{'}\cdot k)] \\
+ & = \frac{e^{4}}{4t^{2}}\cdot 16 [ 2(p^{'}\cdot k^{'})(p\cdot k)-2m^{2}p^{'}\cdot p-2m^{2}k^{'}\cdot k+2(p^{'}\cdot k)(k^{'}\cdot p)+8(p^{'}\cdot p)(k^{'}\cdot k)+4m^{4}] \\
+ & = \frac{8e^{4}}{t^{2}}[(p^{'}\cdot k^{'})(p\cdot k)+(p^{'}\cdot k)(k^{'}\cdot p)-2m^{2}p^{'}\cdot p-2m^{2}k^{'}\cdot k+4(p^{'}\cdot p)(k^{'}\cdot k)+2m^{4}] \\
+ & = \frac{8e^{4}}{t^{2} }[(p^{'}\cdot k^{'})(p\cdot k)+(p^{'}\cdot k)(k^{'}\cdot p)-2m^{2}_{e}p^{'}\cdot p-2m^{2}_{\mu}k^{'}\cdot k+4(p^{'}\cdot p)(k^{'}\cdot k)+2m_{e}^{2}m_{\mu}^{2}]
+\end{align}$$
+Here in the last step I restore the masses. 
