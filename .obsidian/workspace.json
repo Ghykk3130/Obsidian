@@ -266,7 +266,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "QED",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
