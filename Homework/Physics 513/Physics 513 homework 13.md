@@ -228,5 +228,6 @@ Let $p_{1},p_{2}$ be the momenta of the electron and the positron, $k_{1},k_{2}$
 
 Clearly the relative sign is plus. We have:
 $$\begin{align}
-i\mathcal{M} & = (-ie)^{2} 
+i\mathcal{M} & = (-ie)^{2} \epsilon ^{*}_{\mu} \epsilon ^{*}_{\nu} \bar{v}(p_{2}) \gamma^{\nu} \frac{i(\rlap{/}q+m)}{t-m^{2}}\gamma^{\mu}u(p_{1}) + (-ie)^{2} \epsilon ^{*}_{\mu}\epsilon ^{*}_{\nu} \bar{v}(p_{2}) \gamma^{\mu} \frac{i(\rlap{/}q+m)}{u-m^{2}}\gamma^{\nu} u(p_{1}) \\
+ & = (-ie)^{2} \epsilon ^{*}_{\mu}\epsilon ^{*}_{\nu} \bar{v}(p_{2})\left[  \gamma^{\nu} \frac{i((\rlap{/}p_{1}-\rlap{/}k_{1}+m)}{t-m^{2}} \gamma^{\mu} \right]
 \end{align}$$
