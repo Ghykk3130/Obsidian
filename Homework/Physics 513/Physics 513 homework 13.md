@@ -260,5 +260,38 @@ $$\begin{align}
  & = \text{Tr}[\gamma^{\mu}A\gamma^{\nu}(\rlap{/}p_{2}-m)\gamma_{\nu}A\gamma_{\mu}(\rlap{/}p_{1}+m)] \\
  & = \text{Tr}[\gamma^{\mu}A(-2\rlap{/}p_{2}-4m)A \gamma_{\mu}(\rlap{/}p_{1}+m)] \\
  & = \text{Tr}[A(-2\rlap{/}p_{2}-4m)A \gamma_{\mu}(\rlap{/}p_{1}+m)\gamma^{\mu}] \\
- & = \text{Tr}[A(-2\rlap{/}p_{2}-4m)A (-2\rlap{/}p_{1}+4m)]
+ & = \text{Tr}[A(-2\rlap{/}p_{2}-4m)A (-2\rlap{/}p_{1}+4m)] \\
+ & = \frac{4}{(t-m^{2})^{2}}\text{Tr}[(\rlap{/}q+m)(-\rlap{/}p_{2}-2m)(\rlap{/}q+m)(-\rlap{/}p_{1}+2m)]
 \end{align}$$
+Observe that:
+$$\begin{align}
+(\rlap{/}q+m)(-2m)(\rlap{/}q+m) & = (-2m)((\rlap{/}q)^{2}+m^{2}+2m\rlap{/}q) \\
+ & = -2m q^{2}-2m^{3}-4m^{2}\rlap{/}q
+\end{align}$$
+$$\begin{align}
+(\rlap{/}q+m)(-\rlap{/}p_{2})(\rlap{/}q+m) & = (-\rlap{/}q\rlap{/}p_{2}-m\rlap{/}p_{2})(\rlap{/}q+m) \\
+ & = -\rlap{/}q\rlap{/}p_{2}\rlap{/}q-m \rlap{/}q\rlap{/}p_{2}-m\rlap{/}p_{2}\rlap{/}q-m^{2}\rlap{/}p_{2} \\
+ & = -\rlap{/}q\rlap{/}p_{2}\rlap{/}q- 2m q\cdot p_{2}-m^{2}\rlap{/}p_{2}
+\end{align}$$
+We have that:
+$$\begin{align}
+\rlap{/}q\rlap{/}p_{2}\rlap{/}q & = q_{\mu}\gamma^{\mu}(p_{2})_{\nu}\gamma^{\nu}q_{\sigma}\gamma^{\sigma} \\
+ & = q_{\mu}\gamma^{\mu}(p_{2})_{\nu}q_{\sigma}(2g^{\nu \sigma}-\gamma^{\sigma}\gamma^{\nu}) \\
+ & = 2\rlap{/}q p_{2}\cdot q-  q_{\mu}q_{\sigma}\gamma^{\mu}\gamma^{\sigma}(p_{2})_{\nu}\gamma^{\nu} \\
+ & = 2\rlap{/}q p_{2}\cdot q - q^{2} \rlap{/}p_{2}
+\end{align}$$
+So:
+$$\begin{align}
+(\rlap{/}q+m)(-\rlap{/}p_{2})(\rlap{/}q+m) & =-2 p_{2}\cdot q\rlap{/}q-2m q\cdot p_{2}+(q^{2}-m^{2})\rlap{/}p_{2}
+\end{align}$$
+So:
+$$\begin{align}
+(\rlap{/}q+m)(-\rlap{/}p_{2}-2m)(\rlap{/}q+m) & = -2(\rlap{/}q+m)q\cdot p_{2}+(q^{2}-m^{2})\rlap{/}p_{2}-2mq^{2}-2m^{3}-4m^{2}\rlap{/}q \\
+ & = -2(q\cdot p_{2}+2m^{2})\rlap{/}q+(q^{2}-m^{2})\rlap{/}p_{2}-2mq\cdot p_{2}-2mq^{2}-2m^{3}
+\end{align}$$
+So:
+$$\begin{align}
+\text{Tr}[(\rlap{/}q+m)(-\rlap{/}p_{2}-2m)(\rlap{/}q+m)(-\rlap{/}p_{1}+2m)] & = 2(q\cdot p_{2}+2m^{2})\text{Tr}(\rlap{/}q\rlap{/}p_{1})+(m^{2}-q^{2})\text{Tr}(\rlap{/}p_{2}\rlap{/}p_{2}) +(-2mq\cdot p_{2}-2mq^{2}-2m^{3})(2m)4 \\
+ & = 8(q\cdot p_{2}+2m^{2})q\cdot p_{1}+4(m^{2}-q^{2})p_{2}\cdot p_{1}-16m^{2}(q\cdot p_{2}+q^{2}+m^{2})
+\end{align}$$
+
