@@ -236,7 +236,8 @@ i\mathcal{M} & = (-ie)^{2} \epsilon ^{*}_{\mu} \epsilon ^{*}_{\nu} \bar{v}(p_{2}
 In the derivation above, we suppress the polarizations. Now we add back the polarizations and rewrite. We first write:
 $$\begin{align}
 \mathcal{M} & = (\epsilon_{\mu}^{r})^{*}(\epsilon_{\nu}^{s})^{*} \mathcal{M}^{\mu \nu}
-\end{align}$$where $r,s$ are the polarizations of the outgoing photons respectively. Now we compute:
+\end{align}$$
+where $r,s$ are the polarizations of the outgoing photons respectively. Now we compute:
 $$\begin{align}
 \overline{|\mathcal{M}|^{2}} & =  \frac{1}{4} \sum_{\text{polarizations}} \sum_{\text{spins}}[\epsilon^{r}_{\mu}\epsilon^{s}_{\nu}(\mathcal{M}^{\mu \nu})^{*}][(\epsilon^{r}_{\rho})^{*}( \epsilon^{s}_{\sigma})^{*}\mathcal{M}^{\rho \sigma}] \\
  & = \frac{1}{4}\sum_{\text{polarizations}} \epsilon^{r}_{\mu}(\epsilon^{r}_{\rho})^{*} \epsilon^{s}_{\nu}(\epsilon^{s}_{\sigma})^{*} \sum_{\text{spins}} (\mathcal{M}^{\mu \nu})^{*} \mathcal{M}^{\rho \sigma} \\
@@ -345,6 +346,117 @@ $$\begin{align}
 \end{align}$$
 For the interference terms, it suffices to compute:
 $$\begin{align}
-\sum_{\text{spins}} \bar{u}^{r}\gamma^{\mu}A \gamma^{\nu}v^{s}\bar{v}^{s}\gamma_{\mu}B\gamma_{\nu}u^{r} & = \text{Tr}[\gamma^{\mu}A\gamma^{\nu}(\rlap{/}p_{2}-m)\gamma_{\mu}B\gamma_{\nu}(\rlap{/}p_{1}+m)]
+\sum_{\text{spins}} \bar{u}^{r}\gamma^{\mu}A \gamma^{\nu}v^{s}\bar{v}^{s}\gamma_{\mu}B\gamma_{\nu}u^{r} & = \text{Tr}[\gamma^{\mu}A\gamma^{\nu}(\rlap{/}p_{2}-m)\gamma_{\mu}B\gamma_{\nu}(\rlap{/}p_{1}+m)] \\
+ & = \frac{1}{(t-m^{2})(u-m^{2})}\text{Tr}[\gamma^{\mu}(\rlap{/}q_{A}+m)\gamma^{\nu}(\rlap{/}p_{2}-m)\gamma_{\mu}(\rlap{/}q_{B}+m)\gamma_{\nu}(\rlap{/}p_{1}+m)]
+\end{align}$$
+Observe that:
+$$\begin{align}
+\gamma^{\mu}(\rlap{/}q_{A}+m)\gamma^{\nu}(\rlap{/}p_{2}-m)\gamma_{\mu} & = \gamma^{\mu}\rlap{/}q_{A}\gamma^{\nu}\rlap{/}p_{2}\gamma_{\mu}+m\gamma^{\mu}\gamma^{\nu}\rlap{/}p_{2}\gamma_{\mu}-m\gamma^{\mu}\rlap{/}q_{A}\gamma^{\nu}\gamma_{\mu}-m^{2}\gamma^{\mu}\gamma^{\nu}\gamma_{\mu} \\
+ & = -2\rlap{/}p_{2}\gamma^{\nu}\rlap{/}q_{A}+2m^{2}\gamma^{\nu}+4m(p_{2}^{\nu}-q_{A}^{\nu})
+\end{align}$$
+So we first evaluate:
+$$\begin{align}
+\text{Tr}[(-2\rlap{/}p_{2}\gamma^{\nu}\rlap{/}q_{A})(\rlap{/}q_{B}+m)\gamma_{\nu}(\rlap{/}p_{1}+m)] & = -2\text{Tr}(\rlap{/}p_{2}\gamma^{\nu}\rlap{/}q_{A}\rlap{/}q_{B}\gamma_{\nu}\rlap{/}p_{1})-2m^{2}\text{Tr}(\rlap{/}p_{2}\gamma^{\nu}\rlap{/}q_{A}\gamma_{\nu}) \\
+ & = -8\text{Tr}(q_{A}\cdot q_{B}\rlap{/}p_{1}\rlap{/}p_{2})+4m^{2}\text{Tr}(\rlap{/}p_{2}\rlap{/}q_{A}) \\
+ & = -32(q_{A}\cdot q_{B})(p_{1}\cdot p_{2})+16m^{2} p_{2}\cdot q_{A}
 \end{align}$$
 
+Then we evaluate:
+$$\begin{align}
+\text{Tr}[2m^{2}\gamma^{\nu}(\rlap{/}q_{B}+m)\gamma_{\nu}(\rlap{/}p_{1}+m)] & = 2m^{2}\text{Tr}[(-2\rlap{/}q_{B}+4m)(\rlap{/}p_{1}+m)] \\
+ & = 4m^{2}[\text{Tr}(-\rlap{/}q_{B}\rlap{/}p_{1})+\text{Tr}(2m^{2})] \\
+ & = 16 m^{2}(-p_{1}\cdot q_{B}+2m^{2})
+\end{align}$$
+Then we evaluate:
+$$\begin{align}
+\text{Tr}[4m(p_{2}^{\nu}-q_{A}^{\nu})(\rlap{/}q_{B}+m)\gamma_{\nu}(\rlap{/}p_{1}+m)] & = 4m(p_{2}^{\nu}-q_{A}^{\nu})[Tr(\rlap{/}q_{B}\gamma_{\nu}m)+\text{Tr}(m\gamma_{\nu}\rlap{/}p_{1})] \\
+ & = 16m^{2}(p_{2}^{\nu}-q_{A}^{\nu})(q_{B\nu}+p_{1\nu}) \\
+ & = 16 m^{2} (p_{2}-q_{A})\cdot(p_{1}+q_{B})
+\end{align}$$
+To simplify, we compute:
+$$\begin{align}
+q_{A}\cdot q_{B} & = (p_{1}-k_{1})\cdot(p_{1}-k_{2}) \\
+ & = m^{2}-k_{2}\cdot p_{1}-k_{1}\cdot p_{1}+k_{1}\cdot k_{2} \\
+ & = m^{2}-k_{1}\cdot p_{1}-k_{1}\cdot p_{1}+k_{1}\cdot(p_{1}+p_{2}-k_{1}) \\
+ & = m^{2}-k_{2}\cdot p_{1}+k_{1}\cdot p_{2} \\
+ & = m^{2}-k_{2}\cdot p_{1}+k_{2}\cdot p_{1} \\
+ & = m^{2}
+\end{align}$$
+$$\begin{align}
+p_{1}\cdot p_{2} & = p_{1}\cdot(k_{1}+k_{2}-p_{1}) \\
+ & = p_{1}\cdot k_{1}+p_{1}\cdot k_{2}-m^{2}
+\end{align}$$
+$$\begin{align}
+p_{2}\cdot q_{A} & = p_{2}\cdot(p_{1}-k_{1}) \\
+ & = p_{1}\cdot p_{2}-k_{1}\cdot p_{2} \\
+ & = p_{1}\cdot k_{1}+p_{1}\cdot k_{2}-m^{2}-p_{1}\cdot k_{2} \\
+ & = p_{1}\cdot k_{1}-m^{2}
+\end{align}$$
+$$\begin{align}
+p_{1}\cdot q_{B} & = p_{1}\cdot(p_{1}-k_{2}) \\
+ & = m^{2}-p_{1}\cdot k_{2}
+\end{align}$$
+$$\begin{align}
+(p_{2}-q_{A})\cdot(p_{1}+q_{B}) & = p_{1}\cdot p_{2}+p_{2}\cdot q_{B}- p_{1}\cdot q_{A}-q_{A}\cdot q_{B} \\
+ & = p_{1}\cdot k_{1}+p_{1}\cdot k_{2}-m^{2}+p_{2}\cdot(p_{1}-k_{2})-p_{1}\cdot(p_{1}-k_{1})-m^{2} \\
+ & = 2p_{1}\cdot k_{1}+2p_{1}\cdot k_{2}-2m^{2}-p_{2}\cdot k_{2}-m^{2}+p_{1}\cdot k_{1}-m^{2} \\
+ & = 3p_{1}\cdot k_{1}+2p_{1}\cdot k_{2}-4m^{2}-k_{1}\cdot k_{2}+p_{1}\cdot k_{2} \\
+ & = 3p_{1}\cdot k_{1}+2p_{1}\cdot k_{2}-4m^{2}-k_{1}\cdot(p_{1}+p_{2}-k_{1})+p_{1}\cdot k_{2} \\
+ & = 2p_{1}\cdot k_{1}+2p_{1}\cdot k_{2}-4m^{2}
+\end{align}$$
+So:
+$$\begin{align}
+\text{Tr}[(-2\rlap{/}p_{2}\gamma^{\nu}\rlap{/}q_{A})(\rlap{/}q_{B}+m)\gamma_{\nu}(\rlap{/}p_{1}+m)] & = 16m^{2}(-p_{1}\cdot k_{1}-2p_{1}\cdot k_{2}+m^{2})
+\end{align}$$
+$$\begin{align}
+\text{Tr}[2m^{2}\gamma^{\nu}(\rlap{/}q_{B}+m)\gamma_{\nu}(\rlap{/}p_{1}+m)] & = 16m^{2}(p_{1}\cdot k_{2}+m^{2})
+\end{align}$$
+$$\begin{align}
+\text{Tr}[4m(p_{2}^{\nu}-q_{A}^{\nu})(\rlap{/}q_{B}+m)\gamma_{\nu}(\rlap{/}p_{1}+m)]  & = 32m^{2}(p_{1}\cdot k_{1}+p_{1}\cdot k_{2}-2m^{2})
+\end{align}$$
+So:
+$$\begin{align}
+\text{Tr}[\gamma^{\mu}(\rlap{/}q_{A}+m)\gamma^{\nu}(\rlap{/}p_{2}-m)\gamma_{\mu}(\rlap{/}q_{B}+m)\gamma_{\nu}(\rlap{/}p_{1}+m)] & = 16m^{2}(p_{1}\cdot k_{1}+p_{1}\cdot k_{2}-2m^{2})
+\end{align}$$
+Next it is easy to find $u-m^{2}=(p_{1}-k_{2})^{2}-m^{2}=m^{2}-2p_{1}\cdot k_{2}-m^{2}=-2p_{1}\cdot k_{2}$. So:
+$$\begin{align}
+\sum_{\text{spins}} \bar{u}^{r}\gamma^{\mu}A \gamma^{\nu}v^{s}\bar{v}^{s}\gamma_{\mu}B\gamma_{\nu}u^{r}  & = \frac{4m^{2}}{(p_{1}\cdot k_{1})(p_{1}\cdot k_{2})}(p_{1}\cdot k_{1}+p_{1}\cdot k_{2}-2m^{2}) \\
+ & = 4m^{2}\left[  \frac{1}{p_{1}\cdot k_{2}}+ \frac{1}{p_{1}\cdot k_{1}} - \frac{2m^{2}}{(p_{1}\cdot k_{1})(p_{1}\cdot k_{2})} \right]
+\end{align}$$
+Observe that the interference term is real. So:
+$$\begin{align}
+\sum_{\text{spins}}|\mathcal{M} |^{2} & = e^{4}( \text{A term}+\text{B term}+ 2\cdot\text{interference term} )\\
+ & = 8e^{4}\left[  \frac{p_{1}\cdot k_{2}+2m^{2}}{p_{1}\cdot k_{1}}+ \frac{p_{1}\cdot k_{1}+2m^{2}}{p_{1}\cdot k_{2}}- \frac{m^{4}}{(p_{1}\cdot k_{1})^{2}}- \frac{m^{4}}{(p_{1}\cdot k_{2})^{2}}^{}- \frac{2m^{4}}{(p_{1}\cdot k_{1})(p_{1}\cdot k_{2})} \right]
+\end{align}$$
+Then:
+$$\begin{align}
+\overline{|\mathcal{M}|^{2}} & = \frac{1}{4}\sum_{\text{spins}}|\mathcal{M}|^{2} \\
+ & = 2e^{4}\left[  \frac{p_{1}\cdot k_{2}+2m^{2}}{p_{1}\cdot k_{1}}+ \frac{p_{1}\cdot k_{1}+2m^{2}}{p_{1}\cdot k_{2}}- \frac{m^{4}}{(p_{1}\cdot k_{1})^{2}}- \frac{m^{4}}{(p_{1}\cdot k_{2})^{2}}^{}- \frac{2m^{4}}{(p_{1}\cdot k_{1})(p_{1}\cdot k_{2})} \right]
+\end{align}$$
+## (d)
+
+In the massless limit, we have:
+$$\begin{align}
+\overline{|\mathcal{M}|^{2}} & = 2e^{4}\left(  \frac{p_{1}\cdot k_{2}}{p_{1}\cdot k_{1}}+ \frac{p_{1}\cdot k_{1}}{p_{1}\cdot k_{2}} \right)
+\end{align}$$
+
+
+Choose the COM frame. Let $|\mathbf{p}_{1}|=|\mathbf{p}_{2}|=|\mathbf{k}_{1}|=|\mathbf{k}_{2}|=|\mathbf{p}|$. Then we have:
+$$\begin{align}
+p_{1}\cdot k_{1} & = |\mathbf{p}|^{2}- |\mathbf{p}|^{2} \cos \theta \\
+ & = 2|\mathbf{p}|^{2} \sin ^{2} \frac{\theta}{2} \\
+p_{1}\cdot k_{2} & = |\mathbf{p}|^{2}+|\mathbf{p}|^{2}\cos \theta \\
+ & = 2|\mathbf{p}|^{2} \cos ^{2} \frac{\theta}{2}
+\end{align}$$
+Then:
+$$\begin{align}
+\overline{|\mathcal{M}|^{2}} & = 2e^{4}\left(  \cot ^{2} \frac{\theta}{2}+ \tan ^{2} \frac{\theta}{2} \right) \\
+ & = 2e^{4} \frac{\cos ^{4} \frac{\theta}{2}+ \sin ^{4} \frac{\theta}{2}}{\sin ^{2} \frac{\theta}{2}\cos ^{2} \frac{\theta}{2}} \\
+ & = 2e^{4} \frac{\left(  \frac{1+\cos \theta}{2} \right)^{2}+ \left(  \frac{1-\cos \theta}{2} \right)^{2}}{\left(  \frac{1}{2}\sin \theta \right)^{2}} \\
+ & = 4e^{4} \frac{1+ \cos ^{2}\theta}{\sin ^{2} \theta} \\
+\end{align}$$
+So:
+$$\begin{align}
+\frac{d\sigma}{d\Omega} & = \frac{1}{64\pi^{2}E_{\text{cm}}^{2}}\overline{|\mathcal{M}|^{2}} \\
+ & = \frac{e^{4}}{16\pi^{2}E_{\text{cm}}^{2}} \frac{1+\cos ^{2}\theta}{\sin ^{2}\theta}
+\end{align}$$
