@@ -266,7 +266,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "simple wick",
+                "query": "QED",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -391,13 +391,13 @@
   },
   "active": "32603f040a921453",
   "lastOpenFiles": [
+    "Notes/QED.md",
+    "Homework/Physics 513/Physics 513 homework 13.md",
     "Notes/缩并与Wick定理.md",
     "Notes/SimpleWick 用法.md",
     "Notes/Fourier热传导定律.md",
     "Notes/Yukawa理论.md",
     "Notes/Feynman图.md",
-    "Notes/QED.md",
-    "Homework/Physics 513/Physics 513 homework 13.md",
     "Pictures/92713d35966c30634b2f0aab2d8a3ec2.jpg",
     "Notes/申请.md",
     "Homework/Physics 513/Physics 513 homework 10.md",

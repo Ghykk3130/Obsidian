@@ -233,3 +233,7 @@ i\mathcal{M} & = (-ie)^{2} \epsilon ^{*}_{\mu} \epsilon ^{*}_{\nu} \bar{v}(p_{2}
 \end{align}$$
 ## (c)
 
+In the derivation above, we suppress the polarizations. Now we add back the polarizations and rewrite. We first write:
+$$\begin{align}
+\mathcal{M} & = (\epsilon_{\mu}^{r})^{*}(\epsilon_{\nu}^{s})^{*} \mathcal{M}^{\mu \nu}
+\end{align}$$where $r,s$ are the polarizations of the outgoing photons respectively. Now we 
