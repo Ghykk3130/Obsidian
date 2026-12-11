@@ -294,4 +294,57 @@ $$\begin{align}
 \text{Tr}[(\rlap{/}q+m)(-\rlap{/}p_{2}-2m)(\rlap{/}q+m)(-\rlap{/}p_{1}+2m)] & = 2(q\cdot p_{2}+2m^{2})\text{Tr}(\rlap{/}q\rlap{/}p_{1})+(m^{2}-q^{2})\text{Tr}(\rlap{/}p_{2}\rlap{/}p_{2}) +(-2mq\cdot p_{2}-2mq^{2}-2m^{3})(2m)4 \\
  & = 8(q\cdot p_{2}+2m^{2})q\cdot p_{1}+4(m^{2}-q^{2})p_{2}\cdot p_{1}-16m^{2}(q\cdot p_{2}+q^{2}+m^{2})
 \end{align}$$
+We then compute:
+$$\begin{align}
+q\cdot p_{2}+2m^{2} & = (p_{1}-k_{1})\cdot p_{2}+2m^{2} \\
+ & = (k_{2}-p_{2})\cdot p_{2}+2m^{2} \\
+ & = k_{2}\cdot p_{2}+m^{2} \\
+ & = k_{1}\cdot p_{1}+m^{2}
+\end{align}$$
+Here we have $p_{1}-k_{1}=k_{2}-p_{2}$ due to momentum conservation.  We have $k_{2}\cdot p_{2}=k_{1}\cdot p_{1}$ because we can equating $t=(p_{1}-k_{1})^{2}=(p_{2}-k_{2})^{2}$. Next:
+$$\begin{align}
+q\cdot p_{1} & = (p_{1}-k_{1})\cdot p_{1} \\
+ & = m^{2}-p_{1}\cdot k_{1}
+\end{align}$$
+Next:
+$$\begin{align}
+p_{2}\cdot p_{1} & = (k_{1}+k_{2}-p_{1})\cdot p_{1} \\
+ & = k_{1}\cdot p_{1}+k_{2}\cdot p_{1}-m^{2}
+\end{align}$$
+Next:
+$$\begin{align}
+m^{2}-q^{2} & = m^{2}-(p_{1}-k_{1})^{2} \\
+ & = m^{2}-p_{1}^{2}+2p_{1}\cdot k_{1} \\
+ & = 2p_{1}\cdot k_{1}
+\end{align}$$
+Next:
+$$\begin{align}
+q\cdot p_{2}+q^{2}+m^{2} & = (p_{1}-k_{1})\cdot p_{2}+(p_{1}-k_{1})^{2}+m^{2} \\
+ & = (k_{2}-p_{2})\cdot p_{2}+m^{2}-2p_{1}\cdot k_{1}+m^{2} \\
+ & = p_{2}\cdot k_{2}-2p_{1}\cdot k_{1}+m^{2} \\
+ & = p_{1}\cdot k_{1}-2p_{1}\cdot k_{1}+m^{2} \\
+ & = -p_{1}\cdot k_{1}+m^{2}
+\end{align}$$
+Then:
+$$\begin{align}
+\text{Tr}[(\rlap{/}q+m)(-\rlap{/}p_{2}-2m)(\rlap{/}q+m)(-\rlap{/}p_{1}+2m)] & =8(p_{1}\cdot k_{1})(p_{1}\cdot k_{2})+ 8m^{2}p_{1}\cdot k_{1} -8m^{4}
+\end{align}$$
+And we also have:
+$$\begin{align}
+t-m^{2} & = (p_{1}-k_{1})^{2}-m^{2} \\
+ & = -2p_{1}\cdot k_{1}
+\end{align}$$
+So:
+$$\begin{align}
+\sum_{\text{spins}} \bar{u}^{r}\gamma^{\mu}A \gamma^{\nu}v^{s}\bar{v}^{s}\gamma_{\nu}A\gamma_{\mu}u^{r} & = \frac{8}{(p_{1}\cdot k_{1})^{2}}[(p_{1}\cdot k_{1})(p_{1}\cdot k_{2})+m^{2}p_{1}\cdot k_{1}-m^{4}] \\
+ & = 8\left[  \frac{p_{1}\cdot k_{2}}{p_{1}\cdot k_{1}}+ \frac{m^{2}}{p_{1}\cdot k_{1}} - \frac{m^{4}}{(p_{1}\cdot k_{1})^{2}} \right]
+\end{align}$$
+Obviously, by replacing $k_{1} \leftrightarrow k_{2}$, we can write down:
+$$\begin{align}
+\sum_{\text{spins}}\bar{u}^{r}\gamma^{\mu}B \gamma^{\nu}v^{s}\bar{v}^{s}\gamma_{\nu}B\gamma_{\mu}u^{r} & = 8\left[  \frac{p_{1}\cdot k_{1}}{p_{1}\cdot k_{2}}+ \frac{m^{2}}{p_{1}\cdot k_{2}}- \frac{m^{4}}{(p_{1}\cdot k_{2})^{2}} \right]
+\end{align}$$
+For the interference terms, it suffices to compute:
+$$\begin{align}
+\sum_{\text{spins}} \bar{u}^{r}\gamma^{\mu}A \gamma^{\nu}v^{s}\bar{v}^{s}\gamma_{\mu}B\gamma_{\nu}u^{r} & = \text{Tr}[\gamma^{\mu}A\gamma^{\nu}(\rlap{/}p_{2}-m)\gamma_{\mu}B\gamma_{\nu}(\rlap{/}p_{1}+m)]
+\end{align}$$
 
