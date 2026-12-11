@@ -149,75 +149,50 @@ $$\begin{align}
 Here in the last step I restore the masses. 
 ## (b)
 
-We first approximate. Say $m_{\mu}$ is much larger than $E_{\mathbf{p}},\ |\mathbf{p}|,\ |\mathbf{p}^{'}|$. Denote $E_{\mathbf{p}}=E$. Since $|\mathcal{M}|^{2}$ is invariant, we can choose any frame. Choose the frame such that $\mathbf{k}=0$. Then:
-$$\begin{align}
-p\cdot k & = E_{\mathbf{p}}E_{\mathbf{k}}-\mathbf{p}\cdot \mathbf{k} \\
- & = E_{\mathbf{p}}E_{\mathbf{k}} \\
- & = E m_{\mu}
-\end{align}$$
-$$\begin{align}
-p^{'}\cdot k & = E_{\mathbf{p}^{'}}E_{\mathbf{k}}-\mathbf{p}^{'} \cdot \mathbf{k} \\
- & = (E_{\mathbf{p}}+E_{\mathbf{k}}-E_{\mathbf{k}^{'}})m_{\mu} \\
- & = ( E+m_{\mu}-\sqrt{ m_{\mu}^{2}+|\mathbf{k}^{'}|^{2} } )m_{\mu} \\
- & = (E+m_{\mu}-\sqrt{ m^{2}_{\mu}+|\mathbf{p}-\mathbf{p}^{'}|^{2} })m_{\mu} \\
- & \approx \left( E+m_{\mu}-m_{\mu}\left( 1+ \frac{|\mathbf{p}-\mathbf{p}^{'}|^{2}}{2m_{\mu}^{2}} \right) \right)m_{\mu} \\
- & \approx E m_{\mu}
-\end{align}$$
-where we throw away any second-order small term. Similarly:
-$$\begin{align}
-p\cdot k^{'} & = E_{\mathbf{p}}E_{\mathbf{k}^{'}}-\mathbf{p}\cdot \mathbf{k}^{'}  \\
- & = E \sqrt{ m_{\mu}^{2}+|\mathbf{p}-\mathbf{p}^{'}|^{2} } -\mathbf{p}\cdot(\mathbf{p}-\mathbf{p}^{'}) \\
- & \approx Em_{\mu}
-\end{align}$$
+Since $|\mathcal{M}|^{2}$ is invariant, we can choose any frame. We choose the COM frame for the ease of calculation. 
+
+We first approximate. Say $m_{\mu}$ is much larger than $E_{\mathbf{p}},|\mathbf{p}|$ . Denote $E_{\mathbf{p}}=E$. We ignore the second-order small terms. Then we have:
 $$\begin{align}
 p^{'}\cdot k^{'} & = E_{\mathbf{p}^{'}}E_{\mathbf{k}^{'}}-\mathbf{p}^{'}\cdot \mathbf{k}^{'} \\
- & = (E+m_{\mu}-\sqrt{ m_{\mu}^{2}+|\mathbf{p}-\mathbf{p}^{'}|^{2} })\sqrt{ m_{\mu}^{2}+|\mathbf{p}-\mathbf{p}^{'}|^{2} }-\mathbf{p}^{'}\cdot(\mathbf{p}-\mathbf{p}^{'}) \\
+ & = E_{\mathbf{p}}E_{\mathbf{k}}+|\mathbf{p}^{} |^{2}    \\
+ & = E \sqrt{ m_{\mu}^{2}+|\mathbf{p}|^{2} }+|\mathbf{p}|^{2} \\
  & \approx Em_{\mu}
 \end{align}$$
 $$\begin{align}
-m_{\mu}^{2}p^{'}\cdot p & = m_{\mu}^{2}(E_{\mathbf{p}^{'}}E_{\mathbf{p}}-\mathbf{p}^{'}\cdot \mathbf{p}) \\
- & = m_{\mu}^{2}( E(E+m_{\mu}-\sqrt{ m_{\mu}^{2}+|\mathbf{p}-\mathbf{p}^{'}|^{2} }) -\mathbf{p}\cdot \mathbf{p}^{'} ) \\
- & \approx m_{\mu}^{2}\left( E\left( E- \frac{|\mathbf{p}-\mathbf{p}^{'}|^{2}}{m_{\mu}} \right)-\mathbf{p}\cdot \mathbf{p}^{'} \right) \\
- & \approx m_{\mu}^{2}E^{2}-m_{\mu}^{2}\mathbf{p}\cdot \mathbf{p}^{'}
+p\cdot k & = E_{\mathbf{p}}E_{\mathbf{k}}-\mathbf{p}\cdot \mathbf{k} \\
+ & = E\sqrt{ m_{\mu}^{2}+|\mathbf{p}|^{2} }+|\mathbf{p}|^{2} \\
+ & \approx Em_{\mu}
 \end{align}$$
 $$\begin{align}
-m_{e}^{2}\mathbf{k}^{'}\cdot \mathbf{k} & = m_{e}^{2}(E_{\mathbf{k}^{'}}E_{\mathbf{k}}-\mathbf{k}^{'}\cdot \mathbf{k}) \\
- & = m_{e}^{2}(\sqrt{ m_{\mu}^{2}+|\mathbf{p}-\mathbf{p}^{'}|^{2} }m_{\mu} ) \\
- & \approx m_{e}^{2}\left( m_{\mu}^{2}\left( 1+ \frac{|\mathbf{p}-\mathbf{p}^{'}|^{2}}{2m_{\mu}^{2}} \right) \right) \\
- &  \approx m_{e}^{2}m_{\mu}^{2}
+p^{'}\cdot k & =E_{\mathbf{p}^{'}}E_{\mathbf{k}}-\mathbf{p}^{'}\cdot \mathbf{k} \\
+ & \approx E \sqrt{ m_{\mu}^{2}+|\mathbf{p}|^{2} } \\
+ & \approx Em_{\mu}
 \end{align}$$
-Then:
 $$\begin{align}
-\overline{|\mathcal{M}|^{2}} & \approx \frac{8e^{4}}{t^{2}}[E^{2}m_{\mu}^{2}+E^{2}m_{\mu}^{2}-m_{\mu}^{2}E^{2}+m_{\mu}^{2}\mathbf{p}\cdot \mathbf{p}^{'}-m_{e}^{2}m_{\mu}^{2}+2m_{e}^{2}m_{\mu}^{2} ] \\
- & = \frac{8e^{4}}{t^{2}}[E^{2}m_{\mu}^{2}+m_{\mu}^{2}\mathbf{p}\cdot \mathbf{p}^{'}+m_{e}^{2}m_{\mu}^{2}]
+p\cdot k^{'} & = E_{\mathbf{p}}E_{\mathbf{k}^{'}}-\mathbf{p}\cdot \mathbf{k}^{'} \\
+ & \approx E \sqrt{ m_{\mu}^{2}+|\mathbf{p}|^{2} } \\
+ & \approx Em_{\mu}
 \end{align}$$
-Next:
 $$\begin{align}
-\mathbf{p}\cdot \mathbf{p}^{'} & = |\mathbf{p}||\mathbf{p}^{'} |\cos \theta \\
- & = |\mathbf{p}|\sqrt{ E_{\mathbf{p}^{'}}-m_{\mu}^{2} }\cos \theta \\
- & = |\mathbf{p}|\sqrt{ E+m_{\mu}-\sqrt{ m_{\mu}^{2}+|\mathbf{p}-\mathbf{p}^{'}|^{2} } -m_{\mu}^{2} }\cos \theta \\
- & \approx |\mathbf{p}| \sqrt{ E- \frac{|\mathbf{p}-\mathbf{p}^{'}|^{2}}{2m_{\mu}}-m_{\mu}^{2} }\cos \theta \\
- & \approx |\mathbf{p}|\sqrt{ E-m_{\mu}^{2} }\cos \theta \\
- & = |\mathbf{p}|^{2} \cos \theta \\
- & \approx |\mathbf{p}|^{2}\left( 1 - 2 \sin ^{2} \frac{\theta}{2} \right)
+m_{\mu}^{2}p^{'}\cdot p & = m_{\mu}^{2} (E^{2}-|\mathbf{p}|^{2} \cos \theta) \\
+ & = m_{\mu}^{2}\left(E^{2}-|\mathbf{p}|^{2}\left( 1- 2 \sin ^{2} \frac{\theta}{2} \right) \right) \\
+ & = m_{\mu}^{2}m_{e}^{2}+ 2m_{\mu}^{2}|\mathbf{p}|^{2} \sin ^{2} \frac{\theta}{2}\end{align}$$
+$$\begin{align}
+m_{e}^{2}k^{'}\cdot k &  = m_{e}^{2} (E_{k}^{2}-\mathbf{k}^{'}\cdot \mathbf{k}) \\
+ & \approx m_{e}^{2}E_{k}^{2} \\
+ & = m_{e}^{2}(|\mathbf{k}|^{2}+m_{\mu}^{2}) \\
+ & \approx m_{e}^{2}m_{\mu}^{2}
 \end{align}$$
-Then:
+Then we have:
 $$\begin{align}
-\overline{|\mathcal{M}|^{2}} & \approx \frac{8e^{4}}{t^{2}}m_{\mu}^{2}\left[ E^{2}+ |\mathbf{p}|^{2}\left( 1 - 2 \sin ^{2} \frac{\theta}{2} \right)+m_{e^{}}^{2} \right] \\
- & = \frac{8e^{4}}{t^{2}}m^{2}_{\mu}\left[ E^{2}+|\mathbf{p}|^{2}\left( 1- 2 \sin ^{2} \frac{\theta}{2} \right)+E^{2}-|\mathbf{p}|^{2} \right] \\
- & = \frac{16e^{4}}{t^{2}}m_{\mu}^{2}\left[ E^{2}-|\mathbf{p}|^{2} \sin ^{2} \frac{\theta}{2} \right]
+\overline{|\mathcal{M}|^{2}} & \approx \frac{8e^{4}}{t^{2}}\left[ 2E^{2}m_{\mu}^{2}- m_{\mu}^{2}m_{e}^{2}-2m_{\mu}^{2}|\mathbf{p}|^{2}  \sin ^{2} \frac{\theta}{2} -m_{e}^{2}m_{\mu}^{2}+2m_{e}^{2}m_{\mu}^{2} \right] \\
+ & = \frac{16e^{4}}{t^{2}}m_{\mu}^{2}\left( E^{2}-|\mathbf{p}|^{2}\sin ^{2} \frac{\theta}{2} \right)
 \end{align}$$
 We further approximate:
 $$\begin{align}
 t & = (p-p^{'})^{2} \\
- & =(E_{\mathbf{p}}-E_{\mathbf{p}^{'}})^{2}- |\mathbf{p}-\mathbf{p}^{'} |^{2} \\
- & \approx \left( E-\left( E- \frac{|\mathbf{p}-\mathbf{p}^{'}|^{2}}{2m_{\mu}} \right) \right)^{2}-|\mathbf{p}-\mathbf{p}^{'} |^{2} \\
- &  \approx -|\mathbf{p}-\mathbf{p}^{ '}|^{2} \\
-
-\end{align}$$
-From the approximation of $\mathbf{p}\cdot \mathbf{p}^{'}$, we can easily see that $|\mathbf{p}^{'}|\approx |\mathbf{p}|$. So:
-$$\begin{align}
-t & \approx -4|\mathbf{p}|^{2}\sin ^{2 } \frac{\theta}{2}
+ & =- |\mathbf{p}-\mathbf{p}^{'} |^{2} \\
+ & = -4 |\mathbf{p}|^{2} \sin ^{2} \frac{\theta}{2}
 \end{align}$$
 Then:
 $$\begin{align}
@@ -225,3 +200,33 @@ $$\begin{align}
 \end{align}$$
 ## (c)
 
+We have:
+$$\begin{align}
+\frac{d\sigma}{d \Omega} & = \frac{1}{64\pi^{2}(E+E_{\mathbf{k}})^{2}} \overline{|\mathcal{M}|^{2}} \\  & = \frac{e^{4} m^{2}_{\mu}}{64\pi^{2}|\mathbf{p}|^{4} \sin ^{4} \frac{\theta}{2} (E+E_{\mathbf{k}})^{2}}\left( E^{2}- |\mathbf{p}|^{2} \sin ^{2} \frac{\theta}{2} \right) 
+ 
+\end{align}$$
+Know that:
+$$\begin{align}
+E+E_{\mathbf{k}} & = E+\sqrt{ m_{\mu}^{2}+|\mathbf{p}|^{2} } \\
+ & \approx E+ m_{\mu}+ \frac{|\mathbf{p}|^{2}}{m_{\mu} } \\
+ & \approx E+m_{\mu} \\
+ & \approx m_{\mu}
+\end{align}$$
+So:
+$$\begin{align}
+\frac{d\sigma}{d\Omega} & \approx \frac{e^{4}}{64 \pi^{2}|\mathbf{p}|^{4}\sin ^{4} \frac{\theta}{2}}\left( E^{2}- |\mathbf{p}|^{2} \sin ^{2} \frac{\theta}{2} \right) \\ & = \frac{e^{4}}{64\pi^{2}|\mathbf{p}|^{2}v^{2} \sin ^{4} \frac{\theta}{2}}\left( 1- v^{2}\sin ^{2} \frac{\theta}{2} \right)
+\end{align}$$
+# Problem 3
+## (a)
+
+The leading order is order two, because we need two vertices to connect to the outgoing photons. And we have both the t-channel and the u-channel:
+
+![[92713d35966c30634b2f0aab2d8a3ec2.jpg|centering|600]]
+## (b)
+
+Let $p_{1},p_{2}$ be the momenta of the electron and the positron, $k_{1},k_{2}$ be the momenta of the photons.
+
+Clearly the relative sign is plus. We have:
+$$\begin{align}
+i\mathcal{M} & = (-ie)^{2} 
+\end{align}$$
