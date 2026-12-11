@@ -236,4 +236,29 @@ i\mathcal{M} & = (-ie)^{2} \epsilon ^{*}_{\mu} \epsilon ^{*}_{\nu} \bar{v}(p_{2}
 In the derivation above, we suppress the polarizations. Now we add back the polarizations and rewrite. We first write:
 $$\begin{align}
 \mathcal{M} & = (\epsilon_{\mu}^{r})^{*}(\epsilon_{\nu}^{s})^{*} \mathcal{M}^{\mu \nu}
-\end{align}$$where $r,s$ are the polarizations of the outgoing photons respectively. Now we 
+\end{align}$$where $r,s$ are the polarizations of the outgoing photons respectively. Now we compute:
+$$\begin{align}
+\overline{|\mathcal{M}|^{2}} & =  \frac{1}{4} \sum_{\text{polarizations}} \sum_{\text{spins}}[\epsilon^{r}_{\mu}\epsilon^{s}_{\nu}(\mathcal{M}^{\mu \nu})^{*}][(\epsilon^{r}_{\rho})^{*}( \epsilon^{s}_{\sigma})^{*}\mathcal{M}^{\rho \sigma}] \\
+ & = \frac{1}{4}\sum_{\text{polarizations}} \epsilon^{r}_{\mu}(\epsilon^{r}_{\rho})^{*} \epsilon^{s}_{\nu}(\epsilon^{s}_{\sigma})^{*} \sum_{\text{spins}} (\mathcal{M}^{\mu \nu})^{*} \mathcal{M}^{\rho \sigma} \\
+ & = \frac{1}{4} g_{\mu \rho}g_{\nu \sigma}\sum_{\text{spins}} (\mathcal{M}^{\mu \nu})^{*}\mathcal{M}^{\rho \sigma} \\
+ & = \frac{1}{4} \sum_{\text{spins}} (\mathcal{M}^{\mu \nu} )^{*}\mathcal{M}_{\mu \nu}
+\end{align}$$
+We have:
+$$\begin{align}
+\mathcal{M}_{\mu \nu} & = -e^{2} \bar{v}(p_{2})\left[  \gamma_{\nu} \frac{\rlap{/}p_{1}-\rlap{/}k_{1}+m}{t-m^{2}} \gamma_{\mu}+ \gamma_{\mu} \frac{\rlap{/}p_{1}-\rlap{/}k_{2}+m}{u-m^{2}}\gamma_{\nu} \right]u(p_{1})
+\end{align}$$
+$$\begin{align}
+(\mathcal{M}^{\mu \nu} )^{*} & = -e^{2} \bar{u}(p_{1})\left[  \gamma^{\mu} \frac{\rlap{/}p_{1}-\rlap{/}k_{1}+m}{t-m^{2} }\gamma^{\nu}+ \gamma^{\nu} \frac{\rlap{/}p_{1}-\rlap{/}k_{2}+m}{u-m^{2}}\gamma^{\mu}   \right] v(p_{2})
+\end{align}$$
+Let $A= \frac{\rlap{/}p_{1}-\rlap{/}k_{1}+m}{t-m^{2}},\ B= \frac{\rlap{/}p_{1}-\rlap{/}k_{2}+m}{u-m^{2}}$, we have:
+$$\begin{align}
+\sum_{\text{spins}} (\mathcal{M}^{\mu \nu})^{*}\mathcal{M}_{\mu \nu} & = e^{4}\sum [\bar{u}^{r}(\gamma^{\mu}A \gamma^{\nu}+\gamma^{\nu}B\gamma^{\mu})v^{s}][\bar{v}^{s}(\gamma_{\nu}A\gamma_{\mu}+\gamma_{\mu}B\gamma_{\nu})u^{r}]
+\end{align}$$
+It suffices to compute:
+$$\begin{align}
+\sum_{\text{spins}} \bar{u}^{r}\gamma^{\mu}A \gamma^{\nu}v^{s}\bar{v}^{s}\gamma_{\nu}A\gamma_{\mu}u^{r} & = \sum \bar{u}^{r}_{a}\gamma^{\mu}_{ab}A_{bc}\gamma^{\nu}_{cd}v^{s}_{d} \bar{v}^{s}_{e}(\gamma_{\nu})_{ef}A_{fg}(\gamma_{\mu})_{gh}u^{r}_{h} \\
+ & = \text{Tr}[\gamma^{\mu}A\gamma^{\nu}(\rlap{/}p_{2}-m)\gamma_{\nu}A\gamma_{\mu}(\rlap{/}p_{1}+m)] \\
+ & = \text{Tr}[\gamma^{\mu}A(-2\rlap{/}p_{2}-4m)A \gamma_{\mu}(\rlap{/}p_{1}+m)] \\
+ & = \text{Tr}[A(-2\rlap{/}p_{2}-4m)A \gamma_{\mu}(\rlap{/}p_{1}+m)\gamma^{\mu}] \\
+ & = \text{Tr}[A(-2\rlap{/}p_{2}-4m)A (-2\rlap{/}p_{1}+4m)]
+\end{align}$$
