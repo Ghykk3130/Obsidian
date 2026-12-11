@@ -41,18 +41,18 @@ Since the second term is just a surface term, and it must vanish, we then conclu
 Consider the Fourier transformation $D_{F}^{\nu \lambda}= \int \frac{d^{4}p}{(2\pi)^{4}}\tilde{D}^{\nu \lambda}_{F}e^{-ip\cdot(x-y)}$. Then we have:
 $$\begin{align}
  & (\partial_{\mu}\partial_{\nu}-\partial^{2}g_{\mu \nu} )D_{F}^{\nu \lambda}=-i\delta(x-y)\delta^{\lambda}_{\mu} \\
-\implies & (p_{\mu}p_{\nu}-p^{2}g_{\mu \nu}) \tilde{D}^{\nu \lambda}_{F}=-i\delta^{\lambda}_{\mu} \\
-\implies & i(p_{\mu}p_{\nu}-p^{2}g_{\mu \nu})\tilde{D}^{\nu \lambda}_{F}=\delta^{\lambda}_{\mu}
+\implies & (-p_{\mu}p_{\nu}+p^{2}g_{\mu \nu}) \tilde{D}^{\nu \lambda}_{F}=-i\delta^{\lambda}_{\mu} \\
+\implies & i(-p_{\mu}p_{\nu}+p^{2}g_{\mu \nu})\tilde{D}^{\nu \lambda}_{F}=\delta^{\lambda}_{\mu}
 \end{align}$$
 Then clearly:
 $$\begin{align}
-\tilde{D}^{-1}_{F \mu \nu}=i(p_{\mu}p_{\nu}-p^{2}g_{\mu \nu})
+\tilde{D}^{-1}_{F \mu \nu}=i(p^{2}g_{\mu \nu}-p_{\mu}p_{\nu})
 \end{align}$$
 ## (d)
 
 Clearly, we observe:
 $$\begin{align}
-(p_{\mu}p_{\nu}-p^{2}g_{\mu \nu})p^{\nu} & = p_{\mu}p^{2}-p^{2}p_{\mu} \\
+(p^{2}g_{\mu \nu}-p_{\mu}p_{\nu})p^{\nu} & = p^{2}p_{\mu}-p_{\mu}p^{2} \\
  & = 0
 \end{align}$$
 So $D^{-1}_{F\mu \nu} p^{\nu}=0$. 
@@ -83,19 +83,19 @@ $$\begin{align}
 
 Obviously, we just need to replace the factor in front of the $p_{\mu}p_{\nu}$ to $1\leadsto 1- \frac{1}{\xi}$. So the equation is:
 $$\begin{align}
-\left[ \left( 1- \frac{1}{\xi} \right)p_{\mu}p_{\nu}-p^{2} g_{\mu \nu}\right]\tilde{D}^{\nu \lambda}_{F}=-i\delta^{\lambda}_{\mu}
+\left[ -\left( 1- \frac{1}{\xi} \right)p_{\mu}p_{\nu}+p^{2} g_{\mu \nu}\right]\tilde{D}^{\nu \lambda}_{F}=-i\delta^{\lambda}_{\mu}
 \end{align}$$
 So clearly, the inverse is:
 $$\begin{align}
-\tilde{D}^{-1}_{F\mu \nu} & = i\left( 1- \frac{1}{\xi} \right)p_{\mu }p_{\nu}-ip^{2}g_{\mu \nu}
+\tilde{D}^{-1}_{F\mu \nu} & = i\left(  \frac{1}{\xi}-1 \right)p_{\mu }p_{\nu}+ip^{2}g_{\mu \nu}
 \end{align}$$
 ## (g)
 
 We have:
 $$\begin{align}
-(\tilde{D}^{-1}_{F})^{\mu}{}_{\nu} & = i\left( 1- \frac{1}{\xi} \right)p^{\mu}p_{\nu}-ip^{2}\delta^{\mu}_{\nu} \\
- & = i\left( 1-\frac{1}{\xi}  \right)p^{2} \frac{p^{\mu}p_{\nu}}{p^{2}}-ip^{2}\left( \delta^{\mu}_{\nu}- \frac{p^{\mu}p_{\nu}}{p^{2}} \right)- ip^{2} \cdot \frac{p^{\mu}p_{\nu}}{p^{2}} \\
- & = - \frac{i}{\xi} p^{2} \frac{p^{\mu}p_{\nu}}{p^{2}}-ip^{2}\left( \delta^{\mu}_{\nu}- \frac{p^{\mu}p_{\nu}}{p^{2}} \right)
+(\tilde{D}^{-1}_{F})^{\mu}{}_{\nu} & = i\left( \frac{1}{\xi}-1 \right)p^{\mu}p_{\nu}+ip^{2}\delta^{\mu}_{\nu} \\
+ & = i\left( \frac{1}{\xi}-1 \right)p^{2} \frac{p^{\mu}p_{\nu}}{p^{2}}+ip^{2}\left( \delta^{\mu}_{\nu}- \frac{p^{\mu}p_{\nu}}{p^{2}} \right)+ ip^{2} \cdot \frac{p^{\mu}p_{\nu}}{p^{2}} \\
+ & = \frac{i}{\xi} p^{2} \frac{p^{\mu}p_{\nu}}{p^{2}}+ip^{2}\left( \delta^{\mu}_{\nu}- \frac{p^{\mu}p_{\nu}}{p^{2}} \right)
 \end{align}$$
 Observe that:
 $$\begin{align}
@@ -106,9 +106,10 @@ $$\begin{align}
 \end{align}$$
 So $\frac{p^{\mu}p_{\nu}}{p^{2}}, \delta^{\mu}_{\nu}- \frac{p^{\mu}p_{\nu}}{p^{2}}$ are projection operators. So:
 $$\begin{align}
-(\tilde{D}_{F})^{\mu}{}_{\nu} & = - \frac{\xi}{ip^{2}} \frac{p^{\mu}p_{\nu}}{p^{2}}- \frac{1}{ip^{2}}\left( \delta^{\mu}_{\nu}- \frac{p^{\mu}p_{\nu}}{p^{2}} \right) \\ & = i(\xi-1) \frac{p^{\mu}p_{\nu}}{p^{4}}+ \frac{i}{p^{2}}\delta^{\mu}_{\nu} \\
-\implies \tilde{D}^{\mu \nu}_{F} & = i(\xi-1) \frac{p^{\mu}p^{\nu}}{p^{4}}+ \frac{i}{p^{2}}g^{\mu \nu}
+(\tilde{D}_{F})^{\mu}{}_{\nu} & = \frac{\xi}{ip^{2}} \frac{p^{\mu}p_{\nu}}{p^{2}}+ \frac{1}{ip^{2}}\left( \delta^{\mu}_{\nu}- \frac{p^{\mu}p_{\nu}}{p^{2}} \right) \\ & = -i(\xi-1) \frac{p^{\mu}p_{\nu}}{p^{4}}- \frac{i}{p^{2}}\delta^{\mu}_{\nu} \\
+\implies \tilde{D}^{\mu \nu}_{F} & = \frac{-i}{p^{2}}\left[ g^{\mu \nu}-(1-\xi)\frac{p^{\mu}p^{\nu}}{p^{2}} \right]
 \end{align}$$
+In Feynman gauge ($\xi=1$), this reduces to $\tilde{D}^{\mu \nu}_{F} = \frac{-ig^{\mu \nu}}{p^{2}}$, which is the standard QED photon propagator.
 # Problem 2
 ## (a)
 
@@ -433,13 +434,12 @@ $$\begin{align}
 \overline{|\mathcal{M}|^{2}} & = \frac{1}{4}\sum_{\text{spins}}|\mathcal{M}|^{2} \\
  & = 2e^{4}\left[  \frac{p_{1}\cdot k_{2}+2m^{2}}{p_{1}\cdot k_{1}}+ \frac{p_{1}\cdot k_{1}+2m^{2}}{p_{1}\cdot k_{2}}- \frac{m^{4}}{(p_{1}\cdot k_{1})^{2}}- \frac{m^{4}}{(p_{1}\cdot k_{2})^{2}}^{}- \frac{2m^{4}}{(p_{1}\cdot k_{1})(p_{1}\cdot k_{2})} \right]
 \end{align}$$
-## (d)
 
 In the massless limit, we have:
 $$\begin{align}
 \overline{|\mathcal{M}|^{2}} & = 2e^{4}\left(  \frac{p_{1}\cdot k_{2}}{p_{1}\cdot k_{1}}+ \frac{p_{1}\cdot k_{1}}{p_{1}\cdot k_{2}} \right)
 \end{align}$$
-
+## (d)
 
 Choose the COM frame. Let $|\mathbf{p}_{1}|=|\mathbf{p}_{2}|=|\mathbf{k}_{1}|=|\mathbf{k}_{2}|=|\mathbf{p}|$. Then we have:
 $$\begin{align}
