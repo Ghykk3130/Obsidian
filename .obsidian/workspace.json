@@ -209,16 +209,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Feynman图.md",
+                "file": "Notes/Fourier热传导定律.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Feynman图"
+              "title": "Fourier热传导定律"
+            }
+          },
+          {
+            "id": "32603f040a921453",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/缩并.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "缩并"
             }
           }
         ],
-        "currentTab": 14
+        "currentTab": 15
       }
     ],
     "direction": "vertical"
@@ -252,7 +266,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "缩并",
+                "query": "simple wick",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -276,8 +290,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -376,8 +389,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8a3cd94e17af0651",
+  "active": "32603f040a921453",
   "lastOpenFiles": [
+    "Notes/SimpleWick 用法.md",
+    "Notes/缩并.md",
+    "Notes/Fourier热传导定律.md",
+    "Notes/Yukawa理论.md",
+    "Notes/Feynman图.md",
     "Notes/QED.md",
     "Homework/Physics 513/Physics 513 homework 13.md",
     "Pictures/92713d35966c30634b2f0aab2d8a3ec2.jpg",
@@ -391,8 +409,6 @@
     "ANTIGRAVITY.md",
     "Pictures/9d463c81ee183d474db751537d73f83b.jpg",
     "Homework/Physics 520/Physics 520 homework 12.md",
-    "Notes/Yukawa理论.md",
-    "Notes/Feynman图.md",
     "Notes/超流序参量.md",
     "Notes/BCS理论.md",
     "Pictures/Pasted image 20261204122828.png",
@@ -407,12 +423,10 @@
     "Notes/经典场论.md",
     "Homework/Physics 402/Physics 402 homework 4.md",
     "Homework/Physics 402/Physics 402 Problem Set 3.md",
-    "Notes/SimpleWick 用法.md",
     "Homework/Physics 510/Physics 510 Homework 12.md",
     "Homework/Physics 402/Physics 402 homework 3.md",
     "Homework/Physics 463/Midterm 3 cheat sheet.md",
     "Notes/Untitled 18.md",
-    "Notes/AB效应.md",
     "_fix.py",
     "_check.py",
     "_patch.py",
