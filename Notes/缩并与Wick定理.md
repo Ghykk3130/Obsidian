@@ -47,9 +47,34 @@ $$\begin{align}
 \wickcross{\bar{\psi}}{\bar{\psi} \psi}{\psi} & = -\wick{\bar{\psi} \psi} \wick{\bar{\psi}\psi}
 \end{align}$$
 这是因为，把中间的$\bar{\psi}, \psi$拆成生成湮灭算符后，移动过对方都会出一个负号。
-# 2. Wick定理
+# 2. 时序缩并
 
-对于时序乘积的Wick定理，可以证明，一堆场算符的时序乘积等于所有它们之间缩并的和加上正规序。
+考虑另一种缩并，为时序缩并。符号和生成湮灭算符的缩并一样。具体定义为：
+$$\wick{\phi_{x}\phi_{y}}=T\phi_{x}\phi_{y}-N\phi_{x}\phi_{y}$$
+我们可以建立时序缩并与普通缩并的联系。我们有：
+$$\begin{align}
+\wick{\phi_{x}\phi_{y}} & = T\phi_{x}\phi_{y}-N\phi_{x}\phi_{y} \\
+ & = \theta(x^{0}-y^{0})\phi_{x}\phi_{y}+\theta(y^{0}-x^{0})\phi_{y}\phi_{x}-(\theta(x^{0}-y^{0})+\theta(y^{0}-x^{0}))N\phi_{x}\phi_{y} \\
+ & = \theta(x^{0}-y^{0})(\phi_{x}\phi_{y}-N\phi_{x}\phi_{y})+\theta(y^{0}-x^{0})(\phi_{y}\phi_{x}-N\phi_{y}\phi_{x}) \\
+ & = \theta(x^{0}-y^{0}) \underline{\phi_{x}\phi_{y}}+\theta(y^{0}-x^{0})\underline{\phi_{y}\phi_{x}}
+\end{align}$$
+其中我用underline表示普通缩并。所以时序缩并得到的也一定是一个c-number。既然是一个c-number，那么：
+$$\begin{align}
+\wick{\phi_{x}\phi_{y}} & =  \bra{0} \wick{\phi_{x}\phi_{y}} \ket{0} \\
+ & = \bra{0} T\phi_{x}\phi_{y}\ket{0}  
+\end{align}$$
+上面仅仅讨论了玻色子场。对于费米子场，定义排序算符的作用方式为，保持$u,v$极化矢量的相对顺序不变，而仅仅调换生成湮灭算符的顺序。
+## Ex:
+
+例如：
+$$\begin{align}
+(T\psi \bar{\psi})_{\alpha \beta} & = T\psi_{\alpha}\bar{\psi}_{\beta}
+\end{align}$$
+其中$\alpha,\beta$为极化矢量的指标。
+
+# 3. Wick定理
+
+对于时序乘积的Wick定理，可以证明，一堆场算符的时序乘积等于所有它们之间时序缩并的和加上正规序。
 
 对于一堆生成湮灭算符的Wick定理，可以证明，一堆生成湮灭算符的乘积等于它们之间缩并的和加上正规序。
 
