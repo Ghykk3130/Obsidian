@@ -209,12 +209,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homework/Physics 513/Physics 513 homework 13.md",
+                "file": "Notes/Feynman图.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Physics 513 homework 13"
+              "title": "Feynman图"
             }
           }
         ],
@@ -252,7 +252,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "申请",
+                "query": "缩并",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -276,7 +276,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -377,12 +378,12 @@
   },
   "active": "8a3cd94e17af0651",
   "lastOpenFiles": [
+    "Notes/QED.md",
+    "Homework/Physics 513/Physics 513 homework 13.md",
     "Pictures/92713d35966c30634b2f0aab2d8a3ec2.jpg",
     "Notes/申请.md",
-    "Homework/Physics 513/Physics 513 homework 13.md",
     "Homework/Physics 513/Physics 513 homework 10.md",
     "Homework/Physics 513/Physics 513 homework 11.md",
-    "Notes/QED.md",
     "Homework/Physics 520/Physics 520 homework 13.md",
     "Homework/Physics 513/Physics 513 homework 12.md",
     "Notes/对称因子.md",
@@ -402,7 +403,6 @@
     "Pictures/Pasted image 20261204122354.png",
     "Pictures/Pasted image 20261204122313.png",
     "Pictures/Pasted image 20261204122308.png",
-    "Pictures/Pasted image 20261204122133.png",
     "AGENTS.md",
     "Notes/经典场论.md",
     "Homework/Physics 402/Physics 402 homework 4.md",
