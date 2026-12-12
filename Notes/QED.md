@@ -40,24 +40,29 @@ $$\begin{align}
 \end{align}$$
 所以：
 $$\begin{align}
-\bra{0} \theta(y^{0}-x^{0})\psi_{\alpha}\bar{\psi}_{\beta}\ket{0}  & = \int \frac{d^{4}p}{(2\pi)^{4}} \frac{i(\gamma^{0}E_{\mathbf{p}}-\gamma^{i}p_{i}-m)_{\alpha \beta}}{(p^{0}-E_{\mathbf{p}}+i\epsilon)2E_{\mathbf{p}}}e^{ip\cdot(x-y)} \\
- & = -\int \frac{d^{4}p}{(2\pi)^{4}} \frac{i(\gamma^{0}E_{\mathbf{p}}-\gamma^{i}p_{i}+m)_{\alpha \beta} }{(-p^{0}-E_{\mathbf{p}}+i\epsilon)2E_{\mathbf{p}}} 
+\bra{0} \theta(y^{0}-x^{0})\bar{\psi}_{\beta}\psi_{\alpha}\ket{0}  & = \int \frac{d^{4}p}{(2\pi)^{4}} \frac{i(\gamma^{0}E_{\mathbf{p}}-\gamma^{i}p_{i}-m)_{\alpha \beta}}{(p^{0}-E_{\mathbf{p}}+i\epsilon)2E_{\mathbf{p}}}e^{ip\cdot(x-y)} \\
+ & = \int \frac{d^{4}p}{(2\pi)^{4}} \frac{i(\gamma^{0}E_{\mathbf{p}}+\gamma^{i}p_{i}-m)_{\alpha \beta} }{(-p^{0}-E_{\mathbf{p}}+i\epsilon)2E_{\mathbf{p}}} e^{-ip\cdot(x-y)} \\
+ & = \int \frac{d^{4}p}{(2\pi)^{4}} \frac{i(-\gamma^{0}E_{\mathbf{p}}-\gamma^{i}p_{i}+m)_{\alpha \beta}}{(p^{0}+E_{\mathbf{p}}-i\epsilon)2E_{\mathbf{p}}}e^{-ip\cdot(x-y)}
 \end{align}$$
-
-
-
-
+所以：
+$$\begin{align}
+\wick{\psi_{} \bar{\psi}_{}} & = \int \frac{d^{4}p}{(2\pi)^{4}}  \frac{i(\rlap{/}p+m )}{p^{2}-m^{2}+i\epsilon }e^{-ip\cdot(x-y)}
+\end{align}$$
+将其定义为Dirac propagator：
+$$\begin{align}
+\boxed{S_{F}(x-y)  = \int \frac{d^{4}p}{(2\pi)^{4}}  \frac{i(\rlap{/}p+m )}{p^{2}-m^{2}+i\epsilon }e^{-ip\cdot(x-y)}}
+\end{align}$$
 我们将四维势量子化：
 $$\begin{align}
-A_{\mu} & = \int \frac{d^{3}p}{(2\pi)^{3}} \frac{1}{\sqrt{ 2\omega_{\mathbf{p}} }}\sum_{r=0}^{3}( a_{\mathbf{p}}\epsilon^{r}_{\mu}e^{-ip\cdot x}+a^{\dagger}_{\mathbf{p}}(\epsilon^{r}_{\mu})^{*}e^{ip\cdot x})
+A_{\mu} & = \int \frac{d^{3}p}{(2\pi)^{3}} \frac{1}{\sqrt{ 2E_{\mathbf{p}} }}\sum_{r=0}^{3}( a_{\mathbf{p}}\epsilon^{r}_{\mu}e^{-ip\cdot x}+a^{\dagger}_{\mathbf{p}}(\epsilon^{r}_{\mu})^{*}e^{ip\cdot x})
 \end{align}$$
 我们提出polarization的正交关系：
 $$\begin{align}
 \sum_{r} \epsilon^{r}_{\mu}(\epsilon^{r}_{\nu})^{*}=-g_{\mu \nu}
 \end{align}$$
-定义光子propagator：
+那么光子场之间也可以时序缩并$\wick{A_{\mu}A_{\nu}}$。同样地，$\wick{A_{\mu}A_{\nu}}= TA_{\mu}A_{\nu}-NA_{\mu}A_{\nu}$，并且由于它是c-number，可以计算$\wick{A_{\mu}A_{\nu}}=\bra{0} TA_{\mu}A_{\nu}\ket{0}$。展开计算可得光子propagator：
 $$\begin{align}
-\bra{0} TA_{\mu}(x)A_{\nu}(y)\ket{0} = \int \frac{d^{4}p}{(2\pi)^{4} } \frac{-ig_{\mu \nu}}{p^{2}+i\epsilon}e^{-ip\cdot(x-y)}
+\boxed{\bra{0} TA_{\mu}(x)A_{\nu}(y)\ket{0} = \int \frac{d^{4}p}{(2\pi)^{4} } \frac{-ig_{\mu \nu}}{p^{2}+i\epsilon}e^{-ip\cdot(x-y)}}
 \end{align}$$
 可以证明如下Feynman规则：
 ![[Pasted image 20261121003036.png|centering|500]]
