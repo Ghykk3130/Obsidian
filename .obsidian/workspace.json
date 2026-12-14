@@ -223,12 +223,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homework/Physics 513/Physics 513 homework 13.md",
+                "file": "Notes/申请.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Physics 513 homework 13"
+              "title": "申请"
             }
           }
         ],
@@ -266,7 +266,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "QED",
+                "query": "申请",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -290,7 +290,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -391,8 +392,15 @@
   },
   "active": "32603f040a921453",
   "lastOpenFiles": [
-    "Notes/QED.md",
+    "Pictures/Pasted image 20261214115020.png",
+    "Notes/Dirac旋量场.md",
+    "Notes/Dirac场的量子化.md",
+    "Notes/CPT.md",
+    "Homework/Physics 513/Physics 513 homework 8.md",
+    "Homework/Physics 513/Physics 513 homework 11.md",
+    "Homework/Physics 513/Physics 513 homework 12.md",
     "Homework/Physics 513/Physics 513 homework 13.md",
+    "Notes/QED.md",
     "Notes/申请.md",
     "Notes/Feynman传播子.md",
     "Notes/缩并与Wick定理.md",
@@ -400,13 +408,11 @@
     "Homework/Physics 520/Physics 520 homework 13.md",
     "Notes/Wick定理.md",
     "Homework/Physics 513/Physics 513 homework 10.md",
-    "Homework/Physics 513/Physics 513 homework 11.md",
     "Notes/SimpleWick 用法.md",
     "Notes/Fourier热传导定律.md",
     "Notes/Yukawa理论.md",
     "Notes/Feynman图.md",
     "Pictures/92713d35966c30634b2f0aab2d8a3ec2.jpg",
-    "Homework/Physics 513/Physics 513 homework 12.md",
     "Notes/对称因子.md",
     "ANTIGRAVITY.md",
     "Pictures/9d463c81ee183d474db751537d73f83b.jpg",
@@ -422,11 +428,6 @@
     "Pictures/Pasted image 20261204122313.png",
     "Pictures/Pasted image 20261204122308.png",
     "AGENTS.md",
-    "Notes/经典场论.md",
-    "Homework/Physics 402/Physics 402 homework 4.md",
-    "Homework/Physics 402/Physics 402 Problem Set 3.md",
-    "Homework/Physics 510/Physics 510 Homework 12.md",
-    "Homework/Physics 402/Physics 402 homework 3.md",
     "_fix.py",
     "_check.py",
     "_patch.py",
