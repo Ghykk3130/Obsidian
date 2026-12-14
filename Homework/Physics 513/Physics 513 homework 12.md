@@ -220,7 +220,7 @@ $$\begin{align}
  & = -2m^{2}(p^{2}-2k\cdot p^{'}) \\
  & = -2m^{4}+4m^{2}k\cdot p^{'}
 \end{align}$$
-So:
+So: 
 $$\begin{align}
  & \frac{1}{st}\text{Tr}[(-2\rlap{/}k^{'}\gamma_{\rho}\rlap{/}k  -4m(k^{'}_{\rho}+k_{\rho})-2m^{2}\gamma_{\rho})(\rlap{/}p^{'}+m)\gamma^{\rho}(\rlap{/}p+m)]  \\
 = &  - \frac{32}{st}k\cdot p^{'}(k\cdot p^{'}+2m^{2}) 
