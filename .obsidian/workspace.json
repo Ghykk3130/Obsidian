@@ -237,12 +237,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/多体场论基础.md",
+                "file": "Notes/非相对论玻色子场.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "多体场论基础"
+              "title": "非相对论玻色子场"
             }
           }
         ],
@@ -406,8 +406,10 @@
   },
   "active": "5d4cad8f00f50848",
   "lastOpenFiles": [
+    "Pictures/4363998191346a510e6ad62ae0b0a9db.jpg",
+    "Pictures/0f0030cbd4c28211f8d1e25ba297ce85.jpg",
     "Notes/散射矩阵.md",
-    "Notes/多体场论基础.md",
+    "Notes/非相对论玻色子场.md",
     "Notes/标量场.md",
     "Notes/Ideal flow.md",
     "Homework/Physics 513/Physics 513 homework 11.md",
@@ -433,7 +435,6 @@
     "Notes/Feynman图.md",
     "Pictures/92713d35966c30634b2f0aab2d8a3ec2.jpg",
     "Notes/对称因子.md",
-    "ANTIGRAVITY.md",
     "Pictures/9d463c81ee183d474db751537d73f83b.jpg",
     "Pictures/Pasted image 20261204122828.png",
     "Pictures/Pasted image 20261204122657.png",
@@ -441,7 +442,6 @@
     "Pictures/Pasted image 20261204122617.png",
     "Pictures/Pasted image 20261204122533.png",
     "Pictures/Pasted image 20261204122354.png",
-    "Pictures/Pasted image 20261204122313.png",
     "_fix.py",
     "_check.py",
     "_patch.py",
