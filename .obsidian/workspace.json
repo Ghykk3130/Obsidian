@@ -266,7 +266,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "S矩阵",
+                "query": "散射矩阵",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -392,6 +392,8 @@
   },
   "active": "32603f040a921453",
   "lastOpenFiles": [
+    "Notes/标量场.md",
+    "Notes/散射矩阵.md",
     "Homework/Physics 513/Physics 513 homework 11.md",
     "Homework/Physics 513/Physics 513 homework 12.md",
     "Notes/Noether定理.md",
@@ -419,7 +421,6 @@
     "Pictures/9d463c81ee183d474db751537d73f83b.jpg",
     "Homework/Physics 520/Physics 520 homework 12.md",
     "Notes/超流序参量.md",
-    "Notes/BCS理论.md",
     "Pictures/Pasted image 20261204122828.png",
     "Pictures/Pasted image 20261204122657.png",
     "Pictures/Pasted image 20261204122639.png",
@@ -427,7 +428,6 @@
     "Pictures/Pasted image 20261204122533.png",
     "Pictures/Pasted image 20261204122354.png",
     "Pictures/Pasted image 20261204122313.png",
-    "AGENTS.md",
     "_fix.py",
     "_check.py",
     "_patch.py",
