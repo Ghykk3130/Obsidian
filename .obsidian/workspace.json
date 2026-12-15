@@ -223,12 +223,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homework/Physics 513/Physics 513 homework 11.md",
+                "file": "Notes/散射矩阵.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Physics 513 homework 11"
+              "title": "散射矩阵"
             }
           }
         ],
@@ -266,7 +266,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "S矩阵",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -290,7 +290,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -391,6 +392,7 @@
   },
   "active": "32603f040a921453",
   "lastOpenFiles": [
+    "Homework/Physics 513/Physics 513 homework 11.md",
     "Homework/Physics 513/Physics 513 homework 12.md",
     "Notes/Noether定理.md",
     "Notes/申请.md",
@@ -399,7 +401,6 @@
     "Notes/Dirac场的量子化.md",
     "Notes/CPT.md",
     "Homework/Physics 513/Physics 513 homework 8.md",
-    "Homework/Physics 513/Physics 513 homework 11.md",
     "Homework/Physics 513/Physics 513 homework 13.md",
     "Notes/QED.md",
     "Notes/Feynman传播子.md",
