@@ -294,7 +294,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "玻色子场",
+                "query": "费米子场",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -318,7 +318,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -418,8 +419,11 @@
   },
   "active": "df67cbc5945913f7",
   "lastOpenFiles": [
-    "Notes/非相对论玻色子场.md",
+    "Notes/Feynman传播子.md",
     "Notes/非相对论费米子场.md",
+    "Notes/非相对论玻色子场.md",
+    "Notes/缩并与Wick定理.md",
+    "Notes/费米子的Feynman规则.md",
     "Homework/Physics 513/Physics 513 homework 13.md",
     "Notes/音程.md",
     "Notes/输运系数与费米面.md",
@@ -443,15 +447,12 @@
     "Notes/CPT.md",
     "Homework/Physics 513/Physics 513 homework 8.md",
     "Notes/QED.md",
-    "Notes/Feynman传播子.md",
-    "Notes/缩并与Wick定理.md",
     "Notes/Born-Oppenheimer近似.md",
     "Homework/Physics 520/Physics 520 homework 13.md",
     "Notes/Wick定理.md",
     "Homework/Physics 513/Physics 513 homework 10.md",
     "Notes/SimpleWick 用法.md",
     "Notes/Fourier热传导定律.md",
-    "Notes/Yukawa理论.md",
     "Pictures/92713d35966c30634b2f0aab2d8a3ec2.jpg",
     "Pictures/9d463c81ee183d474db751537d73f83b.jpg",
     "_fix.py",
