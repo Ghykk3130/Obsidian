@@ -1,3 +1,5 @@
+# 1. Ginzberg-Landau方程
+
 我们假设超导体自由能泛函为：
 $$\begin{align}
  F(\psi,\psi ^{*},\mathbf{A})= \int d^{3}r\left[ \frac{\hbar^{2}}{2m^{*}} \left|\left( -i\nabla- \frac{e^{*}\mathbf{A}}{\hbar} \right)\psi\right|^{2} +a|\psi|^{2}+ \frac{b}{2}|\psi |^{4}+ \frac{B^{2}}{2\mu_{0}} \right]
@@ -52,5 +54,41 @@ $$\begin{align}
 \implies  & \boxed{\mathbf{j}_{s}=\frac{\hbar e^{*}}{2m^{*}}i \psi ^{}  \overset{\leftrightarrow}{\nabla}\psi ^{*}- \frac{(e^{*})^{2}}{m^{*}}\mathbf{A}|\psi |^{2}}
 \end{align}$$
 这称为第二Ginzberg-Landau方程。
+# 2. 超导序参量
+
+假设在超导体内部无穷深处，无磁场。那么自然$\nabla \times \mathbf{B}=0\implies \mathbf{j}_{s}=0\implies \mathbf{A}=0$。并且假设此时序参量$\psi$变得均匀。那么第一GL方程得到：
+$$\begin{align}
+ & a+b|\psi|^{2}=0 \\
+\implies & \psi_{0}=\sqrt{ - \frac{a}{b} }
+\end{align}$$
+这是无论有没有外场都成立的。现在假设无磁场超导体系。假设超导体占据$x>0$的区域。由对称性可知$\psi=\psi(x)$。那么第一GL方程变成：
+$$\begin{align}
+ & - \frac{\hbar^{2}}{2m^{*}} \frac{\partial^{2}}{\partial x^{2}} \psi+ a\psi+b\psi^{3}=0  \\
+\implies & \xi^{2} \frac{d^{2}}{dx^{2}}f=-f+f^{3},\ f= \frac{\psi}{\psi_{0}}
+\end{align}$$
+其中$\xi=\sqrt{ - \frac{\hbar^{2}}{2m^{*}a} }$为GL coherence length。为了求解，我们先将方程正规化为：
+$$\begin{align}
+ & \frac{d^{2}f}{dX^{2}}=-f+f^{3},\ X= \frac{x}{\xi} \\
+\implies & \frac{df}{dX} \frac{d^{2}f}{dX^{2}}=\frac{df}{dX}(-f+f^{3}) \\
+\implies & \frac{1}{2} \frac{d}{dX}\left(  \left(  \frac{df}{dX} \right)^{2} \right) = \frac{d}{dX}\left( - \frac{1}{2}f^{2}+ \frac{1}{4}f^{4} \right) \\
+\implies & \left(  \frac{df}{dX} \right)^{2}=-f^{2}+ \frac{1}{2}f^{4}+C
+\end{align}$$
+通过$f(x=\infty)=1,\ f^{'}(x=\infty)=0$的条件得到$C= \frac{1}{2}$。注意到可以配方，我们得到：
+$$\begin{align}
+ & \left(  \frac{df}{dX} \right)^{2}= \frac{1}{2}(f^{2}-1)^{2}
+\end{align}$$
+接下来决定开根号后的正负。由于在超导体外没有超导相，唯象地讲$f(x<0)=0$。而由于$\psi$必须连续，所以$f(x=0)=0$。
+
+>[!Quote]
+>如果$\psi$在某处跳变，那么$\nabla \psi$将是delta函数。那么$|\nabla \psi|^{2}$将是delta函数的平方，自由能积分后得到$\sim \int d^{3}r |\nabla \psi|^{2}\sim \delta(0)=\infty$。无限大的能量在物理上是不可能的。所以$\psi$必须连续。
+
+而我们需要从$f=0$增长到$f=1$。显然取负支是不可能的。而且正是因为这种增长，超导体内部$f\leq 1$。故：
+$$\begin{align}
+ & \frac{df}{dX}= \frac{1}{\sqrt{ 2 }}(1-f^{2})
+\end{align}$$
+
+
+
+
 
 
