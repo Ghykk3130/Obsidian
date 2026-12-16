@@ -280,7 +280,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "多体",
+                "query": "玻色子场",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -309,8 +309,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "46a80f8c4abe6250",
@@ -406,12 +405,12 @@
   },
   "active": "5d4cad8f00f50848",
   "lastOpenFiles": [
+    "Notes/散射矩阵.md",
+    "Notes/非相对论玻色子场.md",
     "Pictures/f4ab5ea7af4e817f57e7dc10a34b5993.jpg",
     "Pictures/03d666ec7f2a02d44961c90f1a9fbf4c.jpg",
     "Pictures/4363998191346a510e6ad62ae0b0a9db.jpg",
     "Pictures/0f0030cbd4c28211f8d1e25ba297ce85.jpg",
-    "Notes/散射矩阵.md",
-    "Notes/非相对论玻色子场.md",
     "Notes/标量场.md",
     "Notes/Ideal flow.md",
     "Homework/Physics 513/Physics 513 homework 11.md",
@@ -441,7 +440,6 @@
     "Pictures/Pasted image 20261204122828.png",
     "Pictures/Pasted image 20261204122657.png",
     "Pictures/Pasted image 20261204122639.png",
-    "Pictures/Pasted image 20261204122617.png",
     "_fix.py",
     "_check.py",
     "_patch.py",
