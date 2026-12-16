@@ -251,12 +251,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/非相对论费米子场.md",
+                "file": "Notes/磁性.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "非相对论费米子场"
+              "title": "磁性"
             }
           }
         ],
@@ -294,7 +294,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "费米子场",
+                "query": "curie",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -419,8 +419,9 @@
   },
   "active": "df67cbc5945913f7",
   "lastOpenFiles": [
-    "Notes/Feynman传播子.md",
+    "Notes/Magnetic ordering.md",
     "Notes/非相对论费米子场.md",
+    "Notes/Feynman传播子.md",
     "Notes/非相对论玻色子场.md",
     "Notes/缩并与Wick定理.md",
     "Notes/费米子的Feynman规则.md",
@@ -452,7 +453,6 @@
     "Notes/Wick定理.md",
     "Homework/Physics 513/Physics 513 homework 10.md",
     "Notes/SimpleWick 用法.md",
-    "Notes/Fourier热传导定律.md",
     "Pictures/92713d35966c30634b2f0aab2d8a3ec2.jpg",
     "Pictures/9d463c81ee183d474db751537d73f83b.jpg",
     "_fix.py",
