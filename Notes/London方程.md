@@ -13,41 +13,35 @@ $$\begin{align}
 \implies & \frac{\partial \mathbf{v}_{s}}{\partial t}= \frac{e}{m}(-\mathbf{E})
 \end{align}$$
 
-接下来：
+接下来，我们试图获得超导体的磁场。于是：
 $$\begin{align}
- & \frac{\partial}{\partial t}(\nabla \times \mathbf{j}_{s}) = - \frac{n_{s}e^{2}}{m} \frac{\partial \mathbf{B}}{\partial t} \\
-\implies & \frac{\partial}{\partial t}\left( \nabla \times \mathbf{j}_{s}+ \frac{n_{s}e^{2}}{m}\mathbf{B} \right)=0
+ & \nabla \times \frac{\partial \mathbf{j}_{s}}{\partial t}= \frac{n_{s}e^{2}}{m}\nabla \times \mathbf{E} \\
+\implies & \frac{\partial}{\partial t}\nabla \times(\nabla \times\mathbf{B})=- \frac{\mu_{0}n_{s}e^{2}}{m} \frac{\partial \mathbf{B}}{\partial t} \\
+\implies &  \frac{\partial}{\partial t}\left[  \nabla \times(\nabla \times \mathbf{B})+ \frac{\mathbf{B}}{\lambda^{2}} \right]=0,\ \lambda^{2}= \frac{m}{\mu_{0}n_{s}e^{2}}
 \end{align}$$
-接下来回忆起：
+所以$\nabla \times(\nabla \times \mathbf{B})+ \frac{\mathbf{B}}{\lambda^{2}}$是守恒量。我们假设它的初始值是零。那么解得：
 $$\begin{align}
- & \nabla \times \mathbf{B}= \mu_{0}\mathbf{j}_{s} \\
-\implies & \nabla \times(\nabla \times \mathbf{B})=\nabla(\nabla \cdot \mathbf{B})-\nabla^{2}\mathbf{B}=-\nabla^{2}\mathbf{B} =\mu_{0}\nabla \times \mathbf{j}_{s}
+ & \nabla \times(\nabla \times \mathbf{B})=- \frac{\mathbf{B}}{\lambda^{2}} \\
+\implies & \nabla^{2}\mathbf{B}= \frac{\mathbf{B}}{\lambda^{2}}
 \end{align}$$
-于是：
+同样地，我们还可以获得超导电流：
 $$\begin{align}
- &  \frac{\partial}{\partial t}\left(  \nabla^{2}-\frac{n_{s}e^{2}\mu_{0}}{m}  \right)\mathbf{B}=0 \\
-\implies &  \frac{\partial}{\partial t}(\lambda^{2}\nabla^{2}-1)\mathbf{B}=0,\ \lambda^{2}= \frac{m}{n_{s}e^{2}\mu_{0}}
+ & \nabla \times(\nabla \times \mathbf{B})=- \frac{\mathbf{B}}{\lambda^{2}} \\
+\implies & \nabla \times \mathbf{j}_{s}= - \frac{n_{s}e^{2}}{m}\nabla \times \mathbf{A} \\
+\implies & \nabla \times\left( \mathbf{j}_{s}+ \frac{n_{s}e^{2}}{m}\mathbf{A} \right) =0
 \end{align}$$
-那么$(\lambda^{2}\nabla^{2}-1)\mathbf{B}=C(\mathbf{r})$必定为一独立于时间的常数。我们假设：
+接下来令$\mathbf{u}=\mathbf{j}_{s}+ \frac{n_{s}e^{2}}{m}\mathbf{A}$。我们试图证明$\mathbf{u}=0$。既然$\nabla \times \mathbf{u}=0$，那么令$\mathbf{u}=\nabla \chi$。我们发现：
 $$\begin{align}
-(\lambda^{2}\nabla^{2}-1 )\mathbf{B}=0
+ & \nabla \cdot \mathbf{u}= \nabla \cdot \mathbf{j}_{s}+ \frac{n_{s}e^{2}}{m}\nabla \cdot \mathbf{A}=0
 \end{align}$$
-那么：
+其中，$\nabla \cdot \mathbf{j}_{s}=0$是因为系统平衡，而$\frac{\partial \rho}{\partial t}=-\nabla \cdot \mathbf{j}_{s}=0$。$\nabla \cdot \mathbf{A}=0$是因为London规范。于是我们得到：
 $$\begin{align}
- & \mu_{0}\lambda^{2}\nabla \times \mathbf{j}_{s}=-\mathbf{B} \\
-\implies  & \boxed{ \nabla \times \mathbf{j}_{s}=- \frac{n_{s}e^{2}}{m}\mathbf{B} }
+\nabla^{2}\chi=0
+\end{align}$$
+而显然当$\mathbf{x}=\infty$在超导体无穷深内部，$u(\mathbf{x})=0$。所以由唯一性得到$\chi=0$。那么：
+$$\begin{align}
+ 
+  & \boxed{ \mathbf{j}_{s}=- \frac{n_{s}e^{2}}{m}\mathbf{A} }
 \end{align}$$
 这称为第二London方程。
-
-接下来：
-$$\begin{align}
- & \nabla \times \mathbf{j}_{s}= - \frac{n_{s}e^{2}}{m}(\nabla \times \mathbf{A}) \\
-\implies & \nabla \times\left( \mathbf{j}_{s}+ \frac{n_{s}e^{2}}{m}\mathbf{A} \right)=0 \\
-\implies & \mathbf{j}_{s}+ \frac{n_{s}e^{2}}{m}\mathbf{A}=\nabla \chi\text{, for some }\chi
-\end{align}$$
-我们选择$\mathbf{A}$的规范，令：
-$$\begin{align}
- & \mathbf{j}_{s}+ \frac{n_{s}e^{2}}{m}\mathbf{A}=0 \\
-\implies & \mathbf{j}_{s}=- \frac{n_{s}e^{2}}{m}\mathbf{A}
-\end{align}$$
 
