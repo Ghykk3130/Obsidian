@@ -84,8 +84,24 @@ $$\begin{align}
 
 而我们需要从$f=0$增长到$f=1$。显然取负支是不可能的。而且正是因为这种增长，超导体内部$f\leq 1$。故：
 $$\begin{align}
- & \frac{df}{dX}= \frac{1}{\sqrt{ 2 }}(1-f^{2})
+ & \frac{df}{dX}= \frac{1}{\sqrt{ 2 }}(1-f^{2}) \\
+\implies & \frac{df}{1-f^{2}}= \frac{dX}{\sqrt{ 2 }} \\
+\implies &  \int \frac{df}{1-f^{2}}= \frac{X}{\sqrt{ 2 }}+C
 \end{align}$$
+注意到：
+$$\begin{align}
+\int \frac{df}{1-f^{2}} & =  \frac{1}{2}\int df\left(  \frac{1}{1-f}+ \frac{1}{1+f} \right) \\
+ & = \frac{1}{2}( -\ln|1-f|+ \ln|1+f|) \\
+ & = \frac{1}{2}\ln \left| \frac{1+f}{1-f} \right| \\
+ & = \frac{1}{2}\ln\left(  \frac{1+f}{1-f} \right)
+\end{align}$$
+然后根据$X=0,\ f=0$的边界条件得到$C=0$。于是：
+$$\begin{align}
+ & \frac{1}{2}\ln\left(  \frac{1+f}{1-f} \right)= \frac{X}{\sqrt{ 2 }} \\
+\implies & f= \tanh\left(  \frac{X}{\sqrt{ 2 }} \right) \\
+\implies & \psi(x)=\psi_{0}\tanh\left(  \frac{x}{\sqrt{ 2 }\xi} \right)
+\end{align}$$
+
 
 
 
