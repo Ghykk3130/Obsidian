@@ -251,12 +251,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Landau量子化.md",
+                "file": "Notes/BCS理论.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Landau量子化"
+              "title": "BCS理论"
             }
           }
         ],
@@ -294,7 +294,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "landau",
+                "query": "BCS",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -323,7 +323,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "46a80f8c4abe6250",
@@ -419,9 +420,11 @@
   },
   "active": "df67cbc5945913f7",
   "lastOpenFiles": [
-    "Homework/Physics 520/Physics 520 homework 11.md",
-    "Homework/Physics 520/Physics 520 homework 12.md",
     "Homework/Physics 520/Physics 520 homework 13.md",
+    "Homework/Physics 520/Physics 520 homework 12.md",
+    "AGENTS.md",
+    "Notes/Landau量子化.md",
+    "Homework/Physics 520/Physics 520 homework 11.md",
     "Notes/超导体的Ginzberg-Landau理论.md",
     "Notes/London方程.md",
     "Notes/磁性.md",
@@ -451,8 +454,6 @@
     "Pictures/Pasted image 20261214115020.png",
     "Notes/Dirac旋量场.md",
     "Notes/Dirac场的量子化.md",
-    "Notes/CPT.md",
-    "Homework/Physics 513/Physics 513 homework 8.md",
     "Pictures/92713d35966c30634b2f0aab2d8a3ec2.jpg",
     "Pictures/9d463c81ee183d474db751537d73f83b.jpg",
     "_fix.py",

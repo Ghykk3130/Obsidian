@@ -17,15 +17,15 @@ H & = \sum_{\mathbf{p},\sigma}\epsilon_{\mathbf{p}}c^{\dagger}_{\mathbf{p},\sigm
 \end{align}$$
 令：
 $$\Delta_{\sigma}= \frac{U}{V}\sum_{\mathbf{k},|E_{\mathbf{k}}-E_{F}|\leq\hbar \omega_{D}} \langle c_{-\mathbf{k},-\sigma }c_{\mathbf{k},\sigma}\rangle $$
-我们希望用平均场消掉两个算子，只保留$c_{\mathbf{p},\uparrow},\ c_{-\mathbf{p},\downarrow}$两个算子。考虑：
+我们希望用平均场消掉两个算子，只保留$c_{\mathbf{p},\uparrow},\ c_{-\mathbf{p},\downarrow}$两个算子。我们做BCS近似：
+$$\begin{align}
+\langle c_{1}^{\dagger}c_{2}^{\dagger}c_{3}c_{4}\rangle= c_{1}^{\dagger}c_{2}^{\dagger} \langle c_{3}c_{4}\rangle+ \langle c_{1}^{\dagger}c_{2}^{\dagger}\rangle c_{3}c_{4} 
+\end{align}$$
+考虑：
 $$\begin{align}
  \frac{U}{2V}\sum_{\mathbf{p},\mathbf{k},\sigma}c^{\dagger}_{\mathbf{k},\sigma}c^{\dagger}_{-\mathbf{k},-\sigma}c_{-\mathbf{p},-\sigma}c_{\mathbf{p},\sigma} & = \frac{U}{2V}\sum [c^{\dagger}_{\mathbf{k},\sigma}c^{\dagger}_{-\mathbf{k},-\sigma}\langle c_{-\mathbf{p},-\sigma}c_{\mathbf{p},\sigma}\rangle+ \langle c^{\dagger}_{\mathbf{k},\sigma}c^{\dagger}_{-\mathbf{k},-\sigma}\rangle c_{-\mathbf{p},-\sigma}c_{\mathbf{p},\sigma}] \\
  & = \frac{1}{2}\sum_{\mathbf{k},\sigma}[c^{\dagger}_{\mathbf{k},\sigma}c^{\dagger}_{-\mathbf{k},-\sigma}\Delta_{\sigma}+ \Delta ^{*}_{\sigma}c_{-\mathbf{k},-\sigma}c_{\mathbf{k},\sigma}]
 \end{align}$$
->[!Quote]
->这是因为，对于任意两个算子$A=\langle A \rangle+\delta A,\ B=\langle B \rangle+\delta B$，若涨落很小，那么：
->$$AB\approx \langle A \rangle B+ A \langle B \rangle- \langle A \rangle \langle B \rangle$$
->然后我们扔掉常数项。
 
 注意到：
 $$\begin{align}
