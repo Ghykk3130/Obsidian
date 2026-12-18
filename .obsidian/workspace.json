@@ -251,12 +251,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/能带磁性.md",
+                "file": "Homework/Physics 520/Physics 520 homework 13.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "能带磁性"
+              "title": "Physics 520 homework 13"
             }
           }
         ],
@@ -318,8 +318,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -419,6 +418,7 @@
   },
   "active": "df67cbc5945913f7",
   "lastOpenFiles": [
+    "Notes/能带磁性.md",
     "Notes/紧束缚模型.md",
     "Notes/磁性.md",
     "Notes/Landau量子化.md",
@@ -451,7 +451,6 @@
     "Homework/Physics 513/Physics 513 homework 11.md",
     "Homework/Physics 513/Physics 513 homework 12.md",
     "Notes/Noether定理.md",
-    "Notes/申请.md",
     "Pictures/Pasted image 20261214115020.png",
     "Pictures/92713d35966c30634b2f0aab2d8a3ec2.jpg",
     "Pictures/9d463c81ee183d474db751537d73f83b.jpg",
